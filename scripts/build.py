@@ -360,10 +360,56 @@ def apply_list_changes(p):
     return p
 
 
+DRAFT_CLUB = {"AD": "Adelaide", "BL": "Brisbane", "CA": "Carlton", "CW": "Collingwood", "ES": "Essendon",
+              "FR": "Fremantle", "GE": "Geelong", "GC": "Gold Coast", "GW": "Greater Western Sydney", "HA": "Hawthorn",
+              "ME": "Melbourne", "NM": "North Melbourne", "PA": "Port Adelaide", "RI": "Richmond", "SK": "St Kilda",
+              "SY": "Sydney", "WC": "West Coast", "WB": "Western Bulldogs"}
+DRAFT_TYPE = {"N": "national", "R": "rookie", "P": "pre-season"}
+
+
+def apply_drafts_2026(p):
+    """Put the Nov 2026 national / pre-season / rookie draft picks (data/sources/afl_drafts_2026.txt) and the
+    category B rookies (data/reference/list_additions_2027.csv) on the 2027 lists.
+    A pick is an existing player when surname + first 3 letters of first name match someone who isn't already
+    on a 2027 list (or whose own club pledged to re-draft him); otherwise a new row with a blank playerId."""
+    picks = []
+    for line in (SRC / "afl_drafts_2026.txt").read_text().splitlines():
+        if line.startswith("#") or not line.strip():
+            continue
+        for tok in line.split(";"):
+            yy, t, pick, club, name, league = tok.split(",")
+            if t in DRAFT_TYPE:
+                picks.append({"player": name, "team2027": DRAFT_CLUB[club],
+                              "status2027": f"{DRAFT_TYPE[t]} draft pick {pick}", "league": league})
+    add = pd.read_csv(REF / "list_additions_2027.csv").fillna("")
+    picks += [{"player": r.player, "team2027": r.team2027, "status2027": r.how, "league": r.fromLeague}
+              for r in add.itertuples()]
+
+    sp = p.displayName.str.split(", ", n=1)
+    last, first = sp.str[0].map(norm), sp.str[1].fillna("").map(norm)
+    new, relisted = [], []
+    for r in picks:
+        fn, ln = r["player"].split(" ", 1)
+        free = p.team2027.isna() | (p.status2027.fillna("").str.contains("redraft pledged") & (p.team == r["team2027"]))
+        c = p[(last == norm(ln)) & (first.str[:3] == norm(fn)[:3]) & free]
+        assert len(c) <= 1, f"{r['player']}: several players could be this pick: {c.displayName.tolist()}"
+        if len(c):
+            i = c.index[0]
+            p.at[i, "team2027"], p.at[i, "status2027"] = r["team2027"], r["status2027"]
+            relisted.append(r["player"])
+        else:
+            new.append({"displayName": f"{ln}, {fn}", "active": False, "team2027": r["team2027"],
+                        "status2027": r["status2027"]})
+    p = pd.concat([p, pd.DataFrame(new)], ignore_index=True)
+    p["active2027"] = p.team2027.notna()
+    print(f"2026 draft / category B: {len(new)} new players, {len(relisted)} existing players re-listed: {relisted}")
+    return p
+
+
 def main():
     games = build_games()
     stats, new_ids = build_stats(games)
-    players = apply_list_changes(build_players(stats, new_ids))
+    players = apply_drafts_2026(apply_list_changes(build_players(stats, new_ids)))
     valid = build_valid(stats, games)
     games = pd.concat([games, fixture_2027()], ignore_index=True)
     _, alias = venue_lookup()

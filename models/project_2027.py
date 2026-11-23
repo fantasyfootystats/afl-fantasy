@@ -1,8 +1,7 @@
 """2027 pre-season projections: average, expected games and season total for every listed player.
 
 Established players (5+ valid games): season model v2_market + expected games model.
-Young / new players (< 5 valid games, drafted 2023-2025): P(plays 5+ games) and projected average.
-2026 national / rookie draftees are added once the drafts are in data/clean/drafts.csv.
+Young / new players (< 5 valid games, incl. the Nov 2026 draftees): P(plays 5+ games) and projected average.
 
 Fantasy positions are the 2026 start-of-season positions (DFS) until 2027 positions are released.
 

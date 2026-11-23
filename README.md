@@ -8,9 +8,10 @@ Games played: Classic (fantasy.afl.com.au), WAFL (draft league), Shiva (keeperfa
 ```
 python3 scripts/build.py   # data/raw + data/sources + data/reference -> data/clean
 python3 scripts/dfs.py     # DFS Australia pre-season sheets -> dfs_preseason, dfs_other_leagues
-python3 scripts/drafts.py   # Wikipedia draft history 2005-2025 -> drafts
+python3 scripts/drafts.py   # draft history 2005-2026 -> drafts
 python3 scripts/check.py   # integrity checks
 python3 scripts/check_identities.py   # player identity sense checks -> reports/identity_checks.csv
+python3 scripts/check_junior_data.py  # state-league / U18 data coverage for the 2027 young-player pool -> reports/junior_data_2027.csv
 ```
 
 Never edit `data/clean` by hand; fix the inputs or the build and rerun.
@@ -20,8 +21,8 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 | Folder | What's in it |
 |---|---|
 | `data/raw/` | Matt's master exports as of end of 2026, untouched |
-| `data/sources/` | Outside data: `wikipedia/` draft history 2005–25; `dfs/` DFS Australia AFL Fantasy spreadsheets 2023–26; AFL Tables via the [AFL-Data-Analysis](https://github.com/akareen/AFL-Data-Analysis) scrape, AFL Tables 2026 Opening Round pages, Zero Hanger 2027 fixture) |
-| `data/reference/` | Hand-maintained lookups: `venues.csv` (canonical venue names, sponsor aliases, timezones), `list_changes_2027.csv`, `draft_links.csv` (hand-checked draft pick → playerId corrections; blank = not an AFL player), `drop_rows.csv` (hand-checked bad stat rows removed by the build) |
+| `data/sources/` | Outside data: `wikipedia/` draft history 2005–25; `afl_drafts_2026.txt` 2026 mid-season, national and rookie drafts (same format); `dfs/` DFS Australia AFL Fantasy spreadsheets 2023–26; AFL Tables via the [AFL-Data-Analysis](https://github.com/akareen/AFL-Data-Analysis) scrape, AFL Tables 2026 Opening Round pages, Zero Hanger 2027 fixture) |
+| `data/reference/` | Hand-maintained lookups: `venues.csv` (canonical venue names, sponsor aliases, timezones), `list_changes_2027.csv`, `list_additions_2027.csv` (category B rookies), `draft_links.csv` (hand-checked draft pick → playerId corrections; blank = not an AFL player), `drop_rows.csv` (hand-checked bad stat rows removed by the build) |
 | `data/clean/` | The tables to use |
 
 ## Clean tables
@@ -30,10 +31,10 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - **stats** — one row per player per game, regular season, 2005–2026. Full league for every season. `subs` is On/Off (2011–15 and 2021–25). In 2023–25 Matt also marked "Off" for players who left injured and didn't return (about 70 a season), so treat Off as "didn't finish". 2020 is scaled up from 16-minute quarters.
 - **validGames** — stats filtered by: no sub on/off, `pctPlayed >= VALID_MIN_TOG` (25, set in `build.py`). All players, including retired. To become per game version (Classic / WAFL / Shiva) once 2027 rules are set.
 - **validGames_legacy** — Matt's original validGames for comparison (mostly current players, mixed historical rules).
-- **players** — every player in stats plus undebuted squad players (blank `playerId`). Matt's columns kept; adds `firstSeason`, `lastSeason`, `team2027`, `status2027`, `active2027`.
+- **players** — every player in stats plus undebuted squad players (blank `playerId`). Matt's columns kept; adds `firstSeason`, `lastSeason`, `team2027`, `status2027`, `active2027`. The Nov 2026 draftees and category B rookies are on the 2027 lists (`status2027` e.g. `national draft pick 7`); re-drafted players keep their ID.
 - **player_id_aliases** — old IDs that now point to another ID.
 - **dfs_preseason** — DFS Australia AFL Fantasy pre-season sheets 2023–2026: one row per player per season with starting price, ownership, position, Champion Data ID, and the previous AFL season (games incl. finals, average, regular-season average, CBA%, PPM). DFS excludes games under 50% TOG. Matched to playerId for every player with AFL games (regular-season averages agree with stats 99.96%).
-- **drafts** — every national, rookie, pre-season, mid-season and mini-draft pick 2005–2025 (Wikipedia), with club, pick, league drafted from (junior / state league / re-listed AFL), `firstSeason`, `ageAtDraft` (players who debuted), `playerId` where the player has played AFL, and `isFirstDraft` (false for re-listings and later re-drafts). A few 2008 rookie picks were unreadable on Wikipedia and are missing.
+- **drafts** — every national, rookie, pre-season, mid-season and mini-draft pick 2005–2026 (Wikipedia; 2026 from SEN / Zero Hanger / AFL.com.au, AFL.com.au spellings), with club, pick, league drafted from (junior / state league / re-listed AFL), `firstSeason`, `ageAtDraft` (players who debuted), `playerId` where the player has played AFL, and `isFirstDraft` (false for re-listings and later re-drafts). A few 2008 rookie picks were unreadable on Wikipedia and are missing.
 - **dfs_other_leagues** — previous-season averages in VFL, WAFL, SANFL, SANFL Reserves/U18s and NAB/Coates Talent League (2022–2025), one row per player per league per year.
 
 ## Conventions
@@ -55,7 +56,8 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 
 ## Still to do
 
-- Add draftees after the national (19–20 Nov) and rookie (23 Nov) drafts; supplemental signings to March.
+- Supplemental (SSP) and further category B signings to March. Swap in Wikipedia's 2026 draft tables once filled (league for the two father-son picks is a guess).
+- 2026 state-league / Talent League averages for draftees: come with DFS Australia's 2027 pre-season sheet. When adding it, join undebuted players by name/CD ID too (young_players.py joins on playerId only).
 - 2027 rounds 17–24 dates/times once confirmed.
 - Team scores and attendance missing for 2023–2026.
 - Per-game-version valid rules (Classic / WAFL / Shiva).

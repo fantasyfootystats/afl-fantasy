@@ -131,14 +131,14 @@ True,False,FALSE,,"Burke, Cillian",Geelong,2003-03-29,Defender,Defender,,,,,,Gee
 False,False,FALSE,2016669115,"Burton, Ryan",Port Adelaide,1997-01-31,Defender,,73.7,4.68%,,2016.0,2025.0,,,False
 True,False,FALSE,2026070201,"Burton, Tom",Richmond,2007-01-09,Midfielder,Midfielder/Forward,30.8,,,2026.0,2026.0,Richmond,listed,True
 True,False,X,2025070601,"Busslinger, Jedd",Western Bulldogs,2004-03-11,Defender,Defender,48.5,2.67%,,2025.0,2026.0,Western Bulldogs,listed,True
-True,False,TRUE,2017669102,"Butler, Dan",St Kilda,1996-06-03,Forward,Forward,55.7,3.17%,,2017.0,2026.0,St Kilda,delisted (redraft pledged),True
+True,False,TRUE,2017669102,"Butler, Dan",St Kilda,1996-06-03,Forward,Forward,55.7,3.17%,,2017.0,2026.0,St Kilda,rookie draft pick 5,True
 False,False,FALSE,2020668745,"Butler, Louis",Western Bulldogs,2001-08-26,Defender/Midfielder,,42.0,,,2020.0,2022.0,,,False
 True,False,X,2022090201,"Butler, Sam",Hawthorn,2003-02-10,Midfielder/Forward,Midfielder/Forward,48.1,3.53%,,2022.0,2026.0,Gold Coast,traded,True
 True,True,TRUE,2019663639,"Butters, Zak",Port Adelaide,2000-09-08,Midfielder,Midfielder,90.1,6.46%,,2019.0,2026.0,Western Bulldogs,free agency,True
 True,True,TRUE,2020665315,"Butts, Jordon",Adelaide,1999-12-31,Defender,Defender,38.1,1.88%,,2020.0,2026.0,Western Bulldogs,free agency,True
 True,True,TRUE,2016664470,"Byrne-Jones, Darcy",Port Adelaide,1995-09-20,Defender/Forward,Defender/Forward,69.9,3.74%,,2016.0,2026.0,Port Adelaide,listed,True
 True,False,FALSE,2026030701,"Byrne, Talor",Carlton,2007-11-14,Midfielder/Forward,Midfielder/Forward,48.9,,,2026.0,2026.0,Carlton,listed,True
-True,True,X,2020667484,"Byrnes, Ryan",St Kilda,2001-05-03,Defender/Midfielder,Defender/Midfielder,64.0,4.08%,ST,2020.0,2026.0,St Kilda,delisted (redraft pledged),True
+True,True,X,2020667484,"Byrnes, Ryan",St Kilda,2001-05-03,Defender/Midfielder,Defender/Midfielder,64.0,4.08%,ST,2020.0,2026.0,St Kilda,rookie draft pick 18,True
 False,False,FALSE,2020665793,"Bytel, Jack",Collingwood,2000-03-14,Midfielder,,61.9,,,2020.0,2024.0,,,False
 False,False,FALSE,2011679683,"Caddy, Josh",Richmond,1992-09-28,Midfielder,,76.6,,,2011.0,2021.0,,,False
 True,True,TRUE,2024110601,"Caddy, Nate",Essendon,2005-07-14,Forward,Forward,56.9,3.53%,,2024.0,2026.0,Essendon,listed,True
@@ -156,7 +156,7 @@ True,False,X,,"Camporeale, Ben",Carlton,2006-07-21,Midfielder,Midfielder,,,,,,,d
 True,False,X,2025010101,"Camporeale, Lucas",Carlton,2006-07-21,Midfielder,Midfielder,53.0,4.67%,,2025.0,2025.0,,delisted,False
 False,False,FALSE,2022170301,"Carmichael, Josh",Collingwood,2000-01-01,Forward,,61.5,,,2022.0,2023.0,,,False
 True,False,X,2026230701,"Carmichael, Lachlan",Western Bulldogs,2007-08-27,Defender/Midfielder,Defender/Midfielder,29.5,,,2026.0,2026.0,Western Bulldogs,listed,True
-True,False,FALSE,,"Carr, Jaren",Fremantle,2004-01-27,Forward,Forward,,,,,,Fremantle,delisted (redraft pledged),True
+True,False,FALSE,,"Carr, Jaren",Fremantle,2004-01-27,Forward,Forward,,,,,,Fremantle,rookie draft pick 14,True
 True,False,X,2022070501,"Carroll, Jack",St Kilda,2002-12-20,Defender/Midfielder,Defender/Midfielder,54.4,,,2022.0,2026.0,,delisted,False
 True,True,FALSE,2025050401,"Carroll, Matthew",Carlton,2005-11-28,Defender/Midfielder,Defender/Midfielder,54.3,3.04%,,2025.0,2026.0,Carlton,listed,True
 False,False,FALSE,2012674522,"Casboult, Levi",Gold Coast,1990-03-15,Forward,,57.6,,,2012.0,2024.0,,,False
@@ -264,7 +264,7 @@ True,False,FALSE,,"Davis, Finnegan",Greater Western Sydney,2007-01-21,Defender,D
 True,False,X,2025040603,"Davis, Hamish",West Coast,2006-05-02,Midfielder,Midfielder,52.4,4.51%,,2025.0,2026.0,West Coast,listed,True
 False,False,FALSE,2010684139,"Davis, Phil",Greater Western Sydney,1990-08-30,Defender,,56.8,,,2010.0,2022.0,,,False
 True,True,TRUE,2017687056,"Dawson, Jordan",Adelaide,1997-04-09,Midfielder,Midfielder,99.3,6.80%,,2017.0,2026.0,Adelaide,listed,True
-False,False,FALSE,2022200902,"Dawson, Kallan",North Melbourne,1998-07-22,Defender,,41.9,1.76%,,2022.0,2025.0,,,False
+False,False,FALSE,2022200902,"Dawson, Kallan",North Melbourne,1998-07-22,Defender,,41.9,1.76%,,2022.0,2025.0,Greater Western Sydney,rookie draft pick 17,True
 True,False,X,2024100701,"Dawson, Wil",North Melbourne,2005-12-20,Defender,Defender/Ruck,39.6,2.68%,,2024.0,2026.0,North Melbourne,listed,True
 True,False,FALSE,2025090402,"Day-Wicks, Archer",Essendon,2006-05-13,Midfielder/Forward,Midfielder/Forward,47.0,2.47%,,2025.0,2026.0,Essendon,listed,True
 False,True,FALSE,2011685784,"Day, Sam",Brisbane,1992-09-06,Forward,,50.0,2.96%,,2011.0,2025.0,,,False
@@ -277,7 +277,7 @@ False,False,FALSE,2024000401,"Dean, Charlie",Collingwood,2001-06-19,Defender,,42
 True,False,TRUE,2026000102,"Dean, Harry",Carlton,2007-11-13,Defender,Defender,50.1,,,2026.0,2026.0,Carlton,listed,True
 True,False,X,2024080801,"Dear, Calsher",Hawthorn,2005-08-04,Forward,Forward,44.5,3.47%,,2024.0,2026.0,Hawthorn,listed,True
 True,False,FALSE,2025080701,"Delana, Josaia",Greater Western Sydney,2006-07-01,Forward,Forward,38.1,1.60%,,2025.0,2026.0,Greater Western Sydney,listed,True
-True,False,FALSE,,"DeMattia, Harry",Collingwood,2005-09-11,Midfielder,Midfielder,,,,,,Collingwood,delisted (redraft pledged),True
+True,False,FALSE,,"DeMattia, Harry",Collingwood,2005-09-11,Midfielder,Midfielder,,,,,,Collingwood,rookie draft pick 6,True
 True,True,TRUE,2022060502,"Dempsey, Oliver",Geelong,2003-01-07,Midfielder,Midfielder/Forward,72.0,4.35%,,2022.0,2026.0,Geelong,listed,True
 True,False,X,2026040201,"Derksen, Wade",Carlton,2001-06-18,Defender,Defender,54.9,,,2026.0,2026.0,Carlton,listed,True
 True,True,TRUE,2024090801,"Dewar, Tyrell",West Coast,2004-03-27,Defender/Midfielder,Defender/Midfielder,48.7,4.26%,,2024.0,2025.0,West Coast,listed,True
@@ -329,7 +329,7 @@ False,False,FALSE,2023230901,"Emmett, Tom",Fremantle,2001-11-30,Forward,,42.6,,,
 True,True,FALSE,2017691632,"English, Tim",Western Bulldogs,1997-08-10,Ruck,Ruck,95.6,6.67%,,2017.0,2026.0,Western Bulldogs,listed,True
 True,False,X,2022030901,"Erasmus, Neil",Fremantle,2003-12-02,Midfielder,Midfielder,62.7,4.23%,,2022.0,2026.0,Fremantle,listed,True
 True,False,X,2021698799,"Evans, Francis",Carlton,2001-08-23,Forward,Forward,56.2,3.68%,ST,2021.0,2026.0,Carlton,listed,True
-True,False,FALSE,,"Evans, Koby",Brisbane,2007-09-08,Midfielder,Midfielder,,,ST,,,Brisbane,delisted (redraft pledged),True
+True,False,FALSE,,"Evans, Koby",Brisbane,2007-09-08,Midfielder,Midfielder,,,ST,,,Brisbane,rookie draft pick 25,True
 True,False,FALSE,2024150201,"Evans, Logan",Port Adelaide,2005-10-07,Defender,Defender,66.6,3.67%,,2024.0,2026.0,Port Adelaide,listed,True
 True,False,FALSE,,"Evans, Zak",Gold Coast,2000-03-26,Midfielder,Midfielder,,,,,,Gold Coast,listed,True
 False,False,FALSE,2023110402,"Fahey, Josh",Greater Western Sydney,2003-11-11,Defender,,58.7,,,2023.0,2023.0,,,False
@@ -371,7 +371,7 @@ False,False,FALSE,2011712726,"Gaff, Andrew",West Coast,1992-06-16,Midfielder,,93
 True,False,X,2024010701,"Gallagher, Harvey",Western Bulldogs,2003-09-26,Defender,Defender/Midfielder,51.7,3.21%,,2024.0,2026.0,,delisted,False
 True,False,X,2025130201,"Gallop, Ty",Brisbane,2006-02-09,Defender/Forward,Defender/Forward,46.0,,,2025.0,2026.0,Brisbane,listed,True
 True,True,TRUE,2024050301,"Garcia, Hugo",St Kilda,2005-05-22,Midfielder,Midfielder,77.0,4.33%,,2024.0,2026.0,St Kilda,listed,True
-True,False,FALSE,2021712561,"Garcia, Riley",Western Bulldogs,2001-01-30,Midfielder/Forward,Midfielder/Forward,51.3,3.26%,,2021.0,2025.0,Western Bulldogs,delisted (redraft pledged),True
+True,False,FALSE,2021712561,"Garcia, Riley",Western Bulldogs,2001-01-30,Midfielder/Forward,Midfielder/Forward,51.3,3.26%,,2021.0,2025.0,Western Bulldogs,rookie draft pick 9,True
 True,True,X,2014713583,"Gardiner, Darcy",Brisbane,1995-09-22,Defender,Defender,50.5,2.78%,,2014.0,2026.0,Brisbane,listed,True
 True,False,FALSE,2019719435,"Gardner, Ryan",Western Bulldogs,1997-06-01,Defender,Defender,38.9,1.57%,ST,2019.0,2026.0,,delisted,False
 True,True,TRUE,2011718646,"Gawn, Max",Melbourne,1991-12-30,Ruck,Ruck,103.0,6.84%,,2011.0,2026.0,Melbourne,listed,True
@@ -394,7 +394,7 @@ True,False,FALSE,2024040702,"Graham, Will",Gold Coast,2005-07-27,Midfielder/Forw
 False,False,FALSE,2021716124,"Grainger-Barras, Denver",Hawthorn,2002-04-17,Defender/Forward,,33.9,,,2021.0,2023.0,,,False
 True,False,FALSE,2025070101,"Gray, Campbell",Richmond,2003-01-08,Defender/Ruck,Defender/Ruck,36.4,3.49%,,2025.0,2026.0,Richmond,listed,True
 False,False,FALSE,2007719318,"Gray, Robbie",Port Adelaide,1988-03-30,Forward,,83.1,,,2007.0,2022.0,,,False
-True,True,FALSE,2024100501,"Green, Steely",Richmond,2004-01-09,Forward,Forward,43.0,2.50%,,2024.0,2026.0,,delisted,False
+True,True,FALSE,2024100501,"Green, Steely",Richmond,2004-01-09,Forward,Forward,43.0,2.50%,,2024.0,2026.0,Richmond,rookie draft pick 2,True
 True,True,FALSE,2020719374,"Green, Tom",Greater Western Sydney,2001-01-23,Midfielder,Midfielder,92.9,6.01%,,2020.0,2025.0,Greater Western Sydney,listed,True
 True,False,FALSE,2026220601,"Green, William",Sydney,2005-09-08,Ruck,Ruck,53.3,,,2026.0,2026.0,Sydney,listed,True
 False,False,FALSE,2018719221,"Greene, Fergus",Hawthorn,1997-12-20,Forward,,44.8,,,2018.0,2023.0,,,False
@@ -467,7 +467,7 @@ False,False,FALSE,2021726276,"Highmore, Tom",St Kilda,1998-02-24,Defender,,65.3,
 False,True,FALSE,2019723393,"Hill, Bobby",Collingwood,2000-02-09,Forward,Forward,50.4,3.00%,,2019.0,2025.0,,delisted,False
 True,True,TRUE,2012727078,"Hill, Bradley",St Kilda,1993-07-09,Defender/Midfielder/Forward,Defender/Midfielder/Forward,77.6,4.65%,,2012.0,2026.0,St Kilda,listed,True
 True,False,FALSE,2026170501,"Hill, Matt",Hawthorn,2004-01-01,Defender,Defender,23.0,,,2026.0,2026.0,Hawthorn,listed,True
-True,False,FALSE,2018722651,"Himmelberg, Elliott",Gold Coast,1998-06-04,Forward,Forward,54.3,,,2018.0,2024.0,Gold Coast,delisted (redraft pledged),True
+True,False,FALSE,2018722651,"Himmelberg, Elliott",Gold Coast,1998-06-04,Forward,Forward,54.3,,,2018.0,2024.0,Gold Coast,national draft pick 63,True
 True,True,TRUE,2016723009,"Himmelberg, Harry",Greater Western Sydney,1996-05-08,Defender,Defender,67.3,4.88%,,2016.0,2026.0,Greater Western Sydney,listed,True
 False,False,FALSE,2019726583,"Hind, Nick",Essendon,1994-08-19,Defender/Forward,,71.9,,,2019.0,2024.0,,,False
 True,True,TRUE,2019722465,"Hinge, Mitchell",Adelaide,1998-06-26,Defender,Defender,72.3,4.32%,,2019.0,2026.0,Adelaide,listed,True
@@ -557,7 +557,7 @@ True,False,FALSE,,"Kickett, Leon",Fremantle,2000-01-01,Midfielder/Forward,Midfie
 True,True,TRUE,2019755490,"King, Ben",Gold Coast,2000-07-07,Forward,Forward,48.6,3.19%,,2019.0,2026.0,Hawthorn,free agency,True
 True,False,FALSE,2020755397,"King, Max",St Kilda,2000-07-07,Forward,Forward,56.1,,,2020.0,2026.0,St Kilda,listed,True
 True,False,FALSE,,"King, Maximus",Sydney,2007-01-09,Forward,Forward,,,,,,Sydney,listed,True
-True,False,X,2022080501,"Knevitt, Mitch",Geelong,2003-01-08,Midfielder,Midfielder,56.9,4.00%,,2022.0,2026.0,,delisted,False
+True,False,X,2022080501,"Knevitt, Mitch",Geelong,2003-01-08,Midfielder,Midfielder,56.9,4.00%,,2022.0,2026.0,Sydney,national draft pick 48,True
 True,False,FALSE,,"Knobel, Max",Gold Coast,2004-06-27,Ruck,Ruck,,,ST,,,Gold Coast,listed,True
 True,False,X,2015755425,"Kolodjashnij, Jake",Geelong,1995-08-09,Defender,Defender,52.8,,,2015.0,2026.0,,retired,False
 True,False,X,2026010202,"Kondogiannis, Max",Essendon,2007-11-14,Defender,Defender,38.2,,,2026.0,2026.0,Essendon,listed,True
@@ -596,7 +596,7 @@ True,True,TRUE,2025010903,"Lindsay, Xavier",Melbourne,2006-08-03,Defender/Midfie
 True,True,TRUE,2017765014,"Lipinski, Patrick",Collingwood,1998-07-17,Midfielder/Forward,Midfielder/Forward,71.7,4.40%,,2017.0,2026.0,Collingwood,listed,True
 False,False,FALSE,2017765543,"Lloyd, Daniel",Greater Western Sydney,1992-02-18,Forward,,58.2,,,2017.0,2023.0,,,False
 True,True,TRUE,2014767931,"Lloyd, Jake",Sydney,1993-09-20,Midfielder/Forward,Midfielder/Forward,88.6,5.19%,,2014.0,2026.0,Sydney,listed,True
-True,False,FALSE,,"Lloyd, Luke",Brisbane,2005-08-08,Forward,Forward,,,ST,,,Brisbane,delisted (redraft pledged),True
+True,False,FALSE,,"Lloyd, Luke",Brisbane,2005-08-08,Forward,Forward,,,ST,,,Brisbane,rookie draft pick 31,True
 True,True,TRUE,2014767105,"Lobb, Rory",Western Bulldogs,1993-02-09,Defender,Defender,65.1,3.33%,,2014.0,2026.0,Western Bulldogs,listed,True
 True,True,X,2017763635,"Logue, Griffin",North Melbourne,1998-04-13,Defender,Defender,49.8,3.08%,,2017.0,2026.0,North Melbourne,listed,True
 True,False,TRUE,2022050101,"Lohmann, Kai",Brisbane,2003-05-06,Forward,Forward,60.6,3.71%,,2022.0,2026.0,Brisbane,listed,True
@@ -1032,7 +1032,7 @@ True,False,FALSE,2022150101,"Tunstill, James",Brisbane,2003-07-18,Midfielder,Mid
 False,False,FALSE,2011849258,"Tuohy, Zach",Geelong,1989-12-10,Midfielder,,68.8,,,2011.0,2024.0,,,False
 True,True,TRUE,2022130601,"Turner, Daniel",Melbourne,2002-01-28,Defender,Defender,55.2,3.63%,,2022.0,2026.0,Melbourne,listed,True
 False,False,FALSE,2014841299,"Turner, Kayne",North Melbourne,1995-12-31,Defender/Forward,,53.7,,,2014.0,2023.0,,,False
-True,False,TRUE,2021858050,"Ugle-Hagan, Jamarra",Gold Coast,2002-04-04,Forward,Forward,55.5,,,2021.0,2026.0,Gold Coast,delisted (redraft pledged),True
+True,False,TRUE,2021858050,"Ugle-Hagan, Jamarra",Gold Coast,2002-04-04,Forward,Forward,55.5,,,2021.0,2026.0,Gold Coast,national draft pick 64,True
 True,False,FALSE,,"Uhr-Henry, Jaime",Hawthorn,2003-03-12,Ruck,Ruck,,,,,,,delisted,False
 True,False,FALSE,2025230801,"Unwin, Rhys",Essendon,2006-10-11,Forward,Forward,37.5,2.33%,ST,2025.0,2026.0,Essendon,listed,True
 True,False,FALSE,,"Urquhart, Luke",North Melbourne,2006-09-19,Midfielder,Midfielder,,,,,,,delisted,False
@@ -2556,3 +2556,78 @@ False,,,2022230702,"Saunders, Jack",Hawthorn,,,,,,,2022.0,2022.0,,,False
 False,,,20051181200,"van Berlo, Nathan",Adelaide,1986-06-06,,,,,,2005.0,2016.0,,,False
 False,,,20091181510,"van Berlo, Jay",Fremantle,1988-09-18,,,,,,2009.0,2012.0,,,False
 False,,,20141184444,"van Unen, Dylan",Essendon,,,,,,,2014.0,2014.0,,,False
+False,,,,"Cochrane, Dougie",,,,,,,,,,Port Adelaide,national draft pick 1,True
+False,,,,"Drever, Ethan",,,,,,,,,,Essendon,national draft pick 2,True
+False,,,,"Walker, Cody",,,,,,,,,,Carlton,national draft pick 3,True
+False,,,,"Butler, Arki",,,,,,,,,,Richmond,national draft pick 4,True
+False,,,,"Mellody, Heath",,,,,,,,,,West Coast,national draft pick 5,True
+False,,,,"Matthews, Ethan",,,,,,,,,,Greater Western Sydney,national draft pick 6,True
+False,,,,"Harris, Mitchell",,,,,,,,,,Melbourne,national draft pick 7,True
+False,,,,"Van Hattum, Harry",,,,,,,,,,Richmond,national draft pick 8,True
+False,,,,"Murray, Caylen",,,,,,,,,,Sydney,national draft pick 9,True
+False,,,,"Steed, Leo",,,,,,,,,,Gold Coast,national draft pick 10,True
+False,,,,"Teixeira, Gustavo",,,,,,,,,,St Kilda,national draft pick 11,True
+False,,,,"Gayfer, Sam",,,,,,,,,,Collingwood,national draft pick 12,True
+False,,,,"Eime, Jake",,,,,,,,,,Greater Western Sydney,national draft pick 13,True
+False,,,,"Krasna, Toby",,,,,,,,,,Adelaide,national draft pick 14,True
+False,,,,"Burrows, Lachlan",,,,,,,,,,Melbourne,national draft pick 15,True
+False,,,,"Bradley, Tyson",,,,,,,,,,St Kilda,national draft pick 16,True
+False,,,,"Elliott, Archie",,,,,,,,,,Essendon,national draft pick 17,True
+False,,,,"Dimer, George",,,,,,,,,,Fremantle,national draft pick 18,True
+False,,,,"Snell, Clancy",,,,,,,,,,Port Adelaide,national draft pick 19,True
+False,,,,"Malady, Wil",,,,,,,,,,Port Adelaide,national draft pick 20,True
+False,,,,"Cooke, Harvie",,,,,,,,,,Essendon,national draft pick 21,True
+False,,,,"Williams, Noah",,,,,,,,,,Richmond,national draft pick 22,True
+False,,,,"Gale, George",,,,,,,,,,North Melbourne,national draft pick 23,True
+False,,,,"Soutar, Jake",,,,,,,,,,West Coast,national draft pick 24,True
+False,,,,"Antrobus, Wil",,,,,,,,,,Port Adelaide,national draft pick 25,True
+False,,,,"Pickett, Jack",,,,,,,,,,Essendon,national draft pick 26,True
+False,,,,"Edwards, Kodah",,,,,,,,,,Brisbane,national draft pick 27,True
+False,,,,"Van Dyk, Archie",,,,,,,,,,Brisbane,national draft pick 28,True
+False,,,,"Phillips, Jackson",,,,,,,,,,Brisbane,national draft pick 29,True
+False,,,,"van Rooyen, Benji",,,,,,,,,,Hawthorn,national draft pick 30,True
+False,,,,"Kennedy, Gus",,,,,,,,,,Collingwood,national draft pick 31,True
+False,,,,"Spawton-Guy, Harvey",,,,,,,,,,Carlton,national draft pick 32,True
+False,,,,"El Souki, Khaled",,,,,,,,,,Western Bulldogs,national draft pick 33,True
+False,,,,"Ladbrook, Xavier",,,,,,,,,,Adelaide,national draft pick 34,True
+False,,,,"Marsic, Seb",,,,,,,,,,North Melbourne,national draft pick 35,True
+False,,,,"Spencer, Archie",,,,,,,,,,Brisbane,national draft pick 36,True
+False,,,,"Watkins, Jackson",,,,,,,,,,Carlton,national draft pick 37,True
+False,,,,"Hicks, Lachlan",,,,,,,,,,Geelong,national draft pick 38,True
+False,,,,"Patterson, Gabriel",,,,,,,,,,Port Adelaide,national draft pick 39,True
+False,,,,"Wright, Brady",,,,,,,,,,Sydney,national draft pick 40,True
+False,,,,"Knapp, Jordan",,,,,,,,,,Collingwood,national draft pick 41,True
+False,,,,"Johnston, Kane",,,,,,,,,,Fremantle,national draft pick 42,True
+False,,,,"Houndsome, Lewis",,,,,,,,,,St Kilda,national draft pick 43,True
+False,,,,"Tassone, Sam",,,,,,,,,,Adelaide,national draft pick 44,True
+False,,,,"Sousa, Andrio",,,,,,,,,,Greater Western Sydney,national draft pick 45,True
+False,,,,"Herbert, Ethan",,,,,,,,,,Carlton,national draft pick 46,True
+False,,,,"White, Angus",,,,,,,,,,Port Adelaide,national draft pick 47,True
+False,,,,"Forster, Ben",,,,,,,,,,Melbourne,national draft pick 49,True
+False,,,,"Riding, Jack",,,,,,,,,,Western Bulldogs,national draft pick 50,True
+False,,,,"Franz, Harry",,,,,,,,,,Richmond,national draft pick 51,True
+False,,,,"Sullivan, Kaie",,,,,,,,,,Melbourne,national draft pick 52,True
+False,,,,"Devers, Sam",,,,,,,,,,Western Bulldogs,national draft pick 53,True
+False,,,,"McCartney, Aidan",,,,,,,,,,North Melbourne,national draft pick 54,True
+False,,,,"Justice, Blake",,,,,,,,,,Essendon,national draft pick 55,True
+False,,,,"Long, Anthony",,,,,,,,,,Geelong,national draft pick 56,True
+False,,,,"Medved, Jake",,,,,,,,,,Fremantle,national draft pick 57,True
+False,,,,"Hodge, Cooper",,,,,,,,,,Hawthorn,national draft pick 58,True
+False,,,,"Boi, Keenan",,,,,,,,,,Hawthorn,national draft pick 59,True
+False,,,,"Stevens, Zach",,,,,,,,,,Geelong,national draft pick 60,True
+False,,,,"McGroder, Mason",,,,,,,,,,Sydney,national draft pick 61,True
+False,,,,"LeCras, Koby",,,,,,,,,,Collingwood,national draft pick 62,True
+False,,,,"Banfield, Harper",,,,,,,,,,West Coast,national draft pick 65,True
+False,,,,"Dowling, Boston",,,,,,,,,,Essendon,rookie draft pick 1,True
+False,,,,"Marron, Jacob",,,,,,,,,,Greater Western Sydney,rookie draft pick 4,True
+False,,,,"Prasad, Marcus",,,,,,,,,,Carlton,rookie draft pick 8,True
+False,,,,"Templeton, Cody",,,,,,,,,,Adelaide,rookie draft pick 10,True
+False,,,,"Downes, Max",,,,,,,,,,Geelong,rookie draft pick 11,True
+False,,,,"MacGowan, Albert",,,,,,,,,,Hawthorn,rookie draft pick 12,True
+False,,,,"Parker, Kai",,,,,,,,,,Brisbane,rookie draft pick 15,True
+False,,,,"Robbins, Charlie",,,,,,,,,,Geelong,rookie draft pick 22,True
+False,,,,"Roarty, Finnbarr",,,,,,,,,,Collingwood,category B rookie (international),True
+False,,,,"Purcell, Oliver",,,,,,,,,,Hawthorn,category B rookie,True
+False,,,,"Carr, Patrick",,,,,,,,,,Richmond,category B rookie (international),True
+False,,,,"Yeo, Finlay",,,,,,,,,,Fremantle,category B rookie,True
+False,,,,"Lee, Cody",,,,,,,,,,West Coast,category B rookie,True

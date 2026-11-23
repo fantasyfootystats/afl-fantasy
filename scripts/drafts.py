@@ -1,4 +1,5 @@
-"""AFL draft history 2005-2025 from Wikipedia (data/sources/wikipedia/afl_drafts_2005_2025.txt).
+"""AFL draft history 2005-2025 from Wikipedia (data/sources/wikipedia/afl_drafts_2005_2025.txt),
+plus the 2026 drafts (data/sources/afl_drafts_2026.txt, same format).
 
 Run after build.py:  python3 scripts/drafts.py
 Output: data/clean/drafts.csv - one row per pick, matched to playerId where the player has played AFL.
@@ -15,7 +16,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC, OUT = ROOT / "data/sources/wikipedia/afl_drafts_2005_2025.txt", ROOT / "data/clean"
+SRCS = [ROOT / "data/sources/wikipedia/afl_drafts_2005_2025.txt", ROOT / "data/sources/afl_drafts_2026.txt"]
+OUT = ROOT / "data/clean"
 LINKS = ROOT / "data/reference/draft_links.csv"
 
 CLUB = {"AD": "Adelaide", "BL": "Brisbane", "CA": "Carlton", "CW": "Collingwood", "ES": "Essendon",
@@ -57,7 +59,7 @@ def clean_name(n):
 
 def load():
     rows = []
-    for line in SRC.read_text().splitlines():
+    for line in (ln for src in SRCS for ln in src.read_text().splitlines()):
         if line.startswith("#"):
             continue
         for tok in line.split(";"):

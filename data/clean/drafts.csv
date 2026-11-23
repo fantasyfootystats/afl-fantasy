@@ -2754,3 +2754,103 @@ draftYear,draftType,pick,club,player,draftedFrom,firstSeason,fromLevel,playerId,
 2025,rookie,18,Sydney,Dane Rampe,AFL,2026,AFL (re-listed),2013825860,False,35.5
 2025,rookie,23,Geelong,Keighton Matofai-Forbes,AFL,2026,AFL (re-listed),,False,
 2025,rookie,28,Geelong,Nick Driscoll,TalentLeague,2026,junior,,True,
+2026,mid-season rookie,1,Essendon,Jaxon Artemis,VFL,2026,state league,2026190201,True,19.8
+2026,mid-season rookie,2,Richmond,Kye Annand,VFL,2026,state league,2026140601,True,22.6
+2026,mid-season rookie,3,West Coast,Oliver Francou,SANFL,2026,state league,2026170901,True,20.2
+2026,mid-season rookie,4,Carlton,Flynn Riley,VFL,2026,state league,2026180202,True,22.1
+2026,mid-season rookie,5,Port Adelaide,Xavier Bamert,VFL,2026,state league,2026140501,True,19.3
+2026,mid-season rookie,6,North Melbourne,Oliver Griffin,TalentLeague,2026,junior,,True,
+2026,mid-season rookie,7,St Kilda,Campbell Lake,VFL,2026,state league,2026130601,True,21.8
+2026,mid-season rookie,8,Collingwood,Harrison Coe,VFL,2026,state league,,True,
+2026,mid-season rookie,9,Western Bulldogs,Caleb May,SANFL,2026,state league,,True,
+2026,mid-season rookie,10,Adelaide,Hugo Hall-Kahan,VFL,2026,state league,2026130101,False,22.7
+2026,mid-season rookie,11,Melbourne,Lukas Cooke,SANFL,2026,state league,2026140302,True,22.7
+2026,mid-season rookie,12,Hawthorn,Max Beattie,SANFL,2026,state league,2026230401,True,22.5
+2026,mid-season rookie,13,West Coast,Marcus Herbert,VFL,2026,state league,2026140402,True,23.8
+2026,mid-season rookie,14,Port Adelaide,Alex van Wyk,SANFL,2026,state league,2026220602,True,21.9
+2026,mid-season rookie,15,Collingwood,Liam Puncher,SANFL,2026,state league,2026170302,True,22.8
+2026,mid-season rookie,16,Melbourne,Joel Fitzgerald,VFL,2026,state league,2026140301,True,22.8
+2026,mid-season rookie,18,Collingwood,Mitch Podhajski,VFL,2026,state league,2026130801,True,27.4
+2026,mid-season rookie,19,Melbourne,Max Mapley,VFL,2026,state league,,True,
+2026,national,1,Port Adelaide,Dougie Cochrane,SANFL,2027,state league,,True,
+2026,national,2,Essendon,Ethan Drever,TalentLeague,2027,junior,,True,
+2026,national,3,Carlton,Cody Walker,TalentLeague,2027,junior,,True,
+2026,national,4,Richmond,Arki Butler,TalentLeague,2027,junior,,True,
+2026,national,5,West Coast,Heath Mellody,WAFL,2027,state league,,True,
+2026,national,6,Greater Western Sydney,Ethan Matthews,TalentLeague,2027,junior,,True,
+2026,national,7,Melbourne,Mitchell Harris,SANFL,2027,state league,,True,
+2026,national,8,Richmond,Harry Van Hattum,TalentLeague,2027,junior,,True,
+2026,national,9,Sydney,Caylen Murray,QAFL,2027,state league,,True,
+2026,national,10,Gold Coast,Leo Steed,WAFL,2027,state league,,True,
+2026,national,11,St Kilda,Gustavo Teixeira,TalentLeague,2027,junior,,True,
+2026,national,12,Collingwood,Sam Gayfer,TalentLeague,2027,junior,,True,
+2026,national,13,Greater Western Sydney,Jake Eime,SANFL,2027,state league,,True,
+2026,national,14,Adelaide,Toby Krasna,TalentLeague,2027,junior,,True,
+2026,national,15,Melbourne,Lachlan Burrows,TalentLeague,2027,junior,,True,
+2026,national,16,St Kilda,Tyson Bradley,TalentLeague,2027,junior,,True,
+2026,national,17,Essendon,Archie Elliott,TalentLeague,2027,junior,,True,
+2026,national,18,Fremantle,George Dimer,TalentLeague,2027,junior,,True,
+2026,national,19,Port Adelaide,Clancy Snell,TalentLeague,2027,junior,,True,
+2026,national,20,Port Adelaide,Wil Malady,TalentLeague,2027,junior,,True,
+2026,national,21,Essendon,Harvie Cooke,TalentLeague,2027,junior,,True,
+2026,national,22,Richmond,Noah Williams,TalentLeague,2027,junior,,True,
+2026,national,23,North Melbourne,George Gale,WAFL,2027,state league,,True,
+2026,national,24,West Coast,Jake Soutar,WAFL,2027,state league,,True,
+2026,national,25,Port Adelaide,Wil Antrobus,TalentLeague,2027,junior,,True,
+2026,national,26,Essendon,Jack Pickett,TalentLeague,2027,junior,,True,
+2026,national,27,Brisbane,Kodah Edwards,SANFL,2027,state league,,True,
+2026,national,28,Brisbane,Archie Van Dyk,SANFL,2027,state league,,True,
+2026,national,29,Brisbane,Jackson Phillips,TalentLeague,2027,junior,,True,
+2026,national,30,Hawthorn,Benji van Rooyen,WAFL,2027,state league,,True,
+2026,national,31,Collingwood,Gus Kennedy,TalentLeague,2027,junior,,True,
+2026,national,32,Carlton,Harvey Spawton-Guy,WAFL,2027,state league,,True,
+2026,national,33,Western Bulldogs,Khaled El Souki,TalentLeague,2027,junior,,True,
+2026,national,34,Adelaide,Xavier Ladbrook,TalentLeague,2027,junior,,True,
+2026,national,35,North Melbourne,Seb Marsic,TalentLeague,2027,junior,,True,
+2026,national,36,Brisbane,Archie Spencer,TalentLeague,2027,junior,,True,
+2026,national,37,Carlton,Jackson Watkins,TalentLeague,2027,junior,,True,
+2026,national,38,Geelong,Lachlan Hicks,TalentLeague,2027,junior,,True,
+2026,national,39,Port Adelaide,Gabriel Patterson,SANFL,2027,state league,,True,
+2026,national,40,Sydney,Brady Wright,VFL,2027,state league,,True,
+2026,national,41,Collingwood,Jordan Knapp,TalentLeague,2027,junior,,True,
+2026,national,42,Fremantle,Kane Johnston,WAFL,2027,state league,,True,
+2026,national,43,St Kilda,Lewis Houndsome,TalentLeague,2027,junior,,True,
+2026,national,44,Adelaide,Sam Tassone,SANFL,2027,state league,,True,
+2026,national,45,Greater Western Sydney,Andrio Sousa,TalentLeague,2027,junior,,True,
+2026,national,46,Carlton,Ethan Herbert,SANFL,2027,state league,,True,
+2026,national,47,Port Adelaide,Angus White,SANFL,2027,state league,,True,
+2026,national,48,Sydney,Mitch Knevitt,AFL,2027,AFL (re-listed),2022080501,False,23.9
+2026,national,49,Melbourne,Ben Forster,TalentLeague,2027,junior,,True,
+2026,national,50,Western Bulldogs,Jack Riding,VFL,2027,state league,,True,
+2026,national,51,Richmond,Harry Franz,SANFL,2027,state league,,True,
+2026,national,52,Melbourne,Kaie Sullivan,TalentLeague,2027,junior,,True,
+2026,national,53,Western Bulldogs,Sam Devers,TalentLeague,2027,junior,,True,
+2026,national,54,North Melbourne,Aidan McCartney,TalentLeague,2027,junior,,True,
+2026,national,55,Essendon,Blake Justice,TalentLeague,2027,junior,,True,
+2026,national,56,Geelong,Anthony Long,SANFL,2027,state league,,False,
+2026,national,57,Fremantle,Jake Medved,TalentLeague,2027,junior,,True,
+2026,national,58,Hawthorn,Cooper Hodge,QAFL,2027,state league,,True,
+2026,national,59,Hawthorn,Keenan Boi,TalentLeague,2027,junior,,True,
+2026,national,60,Geelong,Zach Stevens,VFL,2027,state league,,True,
+2026,national,61,Sydney,Mason McGroder,TalentLeague,2027,junior,,True,
+2026,national,62,Collingwood,Koby LeCras,WAFL,2027,state league,,True,
+2026,national,63,Gold Coast,Elliott Himmelberg,AFL,2027,AFL (re-listed),2018722651,False,28.5
+2026,national,64,Gold Coast,Jamarra Ugle-Hagan,AFL,2027,AFL (re-listed),2021858050,False,24.6
+2026,national,65,West Coast,Harper Banfield,WAFL,2027,state league,,True,
+2026,rookie,1,Essendon,Boston Dowling,VFL,2027,state league,,True,
+2026,rookie,2,Richmond,Steely Green,AFL,2027,AFL (re-listed),2024100501,False,22.9
+2026,rookie,4,Greater Western Sydney,Jacob Marron,TalentLeague,2027,junior,,True,
+2026,rookie,5,St Kilda,Dan Butler,AFL,2027,AFL (re-listed),2017669102,False,30.5
+2026,rookie,6,Collingwood,Harry DeMattia,AFL,2027,AFL (re-listed),,False,
+2026,rookie,8,Carlton,Marcus Prasad,TalentLeague,2027,junior,,True,
+2026,rookie,9,Western Bulldogs,Riley Garcia,AFL,2027,AFL (re-listed),2021712561,False,25.8
+2026,rookie,10,Adelaide,Cody Templeton,TalentLeague,2027,junior,,True,
+2026,rookie,11,Geelong,Max Downes,TalentLeague,2027,junior,,True,
+2026,rookie,12,Hawthorn,Albert MacGowan,TalentLeague,2027,junior,,True,
+2026,rookie,14,Fremantle,Jaren Carr,AFL,2027,AFL (re-listed),,False,
+2026,rookie,15,Brisbane,Kai Parker,TalentLeague,2027,junior,,True,
+2026,rookie,17,Greater Western Sydney,Kallan Dawson,VFL,2027,state league,2022200902,False,28.3
+2026,rookie,18,St Kilda,Ryan Byrnes,AFL,2027,AFL (re-listed),2020667484,False,25.6
+2026,rookie,22,Geelong,Charlie Robbins,TalentLeague,2027,junior,,True,
+2026,rookie,25,Brisbane,Koby Evans,AFL,2027,AFL (re-listed),,False,
+2026,rookie,31,Brisbane,Luke Lloyd,AFL,2027,AFL (re-listed),,False,
