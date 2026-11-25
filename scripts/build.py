@@ -110,6 +110,12 @@ def build_games():
 # --------------------------------------------------------------------------- stats
 def load_matt_stats():
     s = pd.read_csv(RAW / "stats_2026.csv", low_memory=False)
+    # From 2026 R11 the export has no Active value and an extra empty column at the end, so the
+    # opponent sits under Active and Home/Away under opposition. Shift those rows back.
+    shifted = s.opposition.isin(["Home", "Away"]) & s.homeaway.isna()
+    s.loc[shifted, "homeaway"] = s.loc[shifted, "opposition"]
+    s.loc[shifted, "opposition"] = s.loc[shifted, "Active"]
+    s.loc[shifted, "Active"] = None
     s = s.drop(columns=["Active"]).rename(columns=STAT_COLS).rename(columns={
         "% Played": "pctPlayed", "Subs": "subs", "AFL Fantasy Score": "fantasyScore"})
     s["playerId"] = fix_id(s.playerId)
