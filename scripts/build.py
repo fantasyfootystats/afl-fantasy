@@ -348,12 +348,13 @@ def apply_list_changes(p):
     for _, r in lc.iterrows():
         fn, ln = r.player.replace(" jnr", "").split(" ", 1)
         c = p[(last == norm(ln)) & (p.team == r.fromTeam)]
-        if len(c) > 1 and (c.active == True).sum() >= 1:
-            c = c[c.active == True]
+        # first name before the active filter: delisted Caleb Graham (inactive) is not the listed Will Graham
         if len(c) > 1:
             c = c[first[c.index].str[:1] == norm(fn)[:1]]
         if len(c) > 1:
             c = c[first[c.index].str[:3] == norm(fn)[:3]]
+        if len(c) > 1 and (c.active == True).sum() >= 1:
+            c = c[c.active == True]
         if len(c) != 1:
             unmatched.append(r.player)
             continue
@@ -388,8 +389,8 @@ def apply_drafts_2026(p):
                 picks.append({"player": name, "team2027": DRAFT_CLUB[club],
                               "status2027": f"{DRAFT_TYPE[t]} draft pick {pick}", "league": league})
     add = pd.read_csv(REF / "list_additions_2027.csv").fillna("")
-    picks += [{"player": r.player, "team2027": r.team2027, "status2027": r.how, "league": r.fromLeague}
-              for r in add.itertuples()]
+    picks += [{"player": r.player, "team2027": r.team2027, "status2027": r.how, "league": r.fromLeague,
+               "newPlayer": bool(r.newPlayer)} for r in add.itertuples()]
 
     sp = p.displayName.str.split(", ", n=1)
     last, first = sp.str[0].map(norm), sp.str[1].fillna("").map(norm)
@@ -397,7 +398,7 @@ def apply_drafts_2026(p):
     for r in picks:
         fn, ln = r["player"].split(" ", 1)
         free = p.team2027.isna() | (p.status2027.fillna("").str.contains("redraft pledged") & (p.team == r["team2027"]))
-        c = p[(last == norm(ln)) & (first.str[:3] == norm(fn)[:3]) & free]
+        c = p[(last == norm(ln)) & (first.str[:3] == norm(fn)[:3]) & free & (not r.get("newPlayer"))]
         assert len(c) <= 1, f"{r['player']}: several players could be this pick: {c.displayName.tolist()}"
         if len(c):
             i = c.index[0]
@@ -412,10 +413,47 @@ def apply_drafts_2026(p):
     return p
 
 
+FANTASY_TEAM = {"ADE": "Adelaide", "BRL": "Brisbane", "CAR": "Carlton", "COL": "Collingwood", "ESS": "Essendon",
+                "FRE": "Fremantle", "GEE": "Geelong", "GCS": "Gold Coast", "GWS": "Greater Western Sydney",
+                "HAW": "Hawthorn", "MEL": "Melbourne", "NTH": "North Melbourne", "PTA": "Port Adelaide",
+                "RIC": "Richmond", "STK": "St Kilda", "SYD": "Sydney", "WCE": "West Coast", "WBD": "Western Bulldogs"}
+
+
+def apply_positions_2027(p):
+    """Official AFL Fantasy 2027 positions (data/sources/afl_fantasy_positions_2027.xlsx, from Matt 28 Nov 2026)
+    -> position2027. Matched on name + 2027 club; names spelt differently in the game are hand-linked in
+    data/reference/fantasy_name_links_2027.csv (Matt keeps the database spelling). RUCK is written RUC, as in DFS.
+    Every player in the game must match exactly one listed player: a new mismatch stops the build so the
+    spelling can be confirmed before it goes in."""
+    f = pd.read_excel(SRC / "afl_fantasy_positions_2027.xlsx")
+    f = f.rename(columns={"PLAYER": "fantasyName", "TEAM": "code", "POSITION": "position"})
+    f["team2027"] = f.code.map(FANTASY_TEAM)
+    assert f.team2027.notna().all(), f"unknown AFL Fantasy team codes: {set(f.code[f.team2027.isna()])}"
+    links = pd.read_csv(REF / "fantasy_name_links_2027.csv")
+    link = {(r.fantasyName, r.team): r.displayName for r in links.itertuples()}
+    f["displayName"] = [link.get((r.fantasyName, r.code), r.fantasyName) for r in f.itertuples()]
+    f["key"] = f.displayName.map(norm) + "|" + f.team2027
+
+    listed = p[p.active2027 == True]  # noqa: E712
+    key = listed.displayName.map(norm) + "|" + listed.team2027
+    assert key.is_unique, f"two listed players share a name and club: {key[key.duplicated()].tolist()}"
+    idx = pd.Series(listed.index, index=key.values)
+    miss = f[~f.key.isin(idx.index)]
+    assert miss.empty, ("AFL Fantasy players not matched to a 2027 list (check spelling with Matt, then add to "
+                        "fantasy_name_links_2027.csv or list_additions_2027.csv):\n"
+                        + miss[["fantasyName", "code", "position"]].to_string(index=False))
+    assert f.key.is_unique, f"player twice in the AFL Fantasy list: {f.key[f.key.duplicated()].tolist()}"
+    p["position2027"] = None
+    p.loc[idx[f.key].values, "position2027"] = f.position.str.replace("RUCK", "RUC").values
+    none = p[(p.active2027 == True) & p.position2027.isna()]  # noqa: E712
+    print(f"AFL Fantasy 2027 positions: {len(f)} players; listed but not in the game: {none.displayName.tolist()}")
+    return p
+
+
 def main():
     games = build_games()
     stats, new_ids = build_stats(games)
-    players = apply_drafts_2026(apply_list_changes(build_players(stats, new_ids)))
+    players = apply_positions_2027(apply_drafts_2026(apply_list_changes(build_players(stats, new_ids))))
     valid = build_valid(stats, games)
     games = pd.concat([games, fixture_2027()], ignore_index=True)
     _, alias = venue_lookup()

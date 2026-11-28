@@ -25,6 +25,9 @@ checks = {
                                                      for c in ("homeTeam", "awayTeam")]).duplicated().any(),
     "2027 fixture: 207 games, 23 per team": len(g[g.year == 2027]) == 207 and
         pd.concat([g[g.year == 2027].homeTeam, g[g.year == 2027].awayTeam]).value_counts().eq(23).all(),
+    "every 2027-listed player has a valid 2027 position or is a known exception (not in AFL Fantasy)":
+        p[p.active2027 == True].position2027.dropna().str.fullmatch(r"(DEF|MID|RUC|FWD)(/(DEF|MID|RUC|FWD))?").all() and  # noqa: E712
+        set(p[(p.active2027 == True) & p.position2027.isna()].displayName) <= {"Roarty, Finnbarr", "Purcell, Oliver"},  # noqa: E712
     "validGames has no subs and TOG >= 25": v.gameId.isin(s.gameId).all() and (v.pctPlayed >= 25).all(),
 }
 for name, ok in checks.items():

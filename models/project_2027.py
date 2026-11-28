@@ -3,7 +3,7 @@
 Established players (5+ valid games): season model v2_market + expected games model.
 Young / new players (< 5 valid games, incl. the Nov 2026 draftees): P(plays 5+ games) and projected average.
 
-Fantasy positions are the 2026 start-of-season positions (DFS) until 2027 positions are released.
+Fantasy positions: official AFL Fantasy 2027 positions (players.position2027); position_2026 (DFS start-of-season) kept alongside.
 
 Run:  python3 models/project_2027.py   ->  models/output/projections_2027.csv
 """
@@ -156,18 +156,24 @@ def main():
     out = pd.concat([est[cols], yng[cols]], ignore_index=True)
     out["playerId"] = out.playerId.astype("Int64")
     out["position_2026"] = out.playerId.map(pos)
+    pos27 = listed.dropna(subset=["playerId"]).set_index("playerId").position2027
+    pos27_new = listed[listed.playerId.isna()].set_index("displayName").position2027
+    out["position"] = out.playerId.map(pos27)
+    out["position"] = out.position.fillna(out.displayName.map(pos27_new))
     out["season_total"] = (out.proj_avg * out.exp_games).round(0)
     out = out.round({"age": 1, "prev1_avg": 1, "proj_avg": 1, "p_play": 2})
     out = out.sort_values("season_total", ascending=False)
     path = F.ROOT / "models" / "output" / "projections_2027.csv"
+    path.parent.mkdir(exist_ok=True)
     out.to_csv(path, index=False)
     pd.set_option("display.width", 160)
     print(f"{len(out)} players ({(out.group == 'established').sum()} established, {(out.group == 'young').sum()} young)")
     print(out.head(25).to_string(index=False))
     for p in ("RUC", "DEF", "FWD"):
         print(f"\ntop {p}-eligible by average")
-        print(out[out.position_2026.fillna("").str.contains(p)].sort_values("proj_avg", ascending=False)
-              .head(8)[["displayName", "position_2026", "age", "prev1_avg", "proj_avg", "exp_games"]].to_string(index=False))
+        print(out[out.position.fillna("").str.contains(p)].sort_values("proj_avg", ascending=False)
+              .head(8)[["displayName", "position", "position_2026", "age", "prev1_avg", "proj_avg", "exp_games"]]
+              .to_string(index=False))
 
 
 if __name__ == "__main__":

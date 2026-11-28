@@ -1,6 +1,22 @@
-player,team2027,how,fromLeague,source
-Finnbarr Roarty,Collingwood,category B rookie (international),GAA,Wikipedia 2026 AFL draft (Donegal GAA)
-Oliver Purcell,Hawthorn,category B rookie,AWPL,Wikipedia 2026 AFL draft (UTS Balmain Tigers)
-Patrick Carr,Richmond,category B rookie (international),NCAA,Wikipedia 2026 AFL draft (UT Tyler Patriots)
-Finlay Yeo,Fremantle,category B rookie,,AFL.com.au rookie draft report 23 Nov 2026 (pre-listed)
-Cody Lee,West Coast,category B rookie,,AFL.com.au rookie draft report 23 Nov 2026 (pre-listed)
+player,team2027,how,fromLeague,source,newPlayer
+Finnbarr Roarty,Collingwood,category B rookie (international),GAA,Wikipedia 2026 AFL draft (Donegal GAA),
+Oliver Purcell,Hawthorn,category B rookie,AWPL,Wikipedia 2026 AFL draft (UTS Balmain Tigers),
+Patrick Carr,Richmond,category B rookie (international),NCAA,Wikipedia 2026 AFL draft (UT Tyler Patriots),
+Finlay Yeo,Fremantle,category B rookie,,AFL.com.au rookie draft report 23 Nov 2026 (pre-listed),
+Cody Lee,West Coast,category B rookie,,AFL.com.au rookie draft report 23 Nov 2026 (pre-listed),
+Bailey Banfield,Essendon,rookie signing (delisted by Fremantle),AFL,AFL.com.au 18 Nov 2026,
+Tyler Sellers,Essendon,pre-season SSP,VFL,AFL.com.au 18 Nov 2026,
+Nathan Kreuger,Essendon,category B rookie (First Nations),VFL,AFL.com.au 18 Nov 2026,
+Harry Cunningham,Adelaide,rookie draft (delisted by Sydney),AFL,AFL.com.au / SEN Oct 2026,
+Alex Mirkov,Greater Western Sydney,pre-season SSP,VFL,AFL.com.au Oct 2026,
+James Bell,Greater Western Sydney,category B rookie (First Nations),VFL,AFL.com.au Nov 2026 (ex-Sydney),
+Dominic Bedendo,Fremantle,delisted free agent signing,VFL,Zero Hanger,
+Cillian Bourke,Essendon,"category B rookie (international, signed Dec 2025)",GAA,AFL.com.au Dec 2025 (Offaly GAA),
+Isaac Keeler,Port Adelaide,listed (delisted by St Kilda),AFL,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Cooper Craig-Peters,Western Bulldogs,listed,VFL,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Jai Leach,Carlton,listed,TalentLeague,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked (Oakleigh Chargers ruck),
+Cameron Maynard,Richmond,listed,,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Jake Miles-Wrency,West Coast,listed,,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Lachy Brewer,North Melbourne,listed,,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Sonny Smiler,Collingwood,listed,,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked,
+Liam Jones,Gold Coast,listed,,AFL Fantasy 2027 positions list (28 Nov 2026); how they joined not checked; not the ex-Bulldogs Liam Jones (retired 2025),True
