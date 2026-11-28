@@ -54,7 +54,7 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - Rows reassigned: Tom Lynch (Richmond) 2022 games were under the other Tom Lynch; Aaron Black (West Coast, 2022) is a different player from Aaron Black (North/Geelong), new ID 2022020704.
 - 2025–26 dates in games were ISO; now all dates are ISO `YYYY-MM-DD`.
 
-- Nov 2026 (positions import): Will Graham (Gold Coast) had been marked delisted in place of Caleb Graham; list-change matching now checks first name before active status. Added 16 players found on the AFL Fantasy 2027 list but missing from the 2027 lists (Essendon's Banfield / Sellers / Kreuger, Cunningham to Adelaide, Mirkov and Bell to GWS, Bedendo to Fremantle, Keeler to Port, plus 8 new players with no AFL games).
+- Nov 2026 (positions import): Will Graham (Gold Coast) had been marked delisted in place of Caleb Graham; list-change matching now checks first name before active status. Added 16 players found on the AFL Fantasy 2027 list but missing from the 2027 lists (Essendon's Banfield / Sellers / Kreuger, Cunningham to Adelaide, Mirkov and Bell to GWS, Bedendo to Fremantle, Keeler to Port, Liam Jones (ex-Bulldogs) to Gold Coast, plus 7 new players with no AFL games).
 - AFL Fantasy's 2027 sheet looks wrong for two players' 2026 lines: Nick Madden (GWS) shows 0 games (we have 9), and Sydney's Maximus King carries St Kilda Max King's 2026 average. Only the positions are used.
 
 ## Still to do
