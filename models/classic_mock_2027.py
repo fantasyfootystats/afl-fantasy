@@ -6,7 +6,9 @@ Matt's selection logic (7 Dec 2026):
   projected average too, scaled down if the model expects them to miss games.
 - Rookies ranked by job security: expected games x projected average, so a cheap player only counts for the
   games the model expects him to play.
-- Plan around byes and cap players per club.
+- Must-haves forced in (Tom Green and Nic Martin at their discounted prices).
+- Guns in defence: at least DEF_PREMIUMS_MIN premium defenders on field, even at the expense of other lines.
+- Cap players per club. Byes: 2027 has no early byes, and mid-season byes are left to trades (rule switched off).
 - The captain scores double, so the best on-field player counts twice (this is what pays for a top gun).
 
 The team is the squad that maximises projected on-field points (rookies discounted by job security, bench a small
@@ -37,8 +39,10 @@ VALUE_PICKS_MAX = 4           # players priced between ROOKIE_MAX and PREMIUM_MI
 PREMIUM_MIN_EXP_GAMES = 17.0  # injury-prone premiums (fewer expected games) left out
 VALUE_FULL_GAMES = 18.0       # a value pick counts in full only if expected to play this many games
 CLUB_MAX = 3                  # most players from one club across the 30
-BYE_FIELD_MAX = 6             # most of the 22 on-field players sharing a bye round
-BYE_SQUAD_MAX = 8             # most of the 30 sharing a bye round
+BYE_FIELD_MAX = None          # most of the 22 on-field players sharing a bye round (None = off). 2027 has no
+BYE_SQUAD_MAX = None          # early byes (Opening Round scrapped); mid-season byes R11-R15 are left to trades
+MUST_HAVE = ["Green, Tom", "Martin, Nic"]   # forced in (database spellings)
+DEF_PREMIUMS_MIN = 4          # at least this many premium defenders on field (defence is where the points are)
 BENCH_WEIGHT = 0.2            # bench players count this much of their expected points
 GAMES = 23
 
@@ -112,8 +116,15 @@ def solve(d):
         add((d.team2027.values[pi] == club) & squad, 0, CLUB_MAX)
     for rnd, off in bye_rounds().items():
         on_bye = d.team2027.isin(off).values[pi]
-        add(on_bye & (slot_kind == "field"), 0, BYE_FIELD_MAX)
-        add(on_bye & squad, 0, BYE_SQUAD_MAX)
+        if BYE_FIELD_MAX is not None:
+            add(on_bye & (slot_kind == "field"), 0, BYE_FIELD_MAX)
+        if BYE_SQUAD_MAX is not None:
+            add(on_bye & squad, 0, BYE_SQUAD_MAX)
+    for name in MUST_HAVE:
+        hit = d.displayName.values[pi] == name
+        assert hit.any(), f"must-have player not found (or left out as injury-prone): {name}"
+        add(hit & squad, 1, 1)
+    add((slot_line == "DEF") & (slot_kind == "field") & (d.tier.values[pi] == "premium"), DEF_PREMIUMS_MIN, FIELD["DEF"])
 
     res = milp(c, constraints=LinearConstraint(np.vstack(A), lo, hi), integrality=np.ones(n),
                bounds=Bounds(0, 1), options={"time_limit": 120})
@@ -130,6 +141,9 @@ def solve(d):
 
 
 def main():
+    global DEF_PREMIUMS_MIN
+    if len(sys.argv) > 1:                                     # e.g. python3 models/classic_mock_2027.py 5
+        DEF_PREMIUMS_MIN = int(sys.argv[1])
     d, dropped = load()
     t = solve(d)
     byes = bye_rounds()
