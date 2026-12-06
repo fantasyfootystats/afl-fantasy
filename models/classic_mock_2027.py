@@ -6,8 +6,11 @@ Matt's selection logic (7 Dec 2026):
   projected average too, scaled down if the model expects them to miss games.
 - Rookies ranked by job security: expected games x projected average, so a cheap player only counts for the
   games the model expects him to play.
-- Must-haves forced in (Tom Green and Nic Martin at their discounted prices).
-- Guns in defence: at least DEF_PREMIUMS_MIN premium defenders on field, even at the expense of other lines.
+- Must-haves forced in (Tom Green and Nic Martin at their discounted prices; Dougie Cochrane, pick 1, for minutes).
+- On-field shape per line (FIELD_MIX): DEF 4 guns / 1 value / 1 rookie; MID 5 guns / 1 value / 2 rookies;
+  RUC 2 guns (set and forget); FWD 1-2 value and 1-2 rookies, guns for the rest. Defence is where the points
+  are, so it gets its guns even at the expense of other lines. Forward guns are scarcer, so a forward counts
+  as a gun from FWD_PREMIUM_MIN.
 - Cap players per club. Byes: 2027 has no early byes, and mid-season byes are left to trades (rule switched off).
 - The captain scores double, so the best on-field player counts twice (this is what pays for a top gun).
 
@@ -35,15 +38,23 @@ UTILITY = 1                                   # one bench utility, any position
 # ---- Matt's selection rules (change and rerun) ----
 ROOKIE_MAX = 400_000          # at or below: a rookie / cash cow, judged on job security
 PREMIUM_MIN = 950_000         # at or above: a premium (the guns)
+FWD_PREMIUM_MIN = 850_000     # forwards: a gun from this price (few forwards are priced over $950k)
 VALUE_PICKS_MAX = 4           # players priced between ROOKIE_MAX and PREMIUM_MIN
 PREMIUM_MIN_EXP_GAMES = 17.0  # injury-prone premiums (fewer expected games) left out
 VALUE_FULL_GAMES = 18.0       # a value pick counts in full only if expected to play this many games
 CLUB_MAX = 3                  # most players from one club across the 30
 BYE_FIELD_MAX = None          # most of the 22 on-field players sharing a bye round (None = off). 2027 has no
 BYE_SQUAD_MAX = None          # early byes (Opening Round scrapped); mid-season byes R11-R15 are left to trades
-MUST_HAVE = ["Green, Tom", "Martin, Nic"]   # forced in (database spellings)
-DEF_PREMIUMS_MIN = 4          # at least this many premium defenders on field (defence is where the points are)
+MUST_HAVE = ["Green, Tom", "Martin, Nic", "Cochrane, Dougie"]   # forced in (database spellings)
+FIELD_MIX = {                 # on-field (min, max) of each tier per line; Matt 7 Dec 2026
+    "DEF": {"premium": (4, 4), "value": (1, 1), "rookie": (1, 1)},
+    "MID": {"premium": (5, 5), "value": (1, 1), "rookie": (2, 2)},
+    "RUC": {"premium": (2, 2)},
+    "FWD": {"value": (1, 2), "rookie": (1, 2)},  # the rest guns
+}
 BENCH_WEIGHT = 0.2            # bench players count this much of their expected points
+ROOKIE_WEIGHT = 1.0           # >1 weights rookies above their expected points (cash generation for upgrades);
+                              # 1.5-2 buys better rookies but costs Sheezel
 GAMES = 23
 
 
@@ -59,11 +70,14 @@ def load():
     rookie = d.price2027 <= ROOKIE_MAX
     value = (d.price2027 > ROOKIE_MAX) & (d.price2027 < PREMIUM_MIN)
     d["field_value"] = np.select([rookie, value],
-                                 [d.proj_avg * d.security, d.proj_avg * (d.exp_games / VALUE_FULL_GAMES).clip(0, 1)],
+                                 [ROOKIE_WEIGHT * d.proj_avg * d.security,
+                                  d.proj_avg * (d.exp_games / VALUE_FULL_GAMES).clip(0, 1)],
                                  d.proj_avg)
-    d["bench_value"] = BENCH_WEIGHT * d.proj_avg * d.security
+    d["bench_value"] = BENCH_WEIGHT * np.where(rookie, ROOKIE_WEIGHT, 1) * d.proj_avg * d.security
     d["tier"] = np.select([rookie, d.price2027 >= PREMIUM_MIN], ["rookie", "premium"], "value")
-    injury_prone = (d.tier == "premium") & (d.exp_games < PREMIUM_MIN_EXP_GAMES)
+    d["fwd_tier"] = np.where((d.tier == "value") & (d.price2027 >= FWD_PREMIUM_MIN), "premium", d.tier)
+    injury_prone = (d.fwd_tier == "premium") & (d.exp_games < PREMIUM_MIN_EXP_GAMES) & \
+        ~d.displayName.isin(MUST_HAVE)
     return d[~injury_prone].reset_index(drop=True), d[injury_prone]
 
 
@@ -111,7 +125,9 @@ def solve(d):
         add((slot_line == ln) & (slot_kind == "bench"), k, k)
     add(slot_line == "UTL", UTILITY, UTILITY)
     A.append(d.price2027.values[pi] * squad); lo.append(0); hi.append(SALARY_CAP)
-    add((d.tier.values[pi] == "value") & squad, 0, VALUE_PICKS_MAX)
+    # tier as it counts in each slot: forwards are guns from FWD_PREMIUM_MIN
+    slot_tier = np.where(np.array([v[1] for v in var]) == "FWD", d.fwd_tier.values[pi], d.tier.values[pi])
+    add((slot_tier == "value") & squad, 0, VALUE_PICKS_MAX)
     for club in d.team2027.unique():
         add((d.team2027.values[pi] == club) & squad, 0, CLUB_MAX)
     for rnd, off in bye_rounds().items():
@@ -124,7 +140,10 @@ def solve(d):
         hit = d.displayName.values[pi] == name
         assert hit.any(), f"must-have player not found (or left out as injury-prone): {name}"
         add(hit & squad, 1, 1)
-    add((slot_line == "DEF") & (slot_kind == "field") & (d.tier.values[pi] == "premium"), DEF_PREMIUMS_MIN, FIELD["DEF"])
+    for ln, mix in FIELD_MIX.items():
+        on = (slot_line == ln) & (slot_kind == "field")
+        for tier, (a, b) in mix.items():
+            add(on & (slot_tier == tier), a, b)
 
     res = milp(c, constraints=LinearConstraint(np.vstack(A), lo, hi), integrality=np.ones(n),
                bounds=Bounds(0, 1), options={"time_limit": 120})
@@ -137,13 +156,11 @@ def solve(d):
     t["captain"] = t.index == captain
     t["line"] = [p[1] for p in pick]
     t["slot"] = [p[2] for p in pick]
+    t["tier"] = np.where(t.line == "FWD", t.fwd_tier, t.tier)
     return t
 
 
 def main():
-    global DEF_PREMIUMS_MIN
-    if len(sys.argv) > 1:                                     # e.g. python3 models/classic_mock_2027.py 5
-        DEF_PREMIUMS_MIN = int(sys.argv[1])
     d, dropped = load()
     t = solve(d)
     byes = bye_rounds()

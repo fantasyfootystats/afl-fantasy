@@ -16,7 +16,7 @@ python3 models/project_2027.py        # 2027 projections -> models/output/projec
 python3 models/classic_mock_2027.py   # mock Classic starting team from the projections + prices -> models/output/classic_mock_2027.csv
 ```
 
-`classic_mock_2027.py` picks the 30 that maximise projected on-field points under the $18.4m cap with Matt's Classic rules at the top of the file: mostly guns and rookies (at most 4 picks between $400k and $950k), must-haves forced in (Tom Green, Nic Martin), at least 4 premium defenders on field, premiums by projected average with injury-prone ones (under 17 expected games) left out, rookies by job security (expected games x projected average), captain counted twice, at most 3 per club. 2027 has no early byes (Opening Round scrapped), so the bye rule is off; mid-season byes (R11-R15) are left to trades. `python3 models/classic_mock_2027.py 5` sets the minimum premium defenders.
+`classic_mock_2027.py` picks the 30 that maximise projected on-field points under the $18.4m cap with Matt's Classic rules at the top of the file: on-field shape per line (DEF 4 guns / 1 value / 1 rookie; MID 5 / 1 / 2; RUC 2 guns; FWD 1-2 value, 1-2 rookies, guns for the rest, a forward counting as a gun from $850k), must-haves forced in (Tom Green, Nic Martin, Dougie Cochrane), premiums by projected average with injury-prone ones (under 17 expected games) left out, rookies by job security (expected games x projected average), captain counted twice, at most 3 per club. 2027 has no early byes (Opening Round scrapped), so the bye rule is off; mid-season byes (R11-R15) are left to trades.
 
 Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 
