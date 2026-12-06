@@ -12,7 +12,11 @@ python3 scripts/drafts.py   # draft history 2005-2026 -> drafts
 python3 scripts/check.py   # integrity checks
 python3 scripts/check_identities.py   # player identity sense checks -> reports/identity_checks.csv
 python3 scripts/check_junior_data.py  # state-league / U18 data coverage for the 2027 young-player pool -> reports/junior_data_2027.csv
+python3 models/project_2027.py        # 2027 projections -> models/output/projections_2027.csv
+python3 models/classic_mock_2027.py   # mock Classic starting team from the projections + prices -> models/output/classic_mock_2027.csv
 ```
+
+`classic_mock_2027.py` picks the 30 that maximise projected on-field points under the $18.4m cap with Matt's Classic rules at the top of the file: mostly guns and rookies (at most 4 picks between $400k and $950k), premiums by projected average with injury-prone ones (under 17 expected games) left out, rookies by job security (expected games x projected average), captain counted twice, at most 3 per club and at most 6 on-field / 8 in the squad sharing a 2027 bye round (R11-R15).
 
 Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 
@@ -21,7 +25,7 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 | Folder | What's in it |
 |---|---|
 | `data/raw/` | Matt's master exports as of end of 2026, untouched |
-| `data/sources/` | Outside data: `wikipedia/` draft history 2005–25; `afl_drafts_2026.txt` 2026 mid-season, national and rookie drafts (same format); `dfs/` DFS Australia AFL Fantasy spreadsheets 2023–26; AFL Tables via the [AFL-Data-Analysis](https://github.com/akareen/AFL-Data-Analysis) scrape, AFL Tables 2026 Opening Round pages, Zero Hanger 2027 fixture); `afl_fantasy_positions_2027.xlsx` official AFL Fantasy 2027 positions (from Matt, 28 Nov 2026) |
+| `data/sources/` | Outside data: `wikipedia/` draft history 2005–25; `afl_drafts_2026.txt` 2026 mid-season, national and rookie drafts (same format); `dfs/` DFS Australia AFL Fantasy spreadsheets 2023–26; AFL Tables via the [AFL-Data-Analysis](https://github.com/akareen/AFL-Data-Analysis) scrape, AFL Tables 2026 Opening Round pages, Zero Hanger 2027 fixture); `afl_fantasy_positions_2027.xlsx` official AFL Fantasy 2027 positions (from Matt, 28 Nov 2026); `afl_fantasy_prices_2027.txt` AFL Fantasy Classic 2027 prices and positions for all 788 players (AFL.com.au, 7 Dec 2026, one block per club) |
 | `data/reference/` | Hand-maintained lookups: `venues.csv` (canonical venue names, sponsor aliases, timezones), `list_changes_2027.csv`, `list_additions_2027.csv` (category B rookies, SSP / rookie signings and other additions; `newPlayer` = True forces a new player when an old one shares the name), `fantasy_name_links_2027.csv` (AFL Fantasy spelling → database name; Matt keeps the database spelling), `draft_links.csv` (hand-checked draft pick → playerId corrections; blank = not an AFL player), `drop_rows.csv` (hand-checked bad stat rows removed by the build) |
 | `data/clean/` | The tables to use |
 
@@ -31,7 +35,7 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - **stats** — one row per player per game, regular season, 2005–2026. Full league for every season. `subs` is On/Off (2011–15 and 2021–25). In 2023–25 Matt also marked "Off" for players who left injured and didn't return (about 70 a season), so treat Off as "didn't finish". 2020 is scaled up from 16-minute quarters.
 - **validGames** — stats filtered by: no sub on/off, `pctPlayed >= VALID_MIN_TOG` (25, set in `build.py`). All players, including retired. To become per game version (Classic / WAFL / Shiva) once 2027 rules are set.
 - **validGames_legacy** — Matt's original validGames for comparison (mostly current players, mixed historical rules).
-- **players** — every player in stats plus undebuted squad players (blank `playerId`). Matt's columns kept; adds `firstSeason`, `lastSeason`, `team2027`, `status2027`, `active2027`, `position2027` (official AFL Fantasy 2027 position, e.g. `DEF/MID`; RUCK written RUC as in DFS). The Nov 2026 draftees and category B rookies are on the 2027 lists (`status2027` e.g. `national draft pick 7`); re-drafted players keep their ID. Every player in AFL Fantasy 2027 (785) is on a 2027 list; the build stops on any new name mismatch so it can be confirmed first. Listed but not in the game: Finnbarr Roarty, Oliver Purcell (category B).
+- **players** — every player in stats plus undebuted squad players (blank `playerId`). Matt's columns kept; adds `firstSeason`, `lastSeason`, `team2027`, `status2027`, `active2027`, `position2027` (official AFL Fantasy 2027 position, e.g. `DEF/MID`; RUCK written RUC as in DFS), `price2027` (Classic starting price, $) and `pricedAt2027` (the average the price is set at). Prices are for Classic only (salary cap $18.4m); WAFL and Shiva are drafts and ignore them. The Nov 2026 draftees and category B rookies are on the 2027 lists (`status2027` e.g. `national draft pick 7`); re-drafted players keep their ID. Every player in AFL Fantasy 2027 (788 priced, 7 Dec 2026) is on a 2027 list; the price list's positions must agree with the 28 Nov positions sheet; the build stops on any new name mismatch so it can be confirmed first. Listed but not in the game: Finnbarr Roarty, Oliver Purcell (category B).
 - **player_id_aliases** — old IDs that now point to another ID.
 - **dfs_preseason** — DFS Australia AFL Fantasy pre-season sheets 2023–2026: one row per player per season with starting price, ownership, position, Champion Data ID, and the previous AFL season (games incl. finals, average, regular-season average, CBA%, PPM). DFS excludes games under 50% TOG. Matched to playerId for every player with AFL games (regular-season averages agree with stats 99.96%).
 - **drafts** — every national, rookie, pre-season, mid-season and mini-draft pick 2005–2026 (Wikipedia; 2026 from SEN / Zero Hanger / AFL.com.au, AFL.com.au spellings), with club, pick, league drafted from (junior / state league / re-listed AFL), `firstSeason`, `ageAtDraft` (players who debuted), `playerId` where the player has played AFL, and `isFirstDraft` (false for re-listings and later re-drafts). A few 2008 rookie picks were unreadable on Wikipedia and are missing.
@@ -57,9 +61,11 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - Nov 2026 (positions import): Will Graham (Gold Coast) had been marked delisted in place of Caleb Graham; list-change matching now checks first name before active status. Added 16 players found on the AFL Fantasy 2027 list but missing from the 2027 lists (Essendon's Banfield / Sellers / Kreuger, Cunningham to Adelaide, Mirkov and Bell to GWS, Bedendo to Fremantle, Keeler to Port, Liam Jones (ex-Bulldogs) to Gold Coast, plus 7 new players with no AFL games).
 - AFL Fantasy's 2027 sheet looks wrong for two players' 2026 lines: Nick Madden (GWS) shows 0 games (we have 9), and Sydney's Maximus King carries St Kilda Max King's 2026 average. Only the positions are used.
 
+- Dec 2026 (prices import): 3 players new to the AFL Fantasy list added as category B rookies: Kobe Williams (Adelaide), Joshua Edwards (Brisbane), Evan Boyle (Richmond). The game writes St Kilda's Gustavo Teixeira as Gus; the database keeps Gustavo (Matt 7 Dec 2026).
+
 ## Still to do
 
-- Supplemental (SSP) and further category B signings to March. Re-run the AFL Fantasy positions when the game updates its list. How 8 of the Nov 2026 additions joined their club isn't checked yet (marked `listed`). Swap in Wikipedia's 2026 draft tables once filled (league for the two father-son picks is a guess).
+- Supplemental (SSP) and further category B signings to March. Re-run the AFL Fantasy positions and prices when the game updates its list (new players come in at $230k). How 8 of the Nov 2026 additions joined their club isn't checked yet (marked `listed`). Swap in Wikipedia's 2026 draft tables once filled (league for the two father-son picks is a guess).
 - 2026 state-league / Talent League averages for draftees: come with DFS Australia's 2027 pre-season sheet. When adding it, join undebuted players by name/CD ID too (young_players.py joins on playerId only).
 - 2027 rounds 17–24 dates/times once confirmed.
 - Team scores and attendance missing for 2023–2026.

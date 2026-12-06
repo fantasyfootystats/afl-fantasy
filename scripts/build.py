@@ -450,10 +450,73 @@ def apply_positions_2027(p):
     return p
 
 
+def first_last(name):
+    """'Last, First' -> normalised 'firstlast' (AFL Fantasy's price list writes names First Last)."""
+    last, _, first = str(name).partition(",")
+    return norm(first + last)
+
+
+def read_prices_2027():
+    """data/sources/afl_fantasy_prices_2027.txt: one block per club ('## Club'), rows
+    player|position|price ($000)|2026 average|2026 games|priced at."""
+    rows, club = [], None
+    for line in (SRC / "afl_fantasy_prices_2027.txt").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            club = line[3:].strip()
+        elif line.strip() and not line.startswith("#"):
+            name, pos, price, avg, games, priced_at = line.split("|")
+            rows.append({"fantasyName": name, "team2027": club, "position": pos, "price": int(price) * 1000,
+                         "avg2026": float(avg) if avg else None, "games2026": int(games) if games else None,
+                         "pricedAt": float(priced_at)})
+    f = pd.DataFrame(rows)
+    assert set(f.team2027) <= set(FANTASY_TEAM.values()), f"unknown clubs: {set(f.team2027) - set(FANTASY_TEAM.values())}"
+    return f
+
+
+def apply_prices_2027(p):
+    """AFL Fantasy Classic 2027 starting prices (AFL.com.au, 7 Dec 2026) -> price2027, pricedAt2027.
+    Prices only matter for Classic (salary cap $18.4m); WAFL and Shiva are drafts. Matched on name + 2027 club the
+    same way as the positions, with fantasy_name_links_2027.csv for spellings Matt keeps differently. The list
+    also carries each player's position, which must agree with position2027 (positions sheet, 28 Nov 2026) where
+    both exist; players new to the price list take their position from it."""
+    f = read_prices_2027()
+    links = pd.read_csv(REF / "fantasy_name_links_2027.csv")
+    team_of = {c: t for c, t in FANTASY_TEAM.items()}
+    link = {(first_last(r.fantasyName), team_of[r.team]): first_last(r.displayName) for r in links.itertuples()}
+    f["key"] = [link.get((norm(r.fantasyName), r.team2027), norm(r.fantasyName)) + "|" + r.team2027
+                for r in f.itertuples()]
+
+    listed = p[p.active2027 == True]  # noqa: E712
+    key = listed.displayName.map(first_last) + "|" + listed.team2027
+    assert key.is_unique, f"two listed players share a name and club: {key[key.duplicated()].tolist()}"
+    idx = pd.Series(listed.index, index=key.values)
+    miss = f[~f.key.isin(idx.index)]
+    assert miss.empty, ("AFL Fantasy price list players not matched to a 2027 list (check spelling with Matt, then add "
+                        "to fantasy_name_links_2027.csv or list_additions_2027.csv):\n"
+                        + miss[["fantasyName", "team2027", "position", "price"]].to_string(index=False))
+    assert f.key.is_unique, f"player twice in the price list: {f.key[f.key.duplicated()].tolist()}"
+    rows = idx[f.key].values
+    old = p.loc[rows, "position2027"].values
+    clash = pd.notna(old) & (old != f.position.values)
+    assert not clash.any(), ("price list position differs from position2027:\n"
+                             + f.loc[clash, ["fantasyName", "team2027", "position"]].assign(
+                                 position2027=old[clash]).to_string(index=False))
+    p["price2027"] = pd.array([pd.NA] * len(p), dtype="Int64")
+    p["pricedAt2027"] = None
+    p.loc[rows, "price2027"] = f.price.values
+    p.loc[rows, "pricedAt2027"] = f.pricedAt.values
+    p.loc[rows, "position2027"] = f.position.values
+    none = p[(p.active2027 == True) & p.price2027.isna()]  # noqa: E712
+    print(f"AFL Fantasy 2027 prices: {len(f)} players (new positions from the price list: {int((~pd.notna(old)).sum())});"
+          f" listed but not priced: {none.displayName.tolist()}")
+    return p
+
+
 def main():
     games = build_games()
     stats, new_ids = build_stats(games)
     players = apply_positions_2027(apply_drafts_2026(apply_list_changes(build_players(stats, new_ids))))
+    players = apply_prices_2027(players)
     valid = build_valid(stats, games)
     games = pd.concat([games, fixture_2027()], ignore_index=True)
     _, alias = venue_lookup()

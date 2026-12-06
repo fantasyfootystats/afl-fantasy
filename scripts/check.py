@@ -28,6 +28,10 @@ checks = {
     "every 2027-listed player has a valid 2027 position or is a known exception (not in AFL Fantasy)":
         p[p.active2027 == True].position2027.dropna().str.fullmatch(r"(DEF|MID|RUC|FWD)(/(DEF|MID|RUC|FWD))?").all() and  # noqa: E712
         set(p[(p.active2027 == True) & p.position2027.isna()].displayName) <= {"Roarty, Finnbarr", "Purcell, Oliver"},  # noqa: E712
+    "every 2027 position is priced (Classic $230k-$1.3m), 788 players, unpriced only the known exceptions":
+        p.price2027.notna().sum() == 788 and p.price2027.dropna().between(230_000, 1_300_000).all() and
+        set(p[(p.active2027 == True) & p.price2027.isna()].displayName) <= {"Roarty, Finnbarr", "Purcell, Oliver"} and  # noqa: E712
+        (p.position2027.notna() == p.price2027.notna()).all(),
     "validGames has no subs and TOG >= 25": v.gameId.isin(s.gameId).all() and (v.pctPlayed >= 25).all(),
 }
 for name, ok in checks.items():
