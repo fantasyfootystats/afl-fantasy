@@ -11,7 +11,7 @@ v = pd.read_csv(C / "validGames.csv")
 
 # team score minus the players' goals and behinds = rushed behinds (0-12), per team-game
 _pts = s.assign(pts=s.goals.fillna(0) * 6 + s.behinds.fillna(0)).groupby(["gameId", "team"]).pts.sum()
-_tg = pd.concat([g[g.year.between(2023, 2026)][["gameId", t, f"{t}Score"]].set_axis(["gameId", "team", "score"], axis=1)
+_tg = pd.concat([g[g.year.between(2005, 2026)][["gameId", t, f"{t}Score"]].set_axis(["gameId", "team", "score"], axis=1)
                  for t in ("homeTeam", "awayTeam")]).set_index(["gameId", "team"])
 _rushed = (_tg.score - _pts).dropna()
 
@@ -40,7 +40,7 @@ checks = {
         (p.position2027.notna() == p.price2027.notna()).all(),
     "every 2005-2026 game has scores and kick-off time; attendance from 2007": g[g.year <= 2026][["homeTeamScore", "awayTeamScore"]].notna().all().all()
         and (g[g.year <= 2026].startTime != "00:00").all() and g[g.year.between(2007, 2026)].attendance.notna().all(),
-    "2023-26 team scores agree with players' goals and behinds (0-12 rushed)": _rushed.between(0, 12).all() and len(_rushed) >= 1650,
+    "team scores agree with players' goals and behinds, 2005-26 (0-12 rushed)": _rushed.between(0, 12).all() and len(_rushed) == 2 * len(g[g.year <= 2026]),
     "validGames has no subs and TOG >= 25": v.gameId.isin(s.gameId).all() and (v.pctPlayed >= 25).all(),
 }
 for name, ok in checks.items():

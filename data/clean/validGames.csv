@@ -47896,7 +47896,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R0606,2011,R06,2010672367,"Crameri, Stewart",Essendon,Gold Coast,home,Docklands,2011-05-01,94,101
 2011R0606,2011,R06,2010722670,"Hardingham, Kyle",Essendon,Gold Coast,home,Docklands,2011-05-01,92,76
 2011R0606,2011,R06,2011723674,"Heppell, Dyson",Essendon,Gold Coast,home,Docklands,2011-05-01,78,83
-2011R0606,2011,R06,2011723717,"Hibberd, Michael",Essendon,Gold Coast,home,Docklands,2011-05-01,96,55
+2011R0606,2011,R06,2011723717,"Hibberd, Michael",Essendon,Gold Coast,home,Docklands,2011-05-01,90,68
 2011R0606,2011,R06,2001722269,"Hille, David",Essendon,Gold Coast,home,Docklands,2011-05-01,77,89
 2011R0606,2011,R06,2008723099,"Hooker, Cale",Essendon,Gold Coast,home,Docklands,2011-05-01,96,106
 2011R0606,2011,R06,2010723845,"Howlett, Ben",Essendon,Gold Coast,home,Docklands,2011-05-01,77,117
@@ -49816,7 +49816,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R1207,2011,R12,2010672367,"Crameri, Stewart",Essendon,Fremantle,away,Subiaco,2011-06-12,78,41
 2011R1207,2011,R12,2010722670,"Hardingham, Kyle",Essendon,Fremantle,away,Subiaco,2011-06-12,97,54
 2011R1207,2011,R12,2011723674,"Heppell, Dyson",Essendon,Fremantle,away,Subiaco,2011-06-12,75,52
-2011R1207,2011,R12,2011723717,"Hibberd, Michael",Essendon,Fremantle,away,Subiaco,2011-06-12,85,40
+2011R1207,2011,R12,2011723717,"Hibberd, Michael",Essendon,Fremantle,away,Subiaco,2011-06-12,91,70
 2011R1207,2011,R12,2001722269,"Hille, David",Essendon,Fremantle,away,Subiaco,2011-06-12,89,101
 2011R1207,2011,R12,2008723099,"Hooker, Cale",Essendon,Fremantle,away,Subiaco,2011-06-12,99,43
 2011R1207,2011,R12,2010723845,"Howlett, Ben",Essendon,Fremantle,away,Subiaco,2011-06-12,74,83
@@ -49977,7 +49977,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R1303,2011,R13,1993707514,"Fletcher, Dustin",Essendon,North Melbourne,home,Docklands,2011-06-18,95,46
 2011R1303,2011,R13,2010722670,"Hardingham, Kyle",Essendon,North Melbourne,home,Docklands,2011-06-18,95,38
 2011R1303,2011,R13,2011723674,"Heppell, Dyson",Essendon,North Melbourne,home,Docklands,2011-06-18,82,58
-2011R1303,2011,R13,2011723717,"Hibberd, Michael",Essendon,North Melbourne,home,Docklands,2011-06-18,86,103
+2011R1303,2011,R13,2011723717,"Hibberd, Michael",Essendon,North Melbourne,home,Docklands,2011-06-18,91,80
 2011R1303,2011,R13,2008723099,"Hooker, Cale",Essendon,North Melbourne,home,Docklands,2011-06-18,52,16
 2011R1303,2011,R13,2010723845,"Howlett, Ben",Essendon,North Melbourne,home,Docklands,2011-06-18,76,82
 2011R1303,2011,R13,2009727654,"Hurley, Michael",Essendon,North Melbourne,home,Docklands,2011-06-18,86,103
@@ -50216,7 +50216,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R1401,2011,R14,2007682836,"Davey, Alwyn",Essendon,Hawthorn,away,M.C.G.,2011-06-24,92,63
 2011R1401,2011,R14,1993707514,"Fletcher, Dustin",Essendon,Hawthorn,away,M.C.G.,2011-06-24,100,44
 2011R1401,2011,R14,2011723674,"Heppell, Dyson",Essendon,Hawthorn,away,M.C.G.,2011-06-24,90,81
-2011R1401,2011,R14,2011723717,"Hibberd, Michael",Essendon,Hawthorn,away,M.C.G.,2011-06-24,83,40
+2011R1401,2011,R14,2011723717,"Hibberd, Michael",Essendon,Hawthorn,away,M.C.G.,2011-06-24,94,51
 2011R1401,2011,R14,2001722269,"Hille, David",Essendon,Hawthorn,away,M.C.G.,2011-06-24,91,74
 2011R1401,2011,R14,2007725691,"Hocking, Heath",Essendon,Hawthorn,away,M.C.G.,2011-06-24,82,110
 2011R1401,2011,R14,2010723845,"Howlett, Ben",Essendon,Hawthorn,away,M.C.G.,2011-06-24,77,49
@@ -50697,7 +50697,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R1505,2011,R15,1993707514,"Fletcher, Dustin",Essendon,Geelong,home,Docklands,2011-07-02,99,66
 2011R1505,2011,R15,2010722670,"Hardingham, Kyle",Essendon,Geelong,home,Docklands,2011-07-02,82,70
 2011R1505,2011,R15,2011723674,"Heppell, Dyson",Essendon,Geelong,home,Docklands,2011-07-02,87,100
-2011R1505,2011,R15,2011723717,"Hibberd, Michael",Essendon,Geelong,home,Docklands,2011-07-02,95,77
+2011R1505,2011,R15,2011723717,"Hibberd, Michael",Essendon,Geelong,home,Docklands,2011-07-02,91,68
 2011R1505,2011,R15,2001722269,"Hille, David",Essendon,Geelong,home,Docklands,2011-07-02,90,66
 2011R1505,2011,R15,2007725691,"Hocking, Heath",Essendon,Geelong,home,Docklands,2011-07-02,86,119
 2011R1505,2011,R15,2010723845,"Howlett, Ben",Essendon,Geelong,home,Docklands,2011-07-02,75,119
@@ -50977,7 +50977,7 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2011R1604,2011,R16,1993707514,"Fletcher, Dustin",Essendon,Richmond,home,M.C.G.,2011-07-09,97,63
 2011R1604,2011,R16,2010722670,"Hardingham, Kyle",Essendon,Richmond,home,M.C.G.,2011-07-09,98,64
 2011R1604,2011,R16,2011723674,"Heppell, Dyson",Essendon,Richmond,home,M.C.G.,2011-07-09,87,102
-2011R1604,2011,R16,2011723717,"Hibberd, Michael",Essendon,Richmond,home,M.C.G.,2011-07-09,94,50
+2011R1604,2011,R16,2011723717,"Hibberd, Michael",Essendon,Richmond,home,M.C.G.,2011-07-09,89,62
 2011R1604,2011,R16,2001722269,"Hille, David",Essendon,Richmond,home,M.C.G.,2011-07-09,93,89
 2011R1604,2011,R16,2007725691,"Hocking, Heath",Essendon,Richmond,home,M.C.G.,2011-07-09,73,91
 2011R1604,2011,R16,2010723845,"Howlett, Ben",Essendon,Richmond,home,M.C.G.,2011-07-09,73,80
@@ -161608,90 +161608,90 @@ gameId,year,round,playerId,displayName,team,opposition,homeaway,venue,date,pctPl
 2025R0206,2025,R02,2020794973,"Owies, Matthew",West Coast,Brisbane,away,Gabba,2025-03-23,84,69
 2025R0206,2025,R02,2024010801,"Reid, Harley",West Coast,Brisbane,away,Gabba,2025-03-23,79,56
 2025R0206,2025,R02,2018829119,"Ryan, Liam",West Coast,Brisbane,away,Gabba,2025-03-23,86,78
-2025R0207,2025,R02,2021666343,"Bowey, Jake",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,78,93
-2025R0207,2025,R02,2019677190,"Chandler, Kade",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,117
-2025R0207,2025,R02,2018705341,"Fritsch, Bayley",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,85,21
-2025R0207,2025,R02,2011718646,"Gawn, Max",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,84,63
-2025R0207,2025,R02,2025010904,"Henderson, Jack",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,78,68
-2025R0207,2025,R02,2024000101,"Howes, Blake",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,75,48
-2025R0207,2025,R02,2015765853,"Langdon, Ed",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,83,66
-2025R0207,2025,R02,2015761111,"Lever, Jake",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,79,40
-2025R0207,2025,R02,2025010903,"Lindsay, Xavier",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,80,80
-2025R0207,2025,R02,2011779716,"McDonald, Tom",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,100,43
-2025R0207,2025,R02,2016799932,"Oliver, Clayton",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,114
-2025R0207,2025,R02,2016803810,"Petracca, Christian",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,86,89
-2025R0207,2025,R02,2018802450,"Petty, Harrison",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,100,30
-2025R0207,2025,R02,2020821360,"Rivers, Trent",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,79,59
-2025R0207,2025,R02,2014831646,"Salem, Christian",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,89,97
-2025R0207,2025,R02,2021838158,"Sharp, Harry",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,83,46
-2025R0207,2025,R02,2018831644,"Spargo, Charlie",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,74,42
-2025R0207,2025,R02,2019831764,"Sparrow, Tom",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,81,76
-2025R0207,2025,R02,2022130601,"Turner, Daniel",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,71,41
-2025R0207,2025,R02,2013864812,"Viney, Jack",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,77,80
-2025R0207,2025,R02,2023030801,"van Rooyen, Jacob",Melbourne,Fremantle,away,Perth Stadium,2025-03-23,76,58
-2025R0207,2025,R02,2021671581,"Comben, Charlie",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,95,82
-2025R0207,2025,R02,2013679173,"Corr, Aidan",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,87,63
-2025R0207,2025,R02,2022060501,"Curtis, Paul",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,110
-2025R0207,2025,R02,2015685477,"Daniel, Caleb",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,83,114
-2025R0207,2025,R02,2011688430,"Darling, Jack",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,84,72
-2025R0207,2025,R02,2018687507,"Davies-Uniacke, Luke",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,87,86
-2025R0207,2025,R02,2023200901,"Hansen, Robert Jnr",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,73,50
-2025R0207,2025,R02,2025010601,"Konstanty, Jacob",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,55,34
-2025R0207,2025,R02,2017767879,"Larkey, Nick",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,89,64
-2025R0207,2025,R02,2014771514,"McDonald, Luke",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,83,57
-2025R0207,2025,R02,2024010402,"McKercher, Colby",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,77,60
-2025R0207,2025,R02,2025010602,"O'Sullivan, Finn",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,79,33
-2025R0207,2025,R02,2011807692,"Parker, Luke",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,77,75
-2025R0207,2025,R02,2024010403,"Pink, Toby",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,90,68
-2025R0207,2025,R02,2021805517,"Powell, Tom",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,73,98
-2025R0207,2025,R02,2019839062,"Scott, Bailey",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,84,81
-2025R0207,2025,R02,2023010301,"Sheezel, Harry",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,89,102
-2025R0207,2025,R02,2017831292,"Simpkin, Jy",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,81
-2025R0207,2025,R02,2016849998,"Tucker, Darcy",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,62
-2025R0207,2025,R02,2020881875,"Xerri, Tristan",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,85,90
-2025R0207,2025,R02,2017901846,"Zurhaar, Cameron",North Melbourne,Fremantle,away,Perth Stadium,2025-03-23,82,86
-2025R0208,2025,R02,2022080201,"Amiss, Jye",Fremantle,North Melbourne,away,Docklands,2025-03-23,91,44
-2025R0208,2025,R02,2018667843,"Banfield, Bailey",Fremantle,North Melbourne,away,Docklands,2025-03-23,79,33
-2025R0208,2025,R02,2017662192,"Bolton, Shai",Fremantle,North Melbourne,away,Docklands,2025-03-23,77,46
-2025R0208,2025,R02,2018669647,"Brayshaw, Andrew",Fremantle,North Melbourne,away,Docklands,2025-03-23,86,77
-2025R0208,2025,R02,2021673890,"Chapman, Heath",Fremantle,North Melbourne,away,Docklands,2025-03-23,75,57
-2025R0208,2025,R02,2019674146,"Clark, Jordan",Fremantle,North Melbourne,away,Docklands,2025-03-23,92,83
-2025R0208,2025,R02,2017679746,"Cox, Brennan",Fremantle,North Melbourne,away,Docklands,2025-03-23,84,55
-2025R0208,2025,R02,2022030901,"Erasmus, Neil",Fremantle,North Melbourne,away,Docklands,2025-03-23,66,50
-2025R0208,2025,R02,2020708891,"Frederick, Michael",Fremantle,North Melbourne,away,Docklands,2025-03-23,83,42
-2025R0208,2025,R02,2020747780,"Jackson, Luke",Fremantle,North Melbourne,away,Docklands,2025-03-23,85,104
-2025R0208,2025,R02,2023030901,"Johnson, Matthew",Fremantle,North Melbourne,away,Docklands,2025-03-23,70,68
-2025R0208,2025,R02,2022020901,"O'Driscoll, Nathan",Fremantle,North Melbourne,away,Docklands,2025-03-23,71,79
-2025R0208,2025,R02,2013794024,"O'Meara, Jaeger",Fremantle,North Melbourne,away,Docklands,2025-03-23,88,87
-2025R0208,2025,R02,2015804220,"Pearce, Alex",Fremantle,North Melbourne,away,Docklands,2025-03-23,93,43
-2025R0208,2025,R02,2025010301,"Reid, Murphy",Fremantle,North Melbourne,away,Docklands,2025-03-23,68,50
-2025R0208,2025,R02,2017821854,"Ryan, Luke",Fremantle,North Melbourne,away,Docklands,2025-03-23,91,90
-2025R0208,2025,R02,2020833845,"Serong, Caleb",Fremantle,North Melbourne,away,Docklands,2025-03-23,87,83
-2025R0208,2025,R02,2020833450,"Sharp, Jeremy",Fremantle,North Melbourne,away,Docklands,2025-03-23,82,58
-2025R0208,2025,R02,2021849113,"Treacy, Josh",Fremantle,North Melbourne,away,Docklands,2025-03-23,92,91
-2025R0208,2025,R02,2024070702,"Voss, Patrick",Fremantle,North Melbourne,away,Docklands,2025-03-23,75,64
-2025R0208,2025,R02,2016871564,"Wagner, Corey",Fremantle,North Melbourne,away,Docklands,2025-03-23,85,81
-2025R0208,2025,R02,2020651689,"Amartey, Joel",Sydney,North Melbourne,away,Docklands,2025-03-23,73,56
-2025R0208,2025,R02,2025010402,"Bice, Riley",Sydney,North Melbourne,away,Docklands,2025-03-23,80,64
-2025R0208,2025,R02,2019663435,"Blakey, Nick",Sydney,North Melbourne,away,Docklands,2025-03-23,88,86
-2025R0208,2025,R02,2021672027,"Campbell, Braeden",Sydney,North Melbourne,away,Docklands,2025-03-23,80,64
-2025R0208,2025,R02,2017702539,"Florent, Oliver",Sydney,North Melbourne,away,Docklands,2025-03-23,79,45
-2025R0208,2025,R02,2015725767,"Hamling, Joel",Sydney,North Melbourne,away,Docklands,2025-03-23,87,51
-2025R0208,2025,R02,2025000201,"Hanily, Tom",Sydney,North Melbourne,away,Docklands,2025-03-23,66,25
-2025R0208,2025,R02,2017724516,"Hayward, Will",Sydney,North Melbourne,away,Docklands,2025-03-23,79,44
-2025R0208,2025,R02,2015728707,"Heeney, Isaac",Sydney,North Melbourne,away,Docklands,2025-03-23,87,79
-2025R0208,2025,R02,2021745011,"Jordon, James",Sydney,North Melbourne,away,Docklands,2025-03-23,82,63
-2025R0208,2025,R02,2019763449,"Ladhams, Peter",Sydney,North Melbourne,away,Docklands,2025-03-23,68,56
-2025R0208,2025,R02,2014767931,"Lloyd, Jake",Sydney,North Melbourne,away,Docklands,2025-03-23,90,99
-2025R0208,2025,R02,2018776402,"McCartin, Tom",Sydney,North Melbourne,away,Docklands,2025-03-23,94,54
-2025R0208,2025,R02,2019773410,"McLean, Hayden",Sydney,North Melbourne,away,Docklands,2025-03-23,78,59
-2025R0208,2025,R02,2016803212,"Papley, Tom",Sydney,North Melbourne,away,Docklands,2025-03-23,84,69
-2025R0208,2025,R02,2013825860,"Rampe, Dane",Sydney,North Melbourne,away,Docklands,2025-03-23,81,79
-2025R0208,2025,R02,2022110101,"Roberts, Matt",Sydney,North Melbourne,away,Docklands,2025-03-23,94,95
-2025R0208,2025,R02,2019826450,"Rowbottom, James",Sydney,North Melbourne,away,Docklands,2025-03-23,76,78
-2025R0208,2025,R02,2020878482,"Warner, Chad",Sydney,North Melbourne,away,Docklands,2025-03-23,88,129
-2025R0208,2025,R02,2023050302,"Warner, Corey",Sydney,North Melbourne,away,Docklands,2025-03-23,85,68
-2025R0208,2025,R02,2020879009,"Wicks, Sam",Sydney,North Melbourne,away,Docklands,2025-03-23,81,44
+2025R0207,2025,R02,2022080201,"Amiss, Jye",Fremantle,Sydney,home,Perth Stadium,2025-03-23,91,44
+2025R0207,2025,R02,2018667843,"Banfield, Bailey",Fremantle,Sydney,home,Perth Stadium,2025-03-23,79,33
+2025R0207,2025,R02,2017662192,"Bolton, Shai",Fremantle,Sydney,home,Perth Stadium,2025-03-23,77,46
+2025R0207,2025,R02,2018669647,"Brayshaw, Andrew",Fremantle,Sydney,home,Perth Stadium,2025-03-23,86,77
+2025R0207,2025,R02,2021673890,"Chapman, Heath",Fremantle,Sydney,home,Perth Stadium,2025-03-23,75,57
+2025R0207,2025,R02,2019674146,"Clark, Jordan",Fremantle,Sydney,home,Perth Stadium,2025-03-23,92,83
+2025R0207,2025,R02,2017679746,"Cox, Brennan",Fremantle,Sydney,home,Perth Stadium,2025-03-23,84,55
+2025R0207,2025,R02,2022030901,"Erasmus, Neil",Fremantle,Sydney,home,Perth Stadium,2025-03-23,66,50
+2025R0207,2025,R02,2020708891,"Frederick, Michael",Fremantle,Sydney,home,Perth Stadium,2025-03-23,83,42
+2025R0207,2025,R02,2020747780,"Jackson, Luke",Fremantle,Sydney,home,Perth Stadium,2025-03-23,85,104
+2025R0207,2025,R02,2023030901,"Johnson, Matthew",Fremantle,Sydney,home,Perth Stadium,2025-03-23,70,68
+2025R0207,2025,R02,2022020901,"O'Driscoll, Nathan",Fremantle,Sydney,home,Perth Stadium,2025-03-23,71,79
+2025R0207,2025,R02,2013794024,"O'Meara, Jaeger",Fremantle,Sydney,home,Perth Stadium,2025-03-23,88,87
+2025R0207,2025,R02,2015804220,"Pearce, Alex",Fremantle,Sydney,home,Perth Stadium,2025-03-23,93,43
+2025R0207,2025,R02,2025010301,"Reid, Murphy",Fremantle,Sydney,home,Perth Stadium,2025-03-23,68,50
+2025R0207,2025,R02,2017821854,"Ryan, Luke",Fremantle,Sydney,home,Perth Stadium,2025-03-23,91,90
+2025R0207,2025,R02,2020833845,"Serong, Caleb",Fremantle,Sydney,home,Perth Stadium,2025-03-23,87,83
+2025R0207,2025,R02,2020833450,"Sharp, Jeremy",Fremantle,Sydney,home,Perth Stadium,2025-03-23,82,58
+2025R0207,2025,R02,2021849113,"Treacy, Josh",Fremantle,Sydney,home,Perth Stadium,2025-03-23,92,91
+2025R0207,2025,R02,2024070702,"Voss, Patrick",Fremantle,Sydney,home,Perth Stadium,2025-03-23,75,64
+2025R0207,2025,R02,2016871564,"Wagner, Corey",Fremantle,Sydney,home,Perth Stadium,2025-03-23,85,81
+2025R0207,2025,R02,2020651689,"Amartey, Joel",Sydney,Fremantle,away,Perth Stadium,2025-03-23,73,56
+2025R0207,2025,R02,2025010402,"Bice, Riley",Sydney,Fremantle,away,Perth Stadium,2025-03-23,80,64
+2025R0207,2025,R02,2019663435,"Blakey, Nick",Sydney,Fremantle,away,Perth Stadium,2025-03-23,88,86
+2025R0207,2025,R02,2021672027,"Campbell, Braeden",Sydney,Fremantle,away,Perth Stadium,2025-03-23,80,64
+2025R0207,2025,R02,2017702539,"Florent, Oliver",Sydney,Fremantle,away,Perth Stadium,2025-03-23,79,45
+2025R0207,2025,R02,2015725767,"Hamling, Joel",Sydney,Fremantle,away,Perth Stadium,2025-03-23,87,51
+2025R0207,2025,R02,2025000201,"Hanily, Tom",Sydney,Fremantle,away,Perth Stadium,2025-03-23,66,25
+2025R0207,2025,R02,2017724516,"Hayward, Will",Sydney,Fremantle,away,Perth Stadium,2025-03-23,79,44
+2025R0207,2025,R02,2015728707,"Heeney, Isaac",Sydney,Fremantle,away,Perth Stadium,2025-03-23,87,79
+2025R0207,2025,R02,2021745011,"Jordon, James",Sydney,Fremantle,away,Perth Stadium,2025-03-23,82,63
+2025R0207,2025,R02,2019763449,"Ladhams, Peter",Sydney,Fremantle,away,Perth Stadium,2025-03-23,68,56
+2025R0207,2025,R02,2014767931,"Lloyd, Jake",Sydney,Fremantle,away,Perth Stadium,2025-03-23,90,99
+2025R0207,2025,R02,2018776402,"McCartin, Tom",Sydney,Fremantle,away,Perth Stadium,2025-03-23,94,54
+2025R0207,2025,R02,2019773410,"McLean, Hayden",Sydney,Fremantle,away,Perth Stadium,2025-03-23,78,59
+2025R0207,2025,R02,2016803212,"Papley, Tom",Sydney,Fremantle,away,Perth Stadium,2025-03-23,84,69
+2025R0207,2025,R02,2013825860,"Rampe, Dane",Sydney,Fremantle,away,Perth Stadium,2025-03-23,81,79
+2025R0207,2025,R02,2022110101,"Roberts, Matt",Sydney,Fremantle,away,Perth Stadium,2025-03-23,94,95
+2025R0207,2025,R02,2019826450,"Rowbottom, James",Sydney,Fremantle,away,Perth Stadium,2025-03-23,76,78
+2025R0207,2025,R02,2020878482,"Warner, Chad",Sydney,Fremantle,away,Perth Stadium,2025-03-23,88,129
+2025R0207,2025,R02,2023050302,"Warner, Corey",Sydney,Fremantle,away,Perth Stadium,2025-03-23,85,68
+2025R0207,2025,R02,2020879009,"Wicks, Sam",Sydney,Fremantle,away,Perth Stadium,2025-03-23,81,44
+2025R0208,2025,R02,2021666343,"Bowey, Jake",Melbourne,North Melbourne,away,Docklands,2025-03-23,78,93
+2025R0208,2025,R02,2019677190,"Chandler, Kade",Melbourne,North Melbourne,away,Docklands,2025-03-23,82,117
+2025R0208,2025,R02,2018705341,"Fritsch, Bayley",Melbourne,North Melbourne,away,Docklands,2025-03-23,85,21
+2025R0208,2025,R02,2011718646,"Gawn, Max",Melbourne,North Melbourne,away,Docklands,2025-03-23,84,63
+2025R0208,2025,R02,2025010904,"Henderson, Jack",Melbourne,North Melbourne,away,Docklands,2025-03-23,78,68
+2025R0208,2025,R02,2024000101,"Howes, Blake",Melbourne,North Melbourne,away,Docklands,2025-03-23,75,48
+2025R0208,2025,R02,2015765853,"Langdon, Ed",Melbourne,North Melbourne,away,Docklands,2025-03-23,83,66
+2025R0208,2025,R02,2015761111,"Lever, Jake",Melbourne,North Melbourne,away,Docklands,2025-03-23,79,40
+2025R0208,2025,R02,2025010903,"Lindsay, Xavier",Melbourne,North Melbourne,away,Docklands,2025-03-23,80,80
+2025R0208,2025,R02,2011779716,"McDonald, Tom",Melbourne,North Melbourne,away,Docklands,2025-03-23,100,43
+2025R0208,2025,R02,2016799932,"Oliver, Clayton",Melbourne,North Melbourne,away,Docklands,2025-03-23,82,114
+2025R0208,2025,R02,2016803810,"Petracca, Christian",Melbourne,North Melbourne,away,Docklands,2025-03-23,86,89
+2025R0208,2025,R02,2018802450,"Petty, Harrison",Melbourne,North Melbourne,away,Docklands,2025-03-23,100,30
+2025R0208,2025,R02,2020821360,"Rivers, Trent",Melbourne,North Melbourne,away,Docklands,2025-03-23,79,59
+2025R0208,2025,R02,2014831646,"Salem, Christian",Melbourne,North Melbourne,away,Docklands,2025-03-23,89,97
+2025R0208,2025,R02,2021838158,"Sharp, Harry",Melbourne,North Melbourne,away,Docklands,2025-03-23,83,46
+2025R0208,2025,R02,2018831644,"Spargo, Charlie",Melbourne,North Melbourne,away,Docklands,2025-03-23,74,42
+2025R0208,2025,R02,2019831764,"Sparrow, Tom",Melbourne,North Melbourne,away,Docklands,2025-03-23,81,76
+2025R0208,2025,R02,2022130601,"Turner, Daniel",Melbourne,North Melbourne,away,Docklands,2025-03-23,71,41
+2025R0208,2025,R02,2013864812,"Viney, Jack",Melbourne,North Melbourne,away,Docklands,2025-03-23,77,80
+2025R0208,2025,R02,2023030801,"van Rooyen, Jacob",Melbourne,North Melbourne,away,Docklands,2025-03-23,76,58
+2025R0208,2025,R02,2021671581,"Comben, Charlie",North Melbourne,Melbourne,home,Docklands,2025-03-23,95,82
+2025R0208,2025,R02,2013679173,"Corr, Aidan",North Melbourne,Melbourne,home,Docklands,2025-03-23,87,63
+2025R0208,2025,R02,2022060501,"Curtis, Paul",North Melbourne,Melbourne,home,Docklands,2025-03-23,82,110
+2025R0208,2025,R02,2015685477,"Daniel, Caleb",North Melbourne,Melbourne,home,Docklands,2025-03-23,83,114
+2025R0208,2025,R02,2011688430,"Darling, Jack",North Melbourne,Melbourne,home,Docklands,2025-03-23,84,72
+2025R0208,2025,R02,2018687507,"Davies-Uniacke, Luke",North Melbourne,Melbourne,home,Docklands,2025-03-23,87,86
+2025R0208,2025,R02,2023200901,"Hansen, Robert Jnr",North Melbourne,Melbourne,home,Docklands,2025-03-23,73,50
+2025R0208,2025,R02,2025010601,"Konstanty, Jacob",North Melbourne,Melbourne,home,Docklands,2025-03-23,55,34
+2025R0208,2025,R02,2017767879,"Larkey, Nick",North Melbourne,Melbourne,home,Docklands,2025-03-23,89,64
+2025R0208,2025,R02,2014771514,"McDonald, Luke",North Melbourne,Melbourne,home,Docklands,2025-03-23,83,57
+2025R0208,2025,R02,2024010402,"McKercher, Colby",North Melbourne,Melbourne,home,Docklands,2025-03-23,77,60
+2025R0208,2025,R02,2025010602,"O'Sullivan, Finn",North Melbourne,Melbourne,home,Docklands,2025-03-23,79,33
+2025R0208,2025,R02,2011807692,"Parker, Luke",North Melbourne,Melbourne,home,Docklands,2025-03-23,77,75
+2025R0208,2025,R02,2024010403,"Pink, Toby",North Melbourne,Melbourne,home,Docklands,2025-03-23,90,68
+2025R0208,2025,R02,2021805517,"Powell, Tom",North Melbourne,Melbourne,home,Docklands,2025-03-23,73,98
+2025R0208,2025,R02,2019839062,"Scott, Bailey",North Melbourne,Melbourne,home,Docklands,2025-03-23,84,81
+2025R0208,2025,R02,2023010301,"Sheezel, Harry",North Melbourne,Melbourne,home,Docklands,2025-03-23,89,102
+2025R0208,2025,R02,2017831292,"Simpkin, Jy",North Melbourne,Melbourne,home,Docklands,2025-03-23,82,81
+2025R0208,2025,R02,2016849998,"Tucker, Darcy",North Melbourne,Melbourne,home,Docklands,2025-03-23,82,62
+2025R0208,2025,R02,2020881875,"Xerri, Tristan",North Melbourne,Melbourne,home,Docklands,2025-03-23,85,90
+2025R0208,2025,R02,2017901846,"Zurhaar, Cameron",North Melbourne,Melbourne,home,Docklands,2025-03-23,82,86
 2025R0301,2025,R03,2021669724,"Bryan, Nick",Essendon,Port Adelaide,home,Docklands,2025-03-27,79,67
 2025R0301,2025,R03,2024110601,"Caddy, Nate",Essendon,Port Adelaide,home,Docklands,2025-03-27,74,69
 2025R0301,2025,R03,2019677166,"Caldwell, Jye",Essendon,Port Adelaide,home,Docklands,2025-03-27,77,100

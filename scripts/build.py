@@ -9,6 +9,7 @@ import re
 import unicodedata
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -157,6 +158,11 @@ def load_matt_stats():
     for pid, nm in PREFERRED_NAME.items():
         s.loc[s.playerId == pid, "displayName"] = nm
     s["homeaway"] = s.homeaway.str.lower()
+    # 2025 R02: the export files Fremantle v Sydney under game 8 and North Melbourne v Melbourne under game 7,
+    # the reverse of games (opposition / home-away are wrong on those rows too; rebuilt from games in build_stats)
+    r02 = s.gameId.isin(["2025R0207", "2025R0208"])
+    s.loc[r02, "gameId"] = s.loc[r02, "gameId"].map({"2025R0207": "2025R0208", "2025R0208": "2025R0207"})
+    s.loc[r02, "game"] = s.loc[r02, "gameId"].str[-2:].astype(int)
     s["subs"] = s.subs.replace({"-": None})
     s["source"] = "matt"
     return s
@@ -270,12 +276,24 @@ def build_stats(games):
     both = s.merge(a, on=["gameId", "playerId"], suffixes=("", "_a"))
     mism = (both.fantasyScore != both.fantasyScore_a).sum()
     print(f"back-fill overlap with Matt's rows: {len(both)} rows, {mism} fantasy-score mismatches")
+    # the 6 mismatches are Michael Hibberd's 2011 rows, which copy Michael Hurley's line in the same game (as the
+    # dropped phantom rows did); he did play those games, so take the source row (checked on AFL Tables, Dec 2026)
+    copied = s.set_index(["gameId", "playerId"]).index.isin(
+        both[both.fantasyScore != both.fantasyScore_a].set_index(["gameId", "playerId"]).index)
+    assert set(s[copied].displayName) <= {"Hibberd, Michael"}, f"new overlap mismatches: {s[copied].displayName.unique()}"
+    s = s[~copied]
     # source sub flags are authoritative for 2005-2011 (they agree with all of Matt's real 2011 flags)
     flags = a.set_index(["gameId", "playerId"]).subs
     old = s.year <= 2011
     s.loc[old, "subs"] = flags.reindex(pd.MultiIndex.from_frame(s.loc[old, ["gameId", "playerId"]])).values
     a = a[~a.set_index(["gameId", "playerId"]).index.isin(s.set_index(["gameId", "playerId"]).index)]
     out = pd.concat([s, a, opening_round_2026(games)], ignore_index=True)
+    # opponent and home/away always from games
+    gm = out[["gameId"]].merge(games[["gameId", "homeTeam", "awayTeam"]], how="left")
+    assert ((out.team.values == gm.homeTeam.values) | (out.team.values == gm.awayTeam.values)).all(), "team not in its game"
+    home = out.team.values == gm.homeTeam.values
+    out["opposition"] = np.where(home, gm.awayTeam, gm.homeTeam)
+    out["homeaway"] = np.where(home, "home", "away")
     out["pctPlayed"] = out.pctPlayed.astype("Int64")
     assert (af_score(out).round() == out.fantasyScore).all(), "fantasy score formula mismatch"
     return out.sort_values(["year", "round", "game", "team", "displayName"]).reset_index(drop=True), new_ids

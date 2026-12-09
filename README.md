@@ -62,6 +62,7 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - AFL Fantasy's 2027 sheet looks wrong for two players' 2026 lines: Nick Madden (GWS) shows 0 games (we have 9), and Sydney's Maximus King carries St Kilda Max King's 2026 average. Only the positions are used.
 
 - Dec 2026 (scores import): 2023–2026 team scores and attendance from AFL Tables (2023–24 scores agree with the AFL-Data-Analysis scrape on all 414 games; every team score agrees with its players' goals and behinds plus 0–9 rushed behinds). Matt's export had placeholder dates and 00:00 kick-offs for 2025 R24 and 2026 R16–R24 (89 games); those now have the real date and venue-local time.
+- Dec 2026 (scores import, cont.): 2025 R02 stats for Fremantle v Sydney and North Melbourne v Melbourne were filed under each other's gameId; swapped to match games. `opposition` and `homeaway` in stats are now always taken from games. Michael Hibberd's six remaining 2011 rows (R6, R12–R16) copied Michael Hurley's line in the same game; replaced with his real AFL Tables rows. Team scores now agree with the players' goals and behinds for every game 2005–2026. 2005–06 attendance left blank (not needed for fantasy).
 - Dec 2026 (prices import): 3 players new to the AFL Fantasy list added as category B rookies: Kobe Williams (Adelaide), Joshua Edwards (Brisbane), Evan Boyle (Richmond). The game writes St Kilda's Gustavo Teixeira as Gus; the database keeps Gustavo (Matt 7 Dec 2026).
 
 ## Still to do
@@ -69,7 +70,6 @@ Never edit `data/clean` by hand; fix the inputs or the build and rerun.
 - Supplemental (SSP) and further category B signings to March. Re-run the AFL Fantasy positions and prices when the game updates its list (new players come in at $230k). How 8 of the Nov 2026 additions joined their club isn't checked yet (marked `listed`). Swap in Wikipedia's 2026 draft tables once filled (league for the two father-son picks is a guess).
 - 2026 state-league / Talent League averages for draftees: come with DFS Australia's 2027 pre-season sheet. When adding it, join undebuted players by name/CD ID too (young_players.py joins on playerId only).
 - 2027 rounds 17–24 dates/times once confirmed.
-- 2025 R02: stats for Fremantle v Sydney sit under 2025R0208 and North Melbourne v Melbourne under 2025R0207, the reverse of games. Check which way round Matt numbers them and fix.
 - Per-game-version valid rules (Classic / WAFL / Shiva).
 - A consistent injury / didn't-finish flag for projections, separate from subs.
 - Weekly 2027 updates from DFS Australia downloads (adds centre bounce attendances and kick-ins), cross-checked against AFL Tables.
