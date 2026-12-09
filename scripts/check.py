@@ -9,6 +9,12 @@ s = pd.read_csv(C / "stats.csv", low_memory=False)
 p = pd.read_csv(C / "players.csv", low_memory=False)
 v = pd.read_csv(C / "validGames.csv")
 
+# team score minus the players' goals and behinds = rushed behinds (0-12), per team-game
+_pts = s.assign(pts=s.goals.fillna(0) * 6 + s.behinds.fillna(0)).groupby(["gameId", "team"]).pts.sum()
+_tg = pd.concat([g[g.year.between(2023, 2026)][["gameId", t, f"{t}Score"]].set_axis(["gameId", "team", "score"], axis=1)
+                 for t in ("homeTeam", "awayTeam")]).set_index(["gameId", "team"])
+_rushed = (_tg.score - _pts).dropna()
+
 W = {"kicks": 3, "handballs": 2, "marks": 3, "tackles": 4, "freesFor": 1, "freesAgainst": -3, "hitOuts": 1, "goals": 6, "behinds": 1}
 checks = {
     "fantasy score = standard AF formula on every row": (sum(s[c].fillna(0) * w for c, w in W.items()).round() == s.fantasyScore).all(),
@@ -32,6 +38,9 @@ checks = {
         p.price2027.notna().sum() == 788 and p.price2027.dropna().between(230_000, 1_300_000).all() and
         set(p[(p.active2027 == True) & p.price2027.isna()].displayName) <= {"Roarty, Finnbarr", "Purcell, Oliver"} and  # noqa: E712
         (p.position2027.notna() == p.price2027.notna()).all(),
+    "every 2005-2026 game has scores and kick-off time; attendance from 2007": g[g.year <= 2026][["homeTeamScore", "awayTeamScore"]].notna().all().all()
+        and (g[g.year <= 2026].startTime != "00:00").all() and g[g.year.between(2007, 2026)].attendance.notna().all(),
+    "2023-26 team scores agree with players' goals and behinds (0-12 rushed)": _rushed.between(0, 12).all() and len(_rushed) >= 1650,
     "validGames has no subs and TOG >= 25": v.gameId.isin(s.gameId).all() and (v.pctPlayed >= 25).all(),
 }
 for name, ok in checks.items():

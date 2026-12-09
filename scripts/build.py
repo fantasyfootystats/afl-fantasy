@@ -104,6 +104,39 @@ def build_games():
     g = pd.concat([g, pd.DataFrame(new)], ignore_index=True)
     g = g.sort_values(["year", "round", "game"]).reset_index(drop=True)
     # attendance in the afltables match file is actually a local time for some rows; drop non-numeric
+    return fill_scores_2023_2026(g)
+
+
+def fill_scores_2023_2026(g):
+    """Team scores and attendance for 2023-2026 from AFL Tables season pages (read 10 Dec 2026; 2023-24 scores
+    agree with the AFL-Data-Analysis scrape on all 414 games). Matt's export has placeholder dates and 00:00
+    kick-offs for 2025 R24 and 2026 R16-R24; those get AFL Tables' date and venue-local time. Games are matched
+    on year + the two clubs, nearest date (clubs can meet twice a season). The 2026 Wildcard Round is finals."""
+    a = pd.read_csv(SRC / "afltables_scores_2023_2026.csv", dtype={"startTime": str, "venue": str})
+    a["date"] = pd.to_datetime(a["date"])
+    a["year"] = a.date.dt.year
+    _, alias = venue_lookup()
+    used, n = set(), 0
+    for i in g.index[g.year.between(2023, 2026)]:
+        r = g.loc[i]
+        c = a[(a.year == r.year) & a.team1.isin([r.homeTeam, r.awayTeam]) & a.team2.isin([r.homeTeam, r.awayTeam])]
+        c = c[~c.index.isin(used)]
+        gap = (c.date - pd.Timestamp(r.date)).abs()
+        c = c[gap <= pd.Timedelta(days=10)]
+        assert len(c), f"no AFL Tables game for {r.gameId}"
+        m = c.loc[(c.date - pd.Timestamp(r.date)).abs().idxmin()]
+        used.add(m.name)
+        assert m.team1 == r.homeTeam, f"{r.gameId}: home team differs ({m.team1})"
+        if pd.notna(r.homeTeamScore):
+            assert (r.homeTeamScore, r.awayTeamScore) == (m.score1, m.score2), f"{r.gameId}: score differs"
+        g.loc[i, ["homeTeamScore", "awayTeamScore", "attendance"]] = [m.score1, m.score2, m.attendance]
+        if r.startTime == "00:00":
+            assert alias[m.venue.lower()] == r.venue, f"{r.gameId}: venue differs ({m.venue})"
+            g.loc[i, ["date", "startTime"]] = [m.date.strftime("%Y-%m-%d"), m.startTime]
+        n += 1
+    extra = a[~a.index.isin(used)]
+    assert len(extra) == 2 and (extra.date >= "2026-08-28").all(), f"AFL Tables games not matched:\n{extra}"
+    print(f"2023-26 scores and attendance filled for {n} games")
     return g
 
 

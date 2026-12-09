@@ -3383,825 +3383,825 @@ gameId,year,round,game,date,venue,startTime,attendance,homeTeam,homeTeamScore,aw
 2023R0107,2023,R01,7,2023-03-19,Sydney Showground,13:10,8169.0,Greater Western Sydney,106.0,Adelaide,90.0,,matt
 2023R0108,2023,R01,8,2023-03-19,M.C.G.,15:20,68691.0,Hawthorn,65.0,Essendon,124.0,,matt
 2023R0109,2023,R01,9,2023-03-19,Docklands,16:40,23429.0,St Kilda,67.0,Fremantle,52.0,,matt
-2023R0201,2023,R02,1,2023-03-23,M.C.G.,19:20,,Carlton,,Geelong,,,matt
-2023R0202,2023,R02,2,2023-03-24,Gabba,18:50,,Brisbane,,Melbourne,,,matt
-2023R0203,2023,R02,3,2023-03-25,M.C.G.,13:45,,Collingwood,,Port Adelaide,,,matt
-2023R0204,2023,R02,4,2023-03-25,Adelaide Oval,16:05,,Adelaide,,Richmond,,,matt
-2023R0205,2023,R02,5,2023-03-25,Docklands,19:25,,Western Bulldogs,,St Kilda,,,matt
-2023R0206,2023,R02,6,2023-03-25,Perth Stadium,16:30,,Fremantle,,North Melbourne,,,matt
-2023R0207,2023,R02,7,2023-03-26,S.C.G.,13:10,,Sydney,,Hawthorn,,,matt
-2023R0208,2023,R02,8,2023-03-26,Docklands,15:20,,Essendon,,Gold Coast,,,matt
-2023R0209,2023,R02,9,2023-03-26,Perth Stadium,15:20,,West Coast,,Greater Western Sydney,,,matt
-2023R0301,2023,R03,1,2023-03-30,Docklands,19:20,,Western Bulldogs,,Brisbane,,,matt
-2023R0302,2023,R03,2,2023-03-31,M.C.G.,19:50,,Collingwood,,Richmond,,,matt
-2023R0303,2023,R03,3,2023-04-01,York Park,13:45,,Hawthorn,,North Melbourne,,,matt
-2023R0304,2023,R03,4,2023-04-01,Sydney Showground,16:35,,Greater Western Sydney,,Carlton,,,matt
-2023R0305,2023,R03,5,2023-04-01,M.C.G.,19:25,,St Kilda,,Essendon,,,matt
-2023R0306,2023,R03,6,2023-04-01,Adelaide Oval,19:00,,Port Adelaide,,Adelaide,,,matt
-2023R0307,2023,R03,7,2023-04-02,Carrara,14:10,,Gold Coast,,Geelong,,,matt
-2023R0308,2023,R03,8,2023-04-02,M.C.G.,15:20,,Melbourne,,Sydney,,,matt
-2023R0309,2023,R03,9,2023-04-02,Perth Stadium,15:20,,Fremantle,,West Coast,,,matt
-2023R0401,2023,R04,1,2023-04-06,Gabba,19:35,,Brisbane,,Collingwood,,,matt
-2023R0402,2023,R04,2,2023-04-07,Docklands,16:20,,North Melbourne,,Carlton,,,matt
-2023R0403,2023,R04,3,2023-04-08,Adelaide Oval,13:15,,Adelaide,,Fremantle,,,matt
-2023R0404,2023,R04,4,2023-04-08,M.C.G.,16:35,,Richmond,,Western Bulldogs,,,matt
-2023R0405,2023,R04,5,2023-04-08,Docklands,19:30,,St Kilda,,Gold Coast,,,matt
-2023R0406,2023,R04,6,2023-04-08,S.C.G.,19:30,,Sydney,,Port Adelaide,,,matt
-2023R0407,2023,R04,7,2023-04-09,Docklands,14:10,,Essendon,,Greater Western Sydney,,,matt
-2023R0408,2023,R04,8,2023-04-09,Perth Stadium,15:20,,West Coast,,Melbourne,,,matt
-2023R0409,2023,R04,9,2023-04-10,M.C.G.,15:20,,Geelong,,Hawthorn,,,matt
-2023R0501,2023,R05,1,2023-04-13,Adelaide Oval,19:10,,Adelaide,,Carlton,,,matt
-2023R0502,2023,R05,2,2023-04-14,Norwood Oval,16:40,,Fremantle,,Gold Coast,,,matt
-2023R0503,2023,R05,3,2023-04-14,Adelaide Oval,19:40,,Richmond,,Sydney,,,matt
-2023R0504,2023,R05,4,2023-04-15,Adelaide Hills,12:40,,Brisbane,,North Melbourne,,,matt
-2023R0505,2023,R05,5,2023-04-15,Adelaide Oval,15:40,,Essendon,,Melbourne,,,matt
-2023R0506,2023,R05,6,2023-04-15,Adelaide Oval,19:20,,Port Adelaide,,Western Bulldogs,,,matt
-2023R0507,2023,R05,7,2023-04-16,Adelaide Oval,12:40,,Geelong,,West Coast,,,matt
-2023R0508,2023,R05,8,2023-04-16,Norwood Oval,14:50,,Greater Western Sydney,,Hawthorn,,,matt
-2023R0509,2023,R05,9,2023-04-16,Adelaide Oval,16:20,,Collingwood,,St Kilda,,,matt
-2023R0601,2023,R06,1,2023-04-21,Perth Stadium,18:10,,Fremantle,,Western Bulldogs,,,matt
-2023R0602,2023,R06,2,2023-04-22,Adelaide Oval,13:15,,Port Adelaide,,West Coast,,,matt
-2023R0603,2023,R06,3,2023-04-22,Manuka Oval,16:35,,Greater Western Sydney,,Brisbane,,,matt
-2023R0604,2023,R06,4,2023-04-22,Kardinia Park,19:25,,Geelong,,Sydney,,,matt
-2023R0605,2023,R06,5,2023-04-23,York Park,13:10,,Hawthorn,,Adelaide,,,matt
-2023R0606,2023,R06,6,2023-04-23,Docklands,15:20,,Carlton,,St Kilda,,,matt
-2023R0607,2023,R06,7,2023-04-23,Carrara,16:40,,Gold Coast,,North Melbourne,,,matt
-2023R0608,2023,R06,8,2023-04-24,M.C.G.,19:20,,Melbourne,,Richmond,,,matt
-2023R0609,2023,R06,9,2023-04-25,M.C.G.,15:20,,Collingwood,,Essendon,,,matt
-2023R0701,2023,R07,1,2023-04-28,Docklands,19:50,,St Kilda,,Port Adelaide,,,matt
-2023R0702,2023,R07,2,2023-04-29,Gabba,13:45,,Brisbane,,Fremantle,,,matt
-2023R0703,2023,R07,3,2023-04-29,S.C.G.,14:10,,Sydney,,Greater Western Sydney,,,matt
-2023R0704,2023,R07,4,2023-04-29,Docklands,16:35,,Western Bulldogs,,Hawthorn,,,matt
-2023R0705,2023,R07,5,2023-04-29,M.C.G.,19:25,,Melbourne,,North Melbourne,,,matt
-2023R0706,2023,R07,6,2023-04-29,Perth Stadium,17:30,,West Coast,,Carlton,,,matt
-2023R0707,2023,R07,7,2023-04-30,M.C.G.,13:10,,Essendon,,Geelong,,,matt
-2023R0708,2023,R07,8,2023-04-30,Docklands,15:20,,Richmond,,Gold Coast,,,matt
-2023R0709,2023,R07,9,2023-04-30,Adelaide Oval,16:10,,Adelaide,,Collingwood,,,matt
-2023R0801,2023,R08,1,2023-05-05,Docklands,19:50,,Carlton,,Brisbane,,,matt
-2023R0802,2023,R08,2,2023-05-06,M.C.G.,13:45,,Richmond,,West Coast,,,matt
-2023R0803,2023,R08,3,2023-05-06,Kardinia Park,14:10,,Geelong,,Adelaide,,,matt
-2023R0804,2023,R08,4,2023-05-06,Carrara,16:35,,Gold Coast,,Melbourne,,,matt
-2023R0805,2023,R08,5,2023-05-06,Manuka Oval,19:25,,Greater Western Sydney,,Western Bulldogs,,,matt
-2023R0806,2023,R08,6,2023-05-06,Perth Stadium,17:30,,Fremantle,,Hawthorn,,,matt
-2023R0807,2023,R08,7,2023-05-07,Adelaide Oval,12:40,,Port Adelaide,,Essendon,,,matt
-2023R0808,2023,R08,8,2023-05-07,M.C.G.,15:20,,Collingwood,,Sydney,,,matt
-2023R0809,2023,R08,9,2023-05-07,Docklands,16:40,,North Melbourne,,St Kilda,,,matt
-2023R0901,2023,R09,1,2023-05-12,M.C.G.,19:20,,Richmond,,Geelong,,,matt
-2023R0902,2023,R09,2,2023-05-12,Perth Stadium,18:40,,West Coast,,Gold Coast,,,matt
-2023R0903,2023,R09,3,2023-05-13,S.C.G.,13:45,,Sydney,,Fremantle,,,matt
-2023R0904,2023,R09,4,2023-05-13,Bellerive Oval,14:10,,North Melbourne,,Port Adelaide,,,matt
-2023R0905,2023,R09,5,2023-05-13,M.C.G.,16:35,,Hawthorn,,Melbourne,,,matt
-2023R0906,2023,R09,6,2023-05-13,Gabba,19:25,,Brisbane,,Essendon,,,matt
-2023R0907,2023,R09,7,2023-05-13,Docklands,19:30,,Carlton,,Western Bulldogs,,,matt
-2023R0908,2023,R09,8,2023-05-14,Adelaide Oval,12:40,,Adelaide,,St Kilda,,,matt
-2023R0909,2023,R09,9,2023-05-14,M.C.G.,16:40,,Collingwood,,Greater Western Sydney,,,matt
-2023R1001,2023,R10,1,2023-05-19,Adelaide Oval,19:20,,Port Adelaide,,Melbourne,,,matt
-2023R1002,2023,R10,2,2023-05-20,Docklands,13:45,,North Melbourne,,Sydney,,,matt
-2023R1003,2023,R10,3,2023-05-20,Eureka Stadium,14:10,,Western Bulldogs,,Adelaide,,,matt
-2023R1004,2023,R10,4,2023-05-20,Perth Stadium,14:35,,Fremantle,,Geelong,,,matt
-2023R1005,2023,R10,5,2023-05-20,Gabba,19:30,,Brisbane,,Gold Coast,,,matt
-2023R1006,2023,R10,6,2023-05-20,M.C.G.,19:40,,Essendon,,Richmond,,,matt
-2023R1007,2023,R10,7,2023-05-21,York Park,13:10,,Hawthorn,,West Coast,,,matt
-2023R1008,2023,R10,8,2023-05-21,M.C.G.,15:20,,Carlton,,Collingwood,,,matt
-2023R1009,2023,R10,9,2023-05-21,Sydney Showground,16:40,,Greater Western Sydney,,St Kilda,,,matt
-2023R1101,2023,R11,1,2023-05-26,S.C.G.,19:50,,Sydney,,Carlton,,,matt
-2023R1102,2023,R11,2,2023-05-27,Docklands,13:45,,St Kilda,,Hawthorn,,,matt
-2023R1103,2023,R11,3,2023-05-27,M.C.G.,14:10,,Melbourne,,Fremantle,,,matt
-2023R1104,2023,R11,4,2023-05-27,Kardinia Park,16:35,,Geelong,,Greater Western Sydney,,,matt
-2023R1105,2023,R11,5,2023-05-27,Marrara Oval,18:55,,Gold Coast,,Western Bulldogs,,,matt
-2023R1106,2023,R11,6,2023-05-27,Perth Stadium,17:30,,West Coast,,Essendon,,,matt
-2023R1107,2023,R11,7,2023-05-28,M.C.G.,13:10,,Richmond,,Port Adelaide,,,matt
-2023R1108,2023,R11,8,2023-05-28,Docklands,15:20,,Collingwood,,North Melbourne,,,matt
-2023R1109,2023,R11,9,2023-05-28,Adelaide Oval,16:10,,Adelaide,,Brisbane,,,matt
-2023R1201,2023,R12,1,2023-06-02,M.C.G.,19:50,,Melbourne,,Carlton,,,matt
-2023R1202,2023,R12,2,2023-06-03,Adelaide Oval,13:15,,Port Adelaide,,Hawthorn,,,matt
-2023R1203,2023,R12,3,2023-06-03,Perth Stadium,14:35,,West Coast,,Collingwood,,,matt
-2023R1204,2023,R12,4,2023-06-03,Docklands,19:25,,Western Bulldogs,,Geelong,,,matt
-2023R1205,2023,R12,5,2023-06-03,Marrara Oval,19:00,,Gold Coast,,Adelaide,,,matt
-2023R1206,2023,R12,6,2023-06-04,Sydney Showground,13:10,,Greater Western Sydney,,Richmond,,,matt
-2023R1207,2023,R12,7,2023-06-04,Docklands,16:40,,Essendon,,North Melbourne,,,matt
-2023R1301,2023,R13,1,2023-06-08,S.C.G.,19:20,,Sydney,,St Kilda,,,matt
-2023R1302,2023,R13,2,2023-06-09,Docklands,19:50,,Western Bulldogs,,Port Adelaide,,,matt
-2023R1303,2023,R13,3,2023-06-10,M.C.G.,13:45,,Hawthorn,,Brisbane,,,matt
-2023R1304,2023,R13,4,2023-06-10,Adelaide Oval,16:05,,Adelaide,,West Coast,,,matt
-2023R1305,2023,R13,5,2023-06-10,Perth Stadium,17:25,,Fremantle,,Richmond,,,matt
-2023R1306,2023,R13,6,2023-06-11,Bellerive Oval,15:20,,North Melbourne,,Greater Western Sydney,,,matt
-2023R1307,2023,R13,7,2023-06-11,M.C.G.,19:15,,Carlton,,Essendon,,,matt
-2023R1308,2023,R13,8,2023-06-12,M.C.G.,15:20,,Melbourne,,Collingwood,,,matt
-2023R1401,2023,R14,1,2023-06-15,Adelaide Oval,19:10,,Port Adelaide,,Geelong,,,matt
-2023R1402,2023,R14,2,2023-06-16,Gabba,19:50,,Brisbane,,Sydney,,,matt
-2023R1403,2023,R14,3,2023-06-17,Sydney Showground,16:35,,Greater Western Sydney,,Fremantle,,,matt
-2023R1404,2023,R14,4,2023-06-17,M.C.G.,19:25,,Richmond,,St Kilda,,,matt
-2023R1405,2023,R14,5,2023-06-18,M.C.G.,13:10,,Carlton,,Gold Coast,,,matt
-2023R1406,2023,R14,6,2023-06-18,Docklands,16:40,,North Melbourne,,Western Bulldogs,,,matt
-2023R1501,2023,R15,1,2023-06-22,Kardinia Park,19:20,,Geelong,,Melbourne,,,matt
-2023R1502,2023,R15,2,2023-06-23,Docklands,19:50,,St Kilda,,Brisbane,,,matt
-2023R1503,2023,R15,3,2023-06-24,S.C.G.,16:35,,Sydney,,West Coast,,,matt
-2023R1504,2023,R15,4,2023-06-24,Perth Stadium,19:25,,Fremantle,,Essendon,,,matt
-2023R1505,2023,R15,5,2023-06-25,M.C.G.,13:10,,Collingwood,,Adelaide,,,matt
-2023R1506,2023,R15,6,2023-06-25,Carrara,16:40,,Gold Coast,,Hawthorn,,,matt
-2023R1601,2023,R16,1,2023-06-29,Gabba,19:20,,Brisbane,,Richmond,,,matt
-2023R1602,2023,R16,2,2023-06-30,S.C.G.,19:50,,Sydney,,Geelong,,,matt
-2023R1603,2023,R16,3,2023-07-01,Adelaide Oval,13:45,,Adelaide,,North Melbourne,,,matt
-2023R1604,2023,R16,4,2023-07-01,Docklands,13:45,,Western Bulldogs,,Fremantle,,,matt
-2023R1605,2023,R16,5,2023-07-01,Carrara,16:35,,Gold Coast,,Collingwood,,,matt
-2023R1606,2023,R16,6,2023-07-01,M.C.G.,19:25,,Essendon,,Port Adelaide,,,matt
-2023R1607,2023,R16,7,2023-07-02,M.C.G.,13:10,,Hawthorn,,Carlton,,,matt
-2023R1608,2023,R16,8,2023-07-02,Traeger Park,15:20,,Melbourne,,Greater Western Sydney,,,matt
-2023R1609,2023,R16,9,2023-07-02,Perth Stadium,16:40,,West Coast,,St Kilda,,,matt
-2023R1701,2023,R17,1,2023-07-06,M.C.G.,19:20,,Richmond,,Sydney,,,matt
-2023R1702,2023,R17,2,2023-07-07,Docklands,19:50,,Western Bulldogs,,Collingwood,,,matt
-2023R1703,2023,R17,3,2023-07-08,Gabba,13:45,,Brisbane,,West Coast,,,matt
-2023R1704,2023,R17,4,2023-07-08,Sydney Showground,16:35,,Greater Western Sydney,,Hawthorn,,,matt
-2023R1705,2023,R17,5,2023-07-08,Docklands,19:25,,St Kilda,,Melbourne,,,matt
-2023R1706,2023,R17,6,2023-07-08,Adelaide Oval,19:40,,Port Adelaide,,Gold Coast,,,matt
-2023R1707,2023,R17,7,2023-07-09,Kardinia Park,13:10,,Geelong,,North Melbourne,,,matt
-2023R1708,2023,R17,8,2023-07-09,Docklands,15:20,,Essendon,,Adelaide,,,matt
-2023R1709,2023,R17,9,2023-07-09,Perth Stadium,16:40,,Fremantle,,Carlton,,,matt
-2023R1801,2023,R18,1,2023-07-13,S.C.G.,19:20,,Sydney,,Western Bulldogs,,,matt
-2023R1802,2023,R18,2,2023-07-14,M.C.G.,19:50,,Melbourne,,Brisbane,,,matt
-2023R1803,2023,R18,3,2023-07-15,M.C.G.,13:45,,Collingwood,,Fremantle,,,matt
-2023R1804,2023,R18,4,2023-07-15,Carrara,14:10,,Gold Coast,,St Kilda,,,matt
-2023R1805,2023,R18,5,2023-07-15,Docklands,16:35,,Carlton,,Port Adelaide,,,matt
-2023R1806,2023,R18,6,2023-07-15,Kardinia Park,19:25,,Geelong,,Essendon,,,matt
-2023R1807,2023,R18,7,2023-07-15,Adelaide Oval,19:40,,Adelaide,,Greater Western Sydney,,,matt
-2023R1808,2023,R18,8,2023-07-16,Docklands,13:10,,North Melbourne,,Hawthorn,,,matt
-2023R1809,2023,R18,9,2023-07-16,Perth Stadium,16:40,,West Coast,,Richmond,,,matt
-2023R1901,2023,R19,1,2023-07-21,Docklands,19:50,,Essendon,,Western Bulldogs,,,matt
-2023R1902,2023,R19,2,2023-07-22,M.C.G.,13:45,,Richmond,,Hawthorn,,,matt
-2023R1903,2023,R19,3,2023-07-22,Docklands,14:10,,Carlton,,West Coast,,,matt
-2023R1904,2023,R19,4,2023-07-22,Gabba,16:35,,Brisbane,,Geelong,,,matt
-2023R1905,2023,R19,5,2023-07-22,Perth Stadium,19:40,,Fremantle,,Sydney,,,matt
-2023R1906,2023,R19,6,2023-07-22,Adelaide Oval,19:40,,Port Adelaide,,Collingwood,,,matt
-2023R1907,2023,R19,7,2023-07-23,Manuka Oval,13:10,,Greater Western Sydney,,Gold Coast,,,matt
-2023R1908,2023,R19,8,2023-07-23,M.C.G.,15:20,,Melbourne,,Adelaide,,,matt
-2023R1909,2023,R19,9,2023-07-23,Docklands,16:40,,St Kilda,,North Melbourne,,,matt
-2023R2001,2023,R20,1,2023-07-28,M.C.G.,19:50,,Collingwood,,Carlton,,,matt
-2023R2002,2023,R20,2,2023-07-29,Eureka Stadium,13:45,,Western Bulldogs,,Greater Western Sydney,,,matt
-2023R2003,2023,R20,3,2023-07-29,Kardinia Park,13:45,,Geelong,,Fremantle,,,matt
-2023R2004,2023,R20,4,2023-07-29,Carrara,16:35,,Gold Coast,,Brisbane,,,matt
-2023R2005,2023,R20,5,2023-07-29,Docklands,19:25,,Essendon,,Sydney,,,matt
-2023R2006,2023,R20,6,2023-07-29,Adelaide Oval,19:40,,Adelaide,,Port Adelaide,,,matt
-2023R2007,2023,R20,7,2023-07-30,Docklands,13:10,,Hawthorn,,St Kilda,,,matt
-2023R2008,2023,R20,8,2023-07-30,M.C.G.,15:20,,Richmond,,Melbourne,,,matt
-2023R2009,2023,R20,9,2023-07-30,Perth Stadium,16:40,,West Coast,,North Melbourne,,,matt
-2023R2101,2023,R21,1,2023-08-04,Docklands,19:50,,Western Bulldogs,,Richmond,,,matt
-2023R2102,2023,R21,2,2023-08-05,Docklands,13:45,,Essendon,,West Coast,,,matt
-2023R2103,2023,R21,3,2023-08-05,Adelaide Oval,14:10,,Adelaide,,Gold Coast,,,matt
-2023R2104,2023,R21,4,2023-08-05,M.C.G.,16:35,,Hawthorn,,Collingwood,,,matt
-2023R2105,2023,R21,5,2023-08-05,Kardinia Park,19:25,,Geelong,,Port Adelaide,,,matt
-2023R2106,2023,R21,6,2023-08-05,Sydney Showground,19:30,,Greater Western Sydney,,Sydney,,,matt
-2023R2107,2023,R21,7,2023-08-06,Bellerive Oval,13:10,,North Melbourne,,Melbourne,,,matt
-2023R2108,2023,R21,8,2023-08-06,Docklands,15:20,,St Kilda,,Carlton,,,matt
-2023R2109,2023,R21,9,2023-08-06,Perth Stadium,16:40,,Fremantle,,Brisbane,,,matt
-2023R2201,2023,R22,1,2023-08-11,M.C.G.,19:50,,Collingwood,,Geelong,,,matt
-2023R2202,2023,R22,2,2023-08-12,Docklands,13:45,,North Melbourne,,Essendon,,,matt
-2023R2203,2023,R22,3,2023-08-12,S.C.G.,14:10,,Sydney,,Gold Coast,,,matt
-2023R2204,2023,R22,4,2023-08-12,Gabba,16:35,,Brisbane,,Adelaide,,,matt
-2023R2205,2023,R22,5,2023-08-12,M.C.G.,19:25,,Carlton,,Melbourne,,,matt
-2023R2206,2023,R22,6,2023-08-12,Perth Stadium,20:10,,West Coast,,Fremantle,,,matt
-2023R2207,2023,R22,7,2023-08-13,York Park,13:10,,Hawthorn,,Western Bulldogs,,,matt
-2023R2208,2023,R22,8,2023-08-13,Docklands,15:20,,St Kilda,,Richmond,,,matt
-2023R2209,2023,R22,9,2023-08-13,Adelaide Oval,16:40,,Port Adelaide,,Greater Western Sydney,,,matt
-2023R2301,2023,R23,1,2023-08-18,Docklands,19:50,,Collingwood,,Brisbane,,,matt
-2023R2302,2023,R23,2,2023-08-19,M.C.G.,13:45,,Richmond,,North Melbourne,,,matt
-2023R2303,2023,R23,3,2023-08-19,Carrara,14:10,,Gold Coast,,Carlton,,,matt
-2023R2304,2023,R23,4,2023-08-19,Sydney Showground,16:35,,Greater Western Sydney,,Essendon,,,matt
-2023R2305,2023,R23,5,2023-08-19,Docklands,19:25,,St Kilda,,Geelong,,,matt
-2023R2306,2023,R23,6,2023-08-19,Adelaide Oval,19:40,,Adelaide,,Sydney,,,matt
-2023R2307,2023,R23,7,2023-08-20,Docklands,13:10,,Western Bulldogs,,West Coast,,,matt
-2023R2308,2023,R23,8,2023-08-20,M.C.G.,15:20,,Melbourne,,Hawthorn,,,matt
-2023R2309,2023,R23,9,2023-08-20,Perth Stadium,16:40,,Fremantle,,Port Adelaide,,,matt
-2023R2401,2023,R24,1,2023-08-25,M.C.G.,19:50,,Essendon,,Collingwood,,,matt
-2023R2402,2023,R24,2,2023-08-26,M.C.G.,13:45,,Hawthorn,,Fremantle,,,matt
-2023R2403,2023,R24,3,2023-08-26,Bellerive Oval,13:45,,North Melbourne,,Gold Coast,,,matt
-2023R2404,2023,R24,4,2023-08-26,Gabba,16:35,,Brisbane,,St Kilda,,,matt
-2023R2405,2023,R24,5,2023-08-26,Kardinia Park,19:25,,Geelong,,Western Bulldogs,,,matt
-2023R2406,2023,R24,6,2023-08-26,Perth Stadium,20:10,,West Coast,,Adelaide,,,matt
-2023R2407,2023,R24,7,2023-08-27,Adelaide Oval,12:30,,Port Adelaide,,Richmond,,,matt
-2023R2408,2023,R24,8,2023-08-27,S.C.G.,15:20,,Sydney,,Melbourne,,,matt
-2023R2409,2023,R24,9,2023-08-27,Docklands,18:10,,Carlton,,Greater Western Sydney,,,matt
-2024R0001,2024,R00,1,2024-03-07,S.C.G.,19:30,,Sydney,,Melbourne,,,matt
-2024R0002,2024,R00,2,2024-03-08,Gabba,18:40,,Brisbane,,Carlton,,,matt
-2024R0003,2024,R00,3,2024-03-09,Carrara,15:20,,Gold Coast,,Richmond,,,matt
-2024R0004,2024,R00,4,2024-03-09,Sydney Showground,19:30,,Greater Western Sydney,,Collingwood,,,matt
-2024R0101,2024,R01,1,2024-03-14,M.C.G.,19:30,,Carlton,,Richmond,,,matt
-2024R0102,2024,R01,2,2024-03-15,M.C.G.,19:40,,Collingwood,,Sydney,,,matt
-2024R0103,2024,R01,3,2024-03-16,M.C.G.,13:45,,Essendon,,Hawthorn,,,matt
-2024R0104,2024,R01,4,2024-03-16,Sydney Showground,16:35,,Greater Western Sydney,,North Melbourne,,,matt
-2024R0105,2024,R01,5,2024-03-16,Carrara,19:10,,Gold Coast,,Adelaide,,,matt
-2024R0106,2024,R01,6,2024-03-16,Kardinia Park,19:30,,Geelong,,St Kilda,,,matt
-2024R0107,2024,R01,7,2024-03-17,M.C.G.,13:00,,Melbourne,,Western Bulldogs,,,matt
-2024R0108,2024,R01,8,2024-03-17,Adelaide Oval,15:30,,Port Adelaide,,West Coast,,,matt
-2024R0109,2024,R01,9,2024-03-17,Perth Stadium,15:50,,Fremantle,,Brisbane,,,matt
-2024R0201,2024,R02,1,2024-03-21,M.C.G.,19:30,,St Kilda,,Collingwood,,,matt
-2024R0202,2024,R02,2,2024-03-22,Adelaide Oval,19:10,,Adelaide,,Geelong,,,matt
-2024R0203,2024,R02,3,2024-03-23,Docklands,13:45,,North Melbourne,,Fremantle,,,matt
-2024R0204,2024,R02,4,2024-03-23,M.C.G.,16:35,,Hawthorn,,Melbourne,,,matt
-2024R0205,2024,R02,5,2024-03-23,S.C.G.,19:30,,Sydney,,Essendon,,,matt
-2024R0206,2024,R02,6,2024-03-24,Eureka Stadium,13:00,,Western Bulldogs,,Gold Coast,,,matt
-2024R0207,2024,R02,7,2024-03-24,Perth Stadium,15:50,,West Coast,,Greater Western Sydney,,,matt
-2024R0208,2024,R02,8,2024-03-24,M.C.G.,16:00,,Richmond,,Port Adelaide,,,matt
-2024R0301,2024,R03,1,2024-03-28,Gabba,18:30,,Brisbane,,Collingwood,,,matt
-2024R0302,2024,R03,2,2024-03-29,Docklands,16:20,,North Melbourne,,Carlton,,,matt
-2024R0303,2024,R03,3,2024-03-29,Perth Stadium,16:20,,Fremantle,,Adelaide,,,matt
-2024R0304,2024,R03,4,2024-03-30,Docklands,16:20,,Essendon,,St Kilda,,,matt
-2024R0305,2024,R03,5,2024-03-30,Adelaide Oval,19:00,,Port Adelaide,,Melbourne,,,matt
-2024R0306,2024,R03,6,2024-03-31,Docklands,13:00,,Western Bulldogs,,West Coast,,,matt
-2024R0307,2024,R03,7,2024-03-31,M.C.G.,16:00,,Richmond,,Sydney,,,matt
-2024R0308,2024,R03,8,2024-04-01,M.C.G.,15:20,,Hawthorn,,Geelong,,,matt
-2024R0401,2024,R04,1,2024-04-04,Adelaide Oval,19:10,,Adelaide,,Melbourne,,,matt
-2024R0402,2024,R04,2,2024-04-05,Norwood Oval,16:40,,Brisbane,,North Melbourne,,,matt
-2024R0403,2024,R04,3,2024-04-05,Adelaide Oval,19:40,,Port Adelaide,,Essendon,,,matt
-2024R0404,2024,R04,4,2024-04-06,Adelaide Hills,13:00,,West Coast,,Sydney,,,matt
-2024R0405,2024,R04,5,2024-04-06,Adelaide Oval,15:50,,Fremantle,,Carlton,,,matt
-2024R0406,2024,R04,6,2024-04-06,Adelaide Oval,19:40,,Western Bulldogs,,Geelong,,,matt
-2024R0407,2024,R04,7,2024-04-07,Adelaide Hills,12:00,,Gold Coast,,Greater Western Sydney,,,matt
-2024R0408,2024,R04,8,2024-04-07,Norwood Oval,14:50,,Richmond,,St Kilda,,,matt
-2024R0409,2024,R04,9,2024-04-07,Adelaide Oval,16:40,,Collingwood,,Hawthorn,,,matt
-2024R0501,2024,R05,1,2024-04-11,M.C.G.,19:30,,Melbourne,,Brisbane,,,matt
-2024R0502,2024,R05,2,2024-04-12,Docklands,19:40,,Western Bulldogs,,Essendon,,,matt
-2024R0503,2024,R05,3,2024-04-13,Manuka Oval,13:45,,Greater Western Sydney,,St Kilda,,,matt
-2024R0504,2024,R05,4,2024-04-13,Docklands,16:35,,Carlton,,Adelaide,,,matt
-2024R0505,2024,R05,5,2024-04-13,Adelaide Oval,19:00,,Port Adelaide,,Fremantle,,,matt
-2024R0506,2024,R05,6,2024-04-13,Carrara,19:30,,Gold Coast,,Hawthorn,,,matt
-2024R0507,2024,R05,7,2024-04-14,Kardinia Park,13:00,,Geelong,,North Melbourne,,,matt
-2024R0508,2024,R05,8,2024-04-14,Perth Stadium,14:00,,West Coast,,Richmond,,,matt
-2024R0601,2024,R06,1,2024-04-18,Docklands,19:30,,St Kilda,,Western Bulldogs,,,matt
-2024R0602,2024,R06,2,2024-04-19,Adelaide Oval,19:10,,Adelaide,,Essendon,,,matt
-2024R0603,2024,R06,3,2024-04-20,M.C.G.,13:45,,Collingwood,,Port Adelaide,,,matt
-2024R0604,2024,R06,4,2024-04-20,Docklands,16:35,,Carlton,,Greater Western Sydney,,,matt
-2024R0605,2024,R06,5,2024-04-20,Perth Stadium,18:10,,West Coast,,Fremantle,,,matt
-2024R0606,2024,R06,6,2024-04-20,Gabba,19:30,,Brisbane,,Geelong,,,matt
-2024R0607,2024,R06,7,2024-04-21,S.C.G.,13:00,,Sydney,,Gold Coast,,,matt
-2024R0608,2024,R06,8,2024-04-21,Docklands,16:00,,North Melbourne,,Hawthorn,,,matt
-2024R0701,2024,R07,1,2024-04-24,M.C.G.,19:25,,Richmond,,Melbourne,,,matt
-2024R0702,2024,R07,2,2024-04-25,M.C.G.,15:20,,Essendon,,Collingwood,,,matt
-2024R0703,2024,R07,3,2024-04-25,Manuka Oval,19:30,,Greater Western Sydney,,Brisbane,,,matt
-2024R0704,2024,R07,4,2024-04-26,Adelaide Oval,19:10,,Port Adelaide,,St Kilda,,,matt
-2024R0705,2024,R07,5,2024-04-27,Bellerive Oval,13:45,,North Melbourne,,Adelaide,,,matt
-2024R0706,2024,R07,6,2024-04-27,M.C.G.,16:35,,Geelong,,Carlton,,,matt
-2024R0707,2024,R07,7,2024-04-27,Perth Stadium,17:30,,Fremantle,,Western Bulldogs,,,matt
-2024R0708,2024,R07,8,2024-04-28,Carrara,13:00,,Gold Coast,,West Coast,,,matt
-2024R0709,2024,R07,9,2024-04-28,M.C.G.,16:00,,Hawthorn,,Sydney,,,matt
-2024R0801,2024,R08,1,2024-05-02,Adelaide Oval,19:00,,Adelaide,,Port Adelaide,,,matt
-2024R0802,2024,R08,2,2024-05-03,M.C.G.,19:40,,Carlton,,Collingwood,,,matt
-2024R0803,2024,R08,3,2024-05-04,S.C.G.,13:45,,Sydney,,Greater Western Sydney,,,matt
-2024R0804,2024,R08,4,2024-05-04,Docklands,16:35,,St Kilda,,North Melbourne,,,matt
-2024R0805,2024,R08,5,2024-05-04,Perth Stadium,18:10,,West Coast,,Essendon,,,matt
-2024R0806,2024,R08,6,2024-05-04,M.C.G.,19:30,,Melbourne,,Geelong,,,matt
-2024R0807,2024,R08,7,2024-05-05,M.C.G.,13:00,,Richmond,,Fremantle,,,matt
-2024R0808,2024,R08,8,2024-05-05,Docklands,16:00,,Western Bulldogs,,Hawthorn,,,matt
-2024R0809,2024,R08,9,2024-05-05,Gabba,19:10,,Brisbane,,Gold Coast,,,matt
-2024R0901,2024,R09,1,2024-05-09,M.C.G.,19:30,,Carlton,,Melbourne,,,matt
-2024R0902,2024,R09,2,2024-05-10,Perth Stadium,18:20,,Fremantle,,Sydney,,,matt
-2024R0903,2024,R09,3,2024-05-10,Kardinia Park,19:10,,Geelong,,Port Adelaide,,,matt
-2024R0904,2024,R09,4,2024-05-11,York Park,13:45,,Hawthorn,,St Kilda,,,matt
-2024R0905,2024,R09,5,2024-05-11,Docklands,16:35,,Essendon,,Greater Western Sydney,,,matt
-2024R0906,2024,R09,6,2024-05-11,Marrara Oval,19:00,,Gold Coast,,North Melbourne,,,matt
-2024R0907,2024,R09,7,2024-05-11,M.C.G.,19:30,,Richmond,,Western Bulldogs,,,matt
-2024R0908,2024,R09,8,2024-05-12,Docklands,13:00,,Collingwood,,West Coast,,,matt
-2024R0909,2024,R09,9,2024-05-12,Adelaide Oval,15:30,,Adelaide,,Brisbane,,,matt
-2024R1001,2024,R10,1,2024-05-16,Marrara Oval,19:00,,Gold Coast,,Geelong,,,matt
-2024R1002,2024,R10,2,2024-05-17,S.C.G.,19:40,,Sydney,,Carlton,,,matt
-2024R1003,2024,R10,3,2024-05-18,M.C.G.,13:45,,Collingwood,,Adelaide,,,matt
-2024R1004,2024,R10,4,2024-05-18,Sydney Showground,16:35,,Greater Western Sydney,,Western Bulldogs,,,matt
-2024R1005,2024,R10,5,2024-05-18,Gabba,19:30,,Brisbane,,Richmond,,,matt
-2024R1006,2024,R10,6,2024-05-18,Docklands,19:30,,St Kilda,,Fremantle,,,matt
-2024R1007,2024,R10,7,2024-05-19,Docklands,13:10,,Essendon,,North Melbourne,,,matt
-2024R1008,2024,R10,8,2024-05-19,Adelaide Oval,14:50,,Port Adelaide,,Hawthorn,,,matt
-2024R1009,2024,R10,9,2024-05-19,Perth Stadium,16:20,,West Coast,,Melbourne,,,matt
-2024R1101,2024,R11,1,2024-05-23,Docklands,19:30,,Western Bulldogs,,Sydney,,,matt
-2024R1102,2024,R11,2,2024-05-24,Perth Stadium,18:10,,Fremantle,,Collingwood,,,matt
-2024R1103,2024,R11,3,2024-05-25,Bellerive Oval,13:45,,North Melbourne,,Port Adelaide,,,matt
-2024R1104,2024,R11,4,2024-05-25,Docklands,13:45,,Carlton,,Gold Coast,,,matt
-2024R1105,2024,R11,5,2024-05-25,Kardinia Park,16:35,,Geelong,,Greater Western Sydney,,,matt
-2024R1106,2024,R11,6,2024-05-25,M.C.G.,19:40,,Richmond,,Essendon,,,matt
-2024R1107,2024,R11,7,2024-05-26,Docklands,13:10,,Hawthorn,,Brisbane,,,matt
-2024R1108,2024,R11,8,2024-05-26,M.C.G.,15:20,,Melbourne,,St Kilda,,,matt
-2024R1109,2024,R11,9,2024-05-26,Adelaide Oval,16:10,,Adelaide,,West Coast,,,matt
-2024R1201,2024,R12,1,2024-05-30,Adelaide Oval,19:00,,Port Adelaide,,Carlton,,,matt
-2024R1202,2024,R12,2,2024-05-31,Docklands,19:40,,Collingwood,,Western Bulldogs,,,matt
-2024R1203,2024,R12,3,2024-06-01,M.C.G.,13:45,,Hawthorn,,Adelaide,,,matt
-2024R1204,2024,R12,4,2024-06-01,Perth Stadium,14:35,,West Coast,,St Kilda,,,matt
-2024R1205,2024,R12,5,2024-06-01,Kardinia Park,19:30,,Geelong,,Richmond,,,matt
-2024R1206,2024,R12,6,2024-06-02,Traeger Park,12:30,,Melbourne,,Fremantle,,,matt
-2024R1207,2024,R12,7,2024-06-02,Carrara,16:00,,Gold Coast,,Essendon,,,matt
-2024R1301,2024,R13,1,2024-06-06,Adelaide Oval,19:00,,Adelaide,,Richmond,,,matt
-2024R1302,2024,R13,2,2024-06-07,Docklands,19:40,,Western Bulldogs,,Brisbane,,,matt
-2024R1303,2024,R13,3,2024-06-08,York Park,13:45,,Hawthorn,,Greater Western Sydney,,,matt
-2024R1304,2024,R13,4,2024-06-08,Perth Stadium,14:35,,West Coast,,North Melbourne,,,matt
-2024R1305,2024,R13,5,2024-06-08,Docklands,19:30,,St Kilda,,Gold Coast,,,matt
-2024R1306,2024,R13,6,2024-06-09,S.C.G.,15:20,,Sydney,,Geelong,,,matt
-2024R1307,2024,R13,7,2024-06-09,M.C.G.,19:20,,Essendon,,Carlton,,,matt
-2024R1308,2024,R13,8,2024-06-10,M.C.G.,15:20,,Collingwood,,Melbourne,,,matt
-2024R1401,2024,R14,1,2024-06-14,Gabba,19:40,,Brisbane,,St Kilda,,,matt
-2024R1402,2024,R14,2,2024-06-15,Docklands,13:45,,Western Bulldogs,,Fremantle,,,matt
-2024R1403,2024,R14,3,2024-06-15,M.C.G.,16:35,,Richmond,,Hawthorn,,,matt
-2024R1404,2024,R14,4,2024-06-15,Adelaide Oval,19:00,,Adelaide,,Sydney,,,matt
-2024R1405,2024,R14,5,2024-06-16,Docklands,13:00,,North Melbourne,,Collingwood,,,matt
-2024R1406,2024,R14,6,2024-06-16,Sydney Showground,16:00,,Greater Western Sydney,,Port Adelaide,,,matt
-2024R1501,2024,R15,1,2024-06-21,M.C.G.,19:40,,Carlton,,Geelong,,,matt
-2024R1502,2024,R15,2,2024-06-22,Adelaide Oval,13:15,,Port Adelaide,,Brisbane,,,matt
-2024R1503,2024,R15,3,2024-06-22,Sydney Showground,16:35,,Greater Western Sydney,,Sydney,,,matt
-2024R1504,2024,R15,4,2024-06-22,M.C.G.,19:30,,Melbourne,,North Melbourne,,,matt
-2024R1505,2024,R15,5,2024-06-23,Docklands,13:00,,Essendon,,West Coast,,,matt
-2024R1506,2024,R15,6,2024-06-23,Perth Stadium,14:00,,Fremantle,,Gold Coast,,,matt
-2024R1601,2024,R16,1,2024-06-28,Gabba,19:40,,Brisbane,,Melbourne,,,matt
-2024R1602,2024,R16,2,2024-06-29,Docklands,13:45,,North Melbourne,,Western Bulldogs,,,matt
-2024R1603,2024,R16,3,2024-06-29,S.C.G.,13:45,,Sydney,,Fremantle,,,matt
-2024R1604,2024,R16,4,2024-06-29,Carrara,16:35,,Gold Coast,,Collingwood,,,matt
-2024R1605,2024,R16,5,2024-06-29,Adelaide Oval,19:30,,Adelaide,,Greater Western Sydney,,,matt
-2024R1606,2024,R16,6,2024-06-29,M.C.G.,19:30,,Geelong,,Essendon,,,matt
-2024R1607,2024,R16,7,2024-06-30,Docklands,13:10,,St Kilda,,Port Adelaide,,,matt
-2024R1608,2024,R16,8,2024-06-30,M.C.G.,15:20,,Richmond,,Carlton,,,matt
-2024R1609,2024,R16,9,2024-06-30,Perth Stadium,16:40,,West Coast,,Hawthorn,,,matt
-2024R1701,2024,R17,1,2024-07-05,M.C.G.,19:40,,Collingwood,,Essendon,,,matt
-2024R1702,2024,R17,2,2024-07-06,Docklands,13:45,,North Melbourne,,Gold Coast,,,matt
-2024R1703,2024,R17,3,2024-07-06,Adelaide Oval,13:45,,Port Adelaide,,Western Bulldogs,,,matt
-2024R1704,2024,R17,4,2024-07-06,Kardinia Park,16:35,,Geelong,,Hawthorn,,,matt
-2024R1705,2024,R17,5,2024-07-06,Sydney Showground,19:30,,Greater Western Sydney,,Carlton,,,matt
-2024R1706,2024,R17,6,2024-07-06,Perth Stadium,20:10,,Fremantle,,Richmond,,,matt
-2024R1707,2024,R17,7,2024-07-07,M.C.G.,13:10,,Melbourne,,West Coast,,,matt
-2024R1708,2024,R17,8,2024-07-07,Docklands,15:20,,St Kilda,,Sydney,,,matt
-2024R1709,2024,R17,9,2024-07-07,Gabba,16:10,,Brisbane,,Adelaide,,,matt
-2024R1801,2024,R18,1,2024-07-12,M.C.G.,19:40,,Collingwood,,Geelong,,,matt
-2024R1802,2024,R18,2,2024-07-13,York Park,13:45,,Hawthorn,,Fremantle,,,matt
-2024R1803,2024,R18,3,2024-07-13,S.C.G.,13:45,,Sydney,,North Melbourne,,,matt
-2024R1804,2024,R18,4,2024-07-13,Docklands,16:35,,Western Bulldogs,,Carlton,,,matt
-2024R1805,2024,R18,5,2024-07-13,Adelaide Oval,19:30,,Adelaide,,St Kilda,,,matt
-2024R1806,2024,R18,6,2024-07-13,M.C.G.,19:30,,Melbourne,,Essendon,,,matt
-2024R1807,2024,R18,7,2024-07-14,Carrara,13:10,,Gold Coast,,Port Adelaide,,,matt
-2024R1808,2024,R18,8,2024-07-14,M.C.G.,15:20,,Richmond,,Greater Western Sydney,,,matt
-2024R1809,2024,R18,9,2024-07-14,Perth Stadium,16:40,,West Coast,,Brisbane,,,matt
-2024R1901,2024,R19,1,2024-07-19,Docklands,19:40,,Essendon,,Adelaide,,,matt
-2024R1902,2024,R19,2,2024-07-20,Sydney Showground,13:45,,Greater Western Sydney,,Gold Coast,,,matt
-2024R1903,2024,R19,3,2024-07-20,Docklands,13:45,,St Kilda,,West Coast,,,matt
-2024R1904,2024,R19,4,2024-07-20,M.C.G.,16:35,,Hawthorn,,Collingwood,,,matt
-2024R1905,2024,R19,5,2024-07-20,Kardinia Park,19:30,,Geelong,,Western Bulldogs,,,matt
-2024R1906,2024,R19,6,2024-07-20,Adelaide Oval,19:30,,Port Adelaide,,Richmond,,,matt
-2024R1907,2024,R19,7,2024-07-21,Gabba,13:10,,Brisbane,,Sydney,,,matt
-2024R1908,2024,R19,8,2024-07-21,Perth Stadium,15:20,,Fremantle,,Melbourne,,,matt
-2024R1909,2024,R19,9,2024-07-21,Docklands,16:40,,Carlton,,North Melbourne,,,matt
-2024R2001,2024,R20,1,2024-07-26,Docklands,19:40,,Carlton,,Port Adelaide,,,matt
-2024R2002,2024,R20,2,2024-07-27,Bellerive Oval,13:45,,North Melbourne,,Geelong,,,matt
-2024R2003,2024,R20,3,2024-07-27,Carrara,16:35,,Gold Coast,,Brisbane,,,matt
-2024R2004,2024,R20,4,2024-07-27,Docklands,16:35,,St Kilda,,Essendon,,,matt
-2024R2005,2024,R20,5,2024-07-27,M.C.G.,19:30,,Melbourne,,Greater Western Sydney,,,matt
-2024R2006,2024,R20,6,2024-07-27,Perth Stadium,20:10,,Fremantle,,West Coast,,,matt
-2024R2007,2024,R20,7,2024-07-28,M.C.G.,13:10,,Collingwood,,Richmond,,,matt
-2024R2008,2024,R20,8,2024-07-28,S.C.G.,15:20,,Sydney,,Western Bulldogs,,,matt
-2024R2009,2024,R20,9,2024-07-28,Adelaide Oval,16:10,,Adelaide,,Hawthorn,,,matt
-2024R2101,2024,R21,1,2024-08-02,Docklands,19:15,,Western Bulldogs,,Melbourne,,,matt
-2024R2102,2024,R21,2,2024-08-02,Perth Stadium,20:30,,West Coast,,Gold Coast,,,matt
-2024R2103,2024,R21,3,2024-08-03,Docklands,13:45,,North Melbourne,,Richmond,,,matt
-2024R2104,2024,R21,4,2024-08-03,Kardinia Park,16:35,,Geelong,,Adelaide,,,matt
-2024R2105,2024,R21,5,2024-08-03,M.C.G.,19:30,,Collingwood,,Carlton,,,matt
-2024R2106,2024,R21,6,2024-08-03,Adelaide Oval,19:30,,Port Adelaide,,Sydney,,,matt
-2024R2107,2024,R21,7,2024-08-04,Manuka Oval,13:10,,Greater Western Sydney,,Hawthorn,,,matt
-2024R2108,2024,R21,8,2024-08-04,M.C.G.,15:20,,Essendon,,Fremantle,,,matt
-2024R2109,2024,R21,9,2024-08-04,Docklands,16:40,,St Kilda,,Brisbane,,,matt
-2024R2201,2024,R22,1,2024-08-09,S.C.G.,19:40,,Sydney,,Collingwood,,,matt
-2024R2202,2024,R22,2,2024-08-10,Gabba,13:45,,Brisbane,,Greater Western Sydney,,,matt
-2024R2203,2024,R22,3,2024-08-10,Bellerive Oval,13:45,,North Melbourne,,West Coast,,,matt
-2024R2204,2024,R22,4,2024-08-10,Perth Stadium,16:35,,Fremantle,,Geelong,,,matt
-2024R2205,2024,R22,5,2024-08-10,Docklands,19:30,,Essendon,,Gold Coast,,,matt
-2024R2206,2024,R22,6,2024-08-10,M.C.G.,19:30,,Melbourne,,Port Adelaide,,,matt
-2024R2207,2024,R22,7,2024-08-11,M.C.G.,13:10,,Carlton,,Hawthorn,,,matt
-2024R2208,2024,R22,8,2024-08-11,Docklands,15:20,,Richmond,,St Kilda,,,matt
-2024R2209,2024,R22,9,2024-08-11,Adelaide Oval,16:10,,Adelaide,,Western Bulldogs,,,matt
-2024R2301,2024,R23,1,2024-08-16,Docklands,19:40,,Essendon,,Sydney,,,matt
-2024R2302,2024,R23,2,2024-08-17,Carrara,13:45,,Gold Coast,,Melbourne,,,matt
-2024R2303,2024,R23,3,2024-08-17,Sydney Showground,13:45,,Greater Western Sydney,,Fremantle,,,matt
-2024R2304,2024,R23,4,2024-08-17,M.C.G.,16:35,,Collingwood,,Brisbane,,,matt
-2024R2305,2024,R23,5,2024-08-17,Adelaide Oval,19:30,,Port Adelaide,,Adelaide,,,matt
-2024R2306,2024,R23,6,2024-08-17,Docklands,19:30,,St Kilda,,Geelong,,,matt
-2024R2307,2024,R23,7,2024-08-18,Docklands,13:10,,Western Bulldogs,,North Melbourne,,,matt
-2024R2308,2024,R23,8,2024-08-18,M.C.G.,15:20,,Hawthorn,,Richmond,,,matt
-2024R2309,2024,R23,9,2024-08-18,Perth Stadium,16:40,,West Coast,,Carlton,,,matt
-2024R2401,2024,R24,1,2024-08-23,M.C.G.,19:40,,Melbourne,,Collingwood,,,matt
-2024R2402,2024,R24,2,2024-08-24,Kardinia Park,13:45,,Geelong,,West Coast,,,matt
-2024R2403,2024,R24,3,2024-08-24,M.C.G.,14:10,,Richmond,,Gold Coast,,,matt
-2024R2404,2024,R24,4,2024-08-24,York Park,16:35,,Hawthorn,,North Melbourne,,,matt
-2024R2405,2024,R24,5,2024-08-24,Gabba,19:25,,Brisbane,,Essendon,,,matt
-2024R2406,2024,R24,6,2024-08-24,S.C.G.,19:40,,Sydney,,Adelaide,,,matt
-2024R2407,2024,R24,7,2024-08-25,Eureka Stadium,12:30,,Western Bulldogs,,Greater Western Sydney,,,matt
-2024R2408,2024,R24,8,2024-08-25,Docklands,15:20,,Carlton,,St Kilda,,,matt
-2024R2409,2024,R24,9,2024-08-25,Perth Stadium,18:10,,Fremantle,,Port Adelaide,,,matt
-2025R0002,2025,R00,2,2025-03-07,S.C.G.,19:40,,Sydney,,Hawthorn,,,matt
-2025R0004,2025,R00,4,2025-03-09,Sydney Showground,15:20,,Greater Western Sydney,,Collingwood,,,matt
-2025R0101,2025,R01,1,2025-03-13,M.C.G.,19:30,,Richmond,,Carlton,,,matt
-2025R0102,2025,R01,2,2025-03-14,M.C.G.,19:40,,Hawthorn,,Essendon,,,matt
-2025R0103,2025,R01,3,2025-03-15,Kardinia Park,13:20,,Geelong,,Fremantle,,,matt
-2025R0104,2025,R01,4,2025-03-15,S.C.G.,16:15,,Sydney,,Brisbane,,,matt
-2025R0105,2025,R01,5,2025-03-15,M.C.G.,19:35,,Collingwood,,Port Adelaide,,,matt
-2025R0106,2025,R01,6,2025-03-15,Docklands,19:35,,Western Bulldogs,,North Melbourne,,,matt
-2025R0107,2025,R01,7,2025-03-16,Adelaide Oval,12:05,,Adelaide,,St Kilda,,,matt
-2025R0108,2025,R01,8,2025-03-16,Perth Stadium,15:10,,West Coast,,Gold Coast,,,matt
-2025R0109,2025,R01,9,2025-03-16,M.C.G.,15:20,,Melbourne,,Greater Western Sydney,,,matt
-2025R0201,2025,R02,1,2025-03-20,M.C.G.,19:30,,Carlton,,Hawthorn,,,matt
-2025R0202,2025,R02,2,2025-03-21,M.C.G.,19:40,,Western Bulldogs,,Collingwood,,,matt
-2025R0203,2025,R02,3,2025-03-22,M.C.G.,13:20,,Essendon,,Adelaide,,,matt
-2025R0204,2025,R02,4,2025-03-22,Adelaide Oval,15:45,,Port Adelaide,,Richmond,,,matt
-2025R0205,2025,R02,5,2025-03-22,Docklands,19:35,,St Kilda,,Geelong,,,matt
-2025R0206,2025,R02,6,2025-03-23,Gabba,12:10,,Brisbane,,West Coast,,,matt
-2025R0207,2025,R02,7,2025-03-23,Perth Stadium,15:10,,Fremantle,,Sydney,,,matt
-2025R0208,2025,R02,8,2025-03-23,Docklands,15:20,,North Melbourne,,Melbourne,,,matt
-2025R0301,2025,R03,1,2025-03-27,Docklands,19:30,,Essendon,,Port Adelaide,,,matt
-2025R0302,2025,R03,2,2025-03-28,Docklands,19:40,,Carlton,,Western Bulldogs,,,matt
-2025R0303,2025,R03,3,2025-03-29,M.C.G.,13:20,,Melbourne,,Gold Coast,,,matt
-2025R0304,2025,R03,4,2025-03-29,Docklands,16:15,,St Kilda,,Richmond,,,matt
-2025R0305,2025,R03,5,2025-03-29,York Park,19:35,,Hawthorn,,Greater Western Sydney,,,matt
-2025R0306,2025,R03,6,2025-03-30,Adelaide Oval,14:50,,Adelaide,,North Melbourne,,,matt
-2025R0307,2025,R03,7,2025-03-30,Perth Stadium,15:10,,West Coast,,Fremantle,,,matt
-2025R0308,2025,R03,8,2025-03-29,Gabba,19:35,,Brisbane,,Geelong,,,matt
-2025R0401,2025,R04,1,2025-04-03,M.C.G.,19:30,,Collingwood,,Carlton,,,matt
-2025R0402,2025,R04,2,2025-04-04,Kardinia Park,19:40,,Geelong,,Melbourne,,,matt
-2025R0403,2025,R04,3,2025-04-05,Carrara,12:20,,Gold Coast,,Adelaide,,,matt
-2025R0404,2025,R04,4,2025-04-05,M.C.G.,16:15,,Richmond,,Brisbane,,,matt
-2025R0405,2025,R04,5,2025-04-05,Docklands,19:35,,North Melbourne,,Sydney,,,matt
-2025R0406,2025,R04,6,2025-04-06,Sydney Showground,13:10,,Greater Western Sydney,,West Coast,,,matt
-2025R0407,2025,R04,7,2025-04-06,Adelaide Oval,14:50,,Port Adelaide,,St Kilda,,,matt
-2025R0408,2025,R04,8,2025-04-06,Perth Stadium,15:10,,Fremantle,,Western Bulldogs,,,matt
-2025R0501,2025,R05,1,2025-04-10,Adelaide Oval,19:10,,Adelaide,,Geelong,,,matt
-2025R0502,2025,R05,2,2025-04-11,Adelaide Oval,19:10,,Collingwood,,Sydney,,,matt
-2025R0503,2025,R05,3,2025-04-12,Barossa Park,12:05,,North Melbourne,,Gold Coast,,,matt
-2025R0504,2025,R05,4,2025-04-12,Adelaide Oval,12:50,,Carlton,,West Coast,,,matt
-2025R0505,2025,R05,5,2025-04-12,Norwood Oval,15:45,,Western Bulldogs,,Brisbane,,,matt
-2025R0506,2025,R05,6,2025-04-12,Adelaide Oval,19:05,,Melbourne,,Essendon,,,matt
-2025R0507,2025,R05,7,2025-04-13,Barossa Park,12:05,,Richmond,,Fremantle,,,matt
-2025R0508,2025,R05,8,2025-04-13,Norwood Oval,14:50,,St Kilda,,Greater Western Sydney,,,matt
-2025R0509,2025,R05,9,2025-04-13,Adelaide Oval,18:50,,Port Adelaide,,Hawthorn,,,matt
-2025R0601,2025,R06,1,2025-04-17,Gabba,19:30,,Brisbane,,Collingwood,,,matt
-2025R0602,2025,R06,2,2025-04-18,Docklands,15:20,,North Melbourne,,Carlton,,,matt
-2025R0603,2025,R06,3,2025-04-18,Perth Stadium,16:10,,West Coast,,Essendon,,,matt
-2025R0604,2025,R06,4,2025-04-19,M.C.G.,13:20,,Melbourne,,Fremantle,,,matt
-2025R0605,2025,R06,5,2025-04-19,Adelaide Oval,15:45,,Adelaide,,Greater Western Sydney,,,matt
-2025R0606,2025,R06,6,2025-04-19,Docklands,19:35,,Richmond,,Gold Coast,,,matt
-2025R0607,2025,R06,7,2025-04-20,S.C.G.,15:20,,Sydney,,Port Adelaide,,,matt
-2025R0608,2025,R06,8,2025-04-20,Docklands,19:20,,Western Bulldogs,,St Kilda,,,matt
-2025R0609,2025,R06,9,2025-04-21,M.C.G.,15:20,,Geelong,,Hawthorn,,,matt
-2025R0701,2025,R07,1,2025-04-24,M.C.G.,19:30,,Melbourne,,Richmond,,,matt
-2025R0702,2025,R07,2,2025-04-25,M.C.G.,15:20,,Collingwood,,Essendon,,,matt
-2025R0703,2025,R07,3,2025-04-25,Perth Stadium,18:10,,Fremantle,,Adelaide,,,matt
-2025R0704,2025,R07,4,2025-04-26,Docklands,13:20,,St Kilda,,Brisbane,,,matt
-2025R0705,2025,R07,5,2025-04-26,Adelaide Oval,15:45,,Port Adelaide,,North Melbourne,,,matt
-2025R0706,2025,R07,6,2025-04-26,Manuka Oval,19:35,,Greater Western Sydney,,Western Bulldogs,,,matt
-2025R0707,2025,R07,7,2025-04-27,Carrara,13:10,,Gold Coast,,Sydney,,,matt
-2025R0708,2025,R07,8,2025-04-27,M.C.G.,15:20,,Carlton,,Geelong,,,matt
-2025R0709,2025,R07,9,2025-04-27,Docklands,16:40,,Hawthorn,,West Coast,,,matt
-2025R0801,2025,R08,1,2025-05-01,Docklands,19:30,,Essendon,,North Melbourne,,,matt
-2025R0802,2025,R08,2,2025-05-02,Docklands,19:40,,St Kilda,,Fremantle,,,matt
-2025R0803,2025,R08,3,2025-05-03,Eureka Stadium,13:20,,Western Bulldogs,,Port Adelaide,,,matt
-2025R0804,2025,R08,4,2025-05-03,Adelaide Oval,15:45,,Adelaide,,Carlton,,,matt
-2025R0805,2025,R08,5,2025-05-03,Perth Stadium,17:35,,West Coast,,Melbourne,,,matt
-2025R0806,2025,R08,6,2025-05-03,M.C.G.,19:35,,Collingwood,,Geelong,,,matt
-2025R0807,2025,R08,7,2025-05-04,S.C.G.,13:10,,Sydney,,Greater Western Sydney,,,matt
-2025R0808,2025,R08,8,2025-05-04,M.C.G.,15:20,,Hawthorn,,Richmond,,,matt
-2025R0809,2025,R08,9,2025-05-04,Gabba,19:20,,Brisbane,,Gold Coast,,,matt
-2025R0901,2025,R09,1,2025-05-08,Perth Stadium,18:10,,Fremantle,,Collingwood,,,matt
-2025R0902,2025,R09,2,2025-05-09,M.C.G.,19:40,,St Kilda,,Carlton,,,matt
-2025R0903,2025,R09,3,2025-05-10,M.C.G.,13:20,,Melbourne,,Hawthorn,,,matt
-2025R0904,2025,R09,4,2025-05-10,Docklands,16:15,,Essendon,,Sydney,,,matt
-2025R0905,2025,R09,5,2025-05-10,Marrara Oval,19:05,,Gold Coast,,Western Bulldogs,,,matt
-2025R0906,2025,R09,6,2025-05-10,Adelaide Oval,19:40,,Port Adelaide,,Adelaide,,,matt
-2025R0907,2025,R09,7,2025-05-11,M.C.G.,13:10,,Richmond,,West Coast,,,matt
-2025R0908,2025,R09,8,2025-05-11,Kardinia Park,15:20,,Geelong,,Greater Western Sydney,,,matt
-2025R0909,2025,R09,9,2025-05-11,Bellerive Oval,16:40,,North Melbourne,,Brisbane,,,matt
-2025R1001,2025,R10,1,2025-05-15,Marrara Oval,19:00,,Gold Coast,,Hawthorn,,,matt
-2025R1002,2025,R10,2,2025-05-16,S.C.G.,19:40,,Sydney,,Carlton,,,matt
-2025R1003,2025,R10,3,2025-05-17,M.C.G.,13:20,,Collingwood,,Adelaide,,,matt
-2025R1004,2025,R10,4,2025-05-17,Adelaide Oval,15:45,,Port Adelaide,,Geelong,,,matt
-2025R1005,2025,R10,5,2025-05-17,Sydney Showground,16:15,,Greater Western Sydney,,Fremantle,,,matt
-2025R1006,2025,R10,6,2025-05-17,Docklands,19:35,,Western Bulldogs,,Essendon,,,matt
-2025R1007,2025,R10,7,2025-05-18,M.C.G.,13:10,,Richmond,,North Melbourne,,,matt
-2025R1008,2025,R10,8,2025-05-18,Perth Stadium,14:40,,West Coast,,St Kilda,,,matt
-2025R1009,2025,R10,9,2025-05-18,Gabba,15:20,,Brisbane,,Melbourne,,,matt
-2025R1101,2025,R11,1,2025-05-22,Kardinia Park,19:30,,Geelong,,Western Bulldogs,,,matt
-2025R1102,2025,R11,2,2025-05-23,M.C.G.,19:40,,Essendon,,Richmond,,,matt
-2025R1103,2025,R11,3,2025-05-24,Docklands,12:35,,Carlton,,Greater Western Sydney,,,matt
-2025R1104,2025,R11,4,2025-05-24,M.C.G.,16:15,,Hawthorn,,Brisbane,,,matt
-2025R1105,2025,R11,5,2025-05-24,Perth Stadium,18:10,,Fremantle,,Port Adelaide,,,matt
-2025R1106,2025,R11,6,2025-05-24,Docklands,19:35,,North Melbourne,,Collingwood,,,matt
-2025R1107,2025,R11,7,2025-05-25,Adelaide Oval,12:40,,Adelaide,,West Coast,,,matt
-2025R1108,2025,R11,8,2025-05-25,M.C.G.,15:20,,Melbourne,,Sydney,,,matt
-2025R1109,2025,R11,9,2025-05-25,Docklands,16:40,,St Kilda,,Gold Coast,,,matt
-2025R1201,2025,R12,1,2025-05-29,Gabba,19:30,,Brisbane,,Essendon,,,matt
-2025R1202,2025,R12,2,2025-05-30,M.C.G.,19:40,,Collingwood,,Hawthorn,,,matt
-2025R1203,2025,R12,3,2025-05-31,Carrara,13:20,,Gold Coast,,Fremantle,,,matt
-2025R1204,2025,R12,4,2025-05-31,Sydney Showground,16:15,,Greater Western Sydney,,Richmond,,,matt
-2025R1205,2025,R12,5,2025-05-31,S.C.G.,19:35,,Sydney,,Adelaide,,,matt
-2025R1206,2025,R12,6,2025-06-01,Traeger Park,14:50,,Melbourne,,St Kilda,,,matt
-2025R1207,2025,R12,7,2025-06-01,Perth Stadium,17:20,,West Coast,,Geelong,,,matt
-2025R1301,2025,R13,1,2025-06-05,Docklands,19:30,,Western Bulldogs,,Hawthorn,,,matt
-2025R1302,2025,R13,2,2025-06-06,Adelaide Oval,19:10,,Adelaide,,Brisbane,,,matt
-2025R1303,2025,R13,3,2025-06-07,M.C.G.,13:20,,Richmond,,Sydney,,,matt
-2025R1304,2025,R13,4,2025-06-07,Kardinia Park,16:15,,Geelong,,Gold Coast,,,matt
-2025R1305,2025,R13,5,2025-06-07,Manuka Oval,19:35,,Greater Western Sydney,,Port Adelaide,,,matt
-2025R1306,2025,R13,6,2025-06-08,Hands Oval,13:20,,North Melbourne,,West Coast,,,matt
-2025R1307,2025,R13,7,2025-06-08,M.C.G.,19:20,,Carlton,,Essendon,,,matt
-2025R1308,2025,R13,8,2025-06-09,M.C.G.,15:20,,Melbourne,,Collingwood,,,matt
-2025R1401,2025,R14,1,2025-06-12,Docklands,19:30,,St Kilda,,Western Bulldogs,,,matt
-2025R1402,2025,R14,2,2025-06-13,York Park,19:40,,Hawthorn,,Adelaide,,,matt
-2025R1403,2025,R14,3,2025-06-14,Gabba,13:20,,Brisbane,,Greater Western Sydney,,,matt
-2025R1404,2025,R14,4,2025-06-14,M.C.G.,16:15,,Essendon,,Geelong,,,matt
-2025R1405,2025,R14,5,2025-06-14,Perth Stadium,17:35,,North Melbourne,,Fremantle,,,matt
-2025R1406,2025,R14,6,2025-06-15,Adelaide Oval,14:50,,Port Adelaide,,Melbourne,,,matt
-2025R1407,2025,R14,7,2025-06-15,Perth Stadium,16:10,,West Coast,,Carlton,,,matt
-2025R1501,2025,R15,1,2025-06-19,Perth Stadium,18:10,,Fremantle,,Essendon,,,matt
-2025R1502,2025,R15,2,2025-06-20,Kardinia Park,19:40,,Geelong,,Brisbane,,,matt
-2025R1503,2025,R15,3,2025-06-21,M.C.G.,13:20,,Carlton,,North Melbourne,,,matt
-2025R1504,2025,R15,4,2025-06-21,Adelaide Oval,15:45,,Port Adelaide,,Sydney,,,matt
-2025R1505,2025,R15,5,2025-06-21,Docklands,19:35,,Collingwood,,St Kilda,,,matt
-2025R1506,2025,R15,6,2025-06-22,Sydney Showground,13:10,,Greater Western Sydney,,Gold Coast,,,matt
-2025R1507,2025,R15,7,2025-06-22,Docklands,15:20,,Western Bulldogs,,Richmond,,,matt
-2025R1601,2025,R16,1,2025-06-26,Adelaide Oval,19:30,,Port Adelaide,,Carlton,,,matt
-2025R1602,2025,R16,2,2025-06-29,Perth Stadium,17:10,,Fremantle,,St Kilda,,,matt
-2025R1603,2025,R16,3,2025-06-28,York Park,16:15,,Hawthorn,,North Melbourne,,,matt
-2025R1604,2025,R16,4,2025-06-27,S.C.G.,19:40,,Sydney,,Western Bulldogs,,,matt
-2025R1605,2025,R16,5,2025-06-28,Carrara,13:20,,Gold Coast,,Melbourne,,,matt
-2025R1606,2025,R16,6,2025-06-29,M.C.G.,15:20,,Richmond,,Adelaide,,,matt
-2025R1607,2025,R16,7,2025-06-28,Docklands,19:35,,Collingwood,,West Coast,,,matt
-2025R1701,2025,R17,1,2025-07-05,Docklands,19:40,,St Kilda,,Hawthorn,,,matt
-2025R1702,2025,R17,2,2025-07-04,Perth Stadium,20:20,,West Coast,,Greater Western Sydney,,,matt
-2025R1703,2025,R17,3,2025-07-06,Adelaide Oval,15:20,,Adelaide,,Melbourne,,,matt
-2025R1704,2025,R17,4,2025-07-05,Gabba,19:35,,Brisbane,,Port Adelaide,,,matt
-2025R1705,2025,R17,5,2025-07-05,Kardinia Park,16:15,,Geelong,,Richmond,,,matt
-2025R1706,2025,R17,6,2025-07-06,S.C.G.,13:10,,Sydney,,Fremantle,,,matt
-2025R1707,2025,R17,7,2025-07-04,M.C.G.,19:20,,Carlton,,Collingwood,,,matt
-2025R1708,2025,R17,8,2025-07-05,Docklands,12:35,,Essendon,,Gold Coast,,,matt
-2025R1709,2025,R17,9,2025-07-03,Docklands,19:30,,North Melbourne,,Western Bulldogs,,,matt
-2025R1801,2025,R18,1,2025-07-13,Docklands,15:20,,St Kilda,,Sydney,,,matt
-2025R1802,2025,R18,2,2025-07-12,Sydney Showground,16:15,,Greater Western Sydney,,Geelong,,,matt
-2025R1803,2025,R18,3,2025-07-12,Docklands,13:20,,Western Bulldogs,,Adelaide,,,matt
-2025R1804,2025,R18,4,2025-07-10,Docklands,19:30,,Carlton,,Brisbane,,,matt
-2025R1805,2025,R18,5,2025-07-13,M.C.G.,13:10,,Melbourne,,North Melbourne,,,matt
-2025R1806,2025,R18,6,2025-07-12,M.C.G.,19:35,,Richmond,,Essendon,,,matt
-2025R1807,2025,R18,7,2025-07-11,Carrara,19:40,,Gold Coast,,Collingwood,,,matt
-2025R1808,2025,R18,8,2025-07-13,Adelaide Oval,16:40,,Port Adelaide,,West Coast,,,matt
-2025R1809,2025,R18,9,2025-07-12,Perth Stadium,20:10,,Fremantle,,Hawthorn,,,matt
-2025R1901,2025,R19,1,2025-07-18,Gabba,19:40,,Brisbane,,Western Bulldogs,,,matt
-2025R1902,2025,R19,2,2025-07-19,Perth Stadium,20:10,,West Coast,,Richmond,,,matt
-2025R1903,2025,R19,3,2025-07-20,Adelaide Oval,16:40,,Adelaide,,Gold Coast,,,matt
-2025R1904,2025,R19,4,2025-07-19,S.C.G.,16:15,,Sydney,,North Melbourne,,,matt
-2025R1905,2025,R19,5,2025-07-20,M.C.G.,15:20,,Collingwood,,Fremantle,,,matt
-2025R1906,2025,R19,6,2025-07-19,M.C.G.,19:35,,Carlton,,Melbourne,,,matt
-2025R1907,2025,R19,7,2025-07-17,Docklands,19:30,,Essendon,,Greater Western Sydney,,,matt
-2025R1908,2025,R19,8,2025-07-19,York Park,13:20,,Hawthorn,,Port Adelaide,,,matt
-2025R1909,2025,R19,9,2025-07-20,Kardinia Park,13:10,,Geelong,,St Kilda,,,matt
-2025R2001,2025,R20,1,2025-07-26,Carrara,13:20,,Gold Coast,,Brisbane,,,matt
-2025R2002,2025,R20,2,2025-07-26,Perth Stadium,16:15,,Fremantle,,West Coast,,,matt
-2025R2003,2025,R20,3,2025-07-26,Adelaide Oval,20:10,,Adelaide,,Port Adelaide,,,matt
-2025R2004,2025,R20,4,2025-07-24,M.C.G.,19:30,,Hawthorn,,Carlton,,,matt
-2025R2005,2025,R20,5,2025-07-27,M.C.G.,14:10,,Richmond,,Collingwood,,,matt
-2025R2006,2025,R20,6,2025-07-25,Docklands,19:20,,Essendon,,Western Bulldogs,,,matt
-2025R2007,2025,R20,7,2025-07-27,Docklands,15:20,,St Kilda,,Melbourne,,,matt
-2025R2008,2025,R20,8,2025-07-26,Docklands,19:35,,North Melbourne,,Geelong,,,matt
-2025R2009,2025,R20,9,2025-07-25,Sydney Showground,19:50,,Greater Western Sydney,,Sydney,,,matt
-2025R2101,2025,R21,1,2025-08-02,Carrara,16:10,,Gold Coast,,Richmond,,,matt
-2025R2102,2025,R21,2,2025-08-02,S.C.G.,16:15,,Sydney,,Essendon,,,matt
-2025R2103,2025,R21,3,2025-08-03,Perth Stadium,17:10,,Fremantle,,Carlton,,,matt
-2025R2104,2025,R21,4,2025-08-03,Kardinia Park,15:20,,Geelong,,Port Adelaide,,,matt
-2025R2105,2025,R21,5,2025-08-03,Docklands,13:40,,St Kilda,,North Melbourne,,,matt
-2025R2106,2025,R21,6,2025-08-02,Docklands,13:20,,Melbourne,,West Coast,,,matt
-2025R2107,2025,R21,7,2025-07-31,Docklands,19:30,,Western Bulldogs,,Greater Western Sydney,,,matt
-2025R2108,2025,R21,8,2025-08-02,M.C.G.,19:35,,Collingwood,,Brisbane,,,matt
-2025R2109,2025,R21,9,2025-08-01,Adelaide Oval,19:40,,Adelaide,,Hawthorn,,,matt
-2025R2201,2025,R22,1,2025-08-09,Gabba,16:15,,Brisbane,,Sydney,,,matt
-2025R2202,2025,R22,2,2025-08-08,Kardinia Park,19:40,,Geelong,,Essendon,,,matt
-2025R2203,2025,R22,3,2025-08-10,Manuka Oval,13:40,,Greater Western Sydney,,North Melbourne,,,matt
-2025R2204,2025,R22,4,2025-08-09,Docklands,19:35,,Carlton,,Gold Coast,,,matt
-2025R2205,2025,R22,5,2025-08-09,M.C.G.,13:20,,Richmond,,St Kilda,,,matt
-2025R2206,2025,R22,6,2025-08-10,M.C.G.,15:20,,Melbourne,,Western Bulldogs,,,matt
-2025R2207,2025,R22,7,2025-08-07,M.C.G.,19:30,,Hawthorn,,Collingwood,,,matt
-2025R2208,2025,R22,8,2025-08-09,Adelaide Oval,20:10,,Port Adelaide,,Fremantle,,,matt
-2025R2209,2025,R22,9,2025-08-10,Perth Stadium,17:10,,West Coast,,Adelaide,,,matt
-2025R2301,2025,R23,1,2025-08-15,Perth Stadium,20:20,,Fremantle,,Brisbane,,,matt
-2025R2302,2025,R23,2,2025-08-16,Adelaide Oval,19:35,,Adelaide,,Collingwood,,,matt
-2025R2303,2025,R23,3,2025-08-17,S.C.G.,15:20,,Sydney,,Geelong,,,matt
-2025R2304,2025,R23,4,2025-08-16,Carrara,12:35,,Gold Coast,,Greater Western Sydney,,,matt
-2025R2305,2025,R23,5,2025-08-16,M.C.G.,16:15,,Hawthorn,,Melbourne,,,matt
-2025R2306,2025,R23,6,2025-08-16,Docklands,13:20,,Carlton,,Port Adelaide,,,matt
-2025R2307,2025,R23,7,2025-08-17,Docklands,16:40,,Western Bulldogs,,West Coast,,,matt
-2025R2308,2025,R23,8,2025-08-15,Docklands,19:20,,Essendon,,St Kilda,,,matt
-2025R2309,2025,R23,9,2025-08-17,Bellerive Oval,13:10,,North Melbourne,,Richmond,,,matt
-2025R2401,2025,R24,1,2025-08-23,Perth Stadium,00:00,,West Coast,,Sydney,,,matt
-2025R2402,2025,R24,2,2025-08-23,Docklands,00:00,,North Melbourne,,Adelaide,,,matt
-2025R2403,2025,R24,3,2025-08-23,Sydney Showground,00:00,,Greater Western Sydney,,St Kilda,,,matt
-2025R2404,2025,R24,4,2025-08-23,Adelaide Oval,00:00,,Port Adelaide,,Gold Coast,,,matt
-2025R2405,2025,R24,5,2025-08-23,Gabba,00:00,,Brisbane,,Hawthorn,,,matt
-2025R2406,2025,R24,6,2025-08-23,M.C.G.,00:00,,Essendon,,Carlton,,,matt
-2025R2407,2025,R24,7,2025-08-23,M.C.G.,00:00,,Richmond,,Geelong,,,matt
-2025R2408,2025,R24,8,2025-08-23,M.C.G.,00:00,,Collingwood,,Melbourne,,,matt
-2025R2409,2025,R24,9,2025-08-23,Docklands,00:00,,Western Bulldogs,,Fremantle,,,matt
-2025R2410,2025,R24,10,2025-08-23,Carrara,00:00,,Gold Coast,,Essendon,,,matt
-2026R0001,2026,R00,1,2026-03-05,S.C.G.,19:30,,Sydney,,Carlton,,,matt
-2026R0002,2026,R00,2,2026-03-06,Carrara,19:05,,Gold Coast,,Geelong,,,matt
-2026R0003,2026,R00,3,2026-03-07,Sydney Showground,16:15,,Greater Western Sydney,,Hawthorn,,,matt
-2026R0004,2026,R00,4,2026-03-07,Gabba,18:35,,Brisbane,,Western Bulldogs,,,matt
-2026R0005,2026,R00,5,2026-03-08,M.C.G.,19:20,,St Kilda,,Collingwood,,,matt
-2026R0101,2026,R01,1,2026-03-12,M.C.G.,19:30,,Carlton,,Richmond,,,matt
-2026R0102,2026,R01,2,2026-03-13,M.C.G.,19:40,,Essendon,,Hawthorn,,,matt
-2026R0103,2026,R01,3,2026-03-14,Docklands,13:15,,Western Bulldogs,,Greater Western Sydney,,,matt
-2026R0104,2026,R01,4,2026-03-14,Kardinia Park,16:15,,Geelong,,Fremantle,,,matt
-2026R0105,2026,R01,5,2026-03-14,S.C.G.,19:10,,Sydney,,Brisbane,,,matt
-2026R0106,2026,R01,6,2026-03-14,M.C.G.,19:35,,Collingwood,,Adelaide,,,matt
-2026R0107,2026,R01,7,2026-03-15,Docklands,13:10,,North Melbourne,,Port Adelaide,,,matt
-2026R0108,2026,R01,8,2026-03-15,M.C.G.,15:15,,Melbourne,,St Kilda,,,matt
-2026R0109,2026,R01,9,2026-03-15,Carrara,17:10,,Gold Coast,,West Coast,,,matt
-2026R0201,2026,R02,1,2026-03-19,M.C.G.,19:30,,Hawthorn,,Sydney,,,matt
-2026R0202,2026,R02,2,2026-03-20,Adelaide Oval,19:10,,Adelaide,,Western Bulldogs,,,matt
-2026R0203,2026,R02,3,2026-03-21,M.C.G.,13:15,,Richmond,,Gold Coast,,,matt
-2026R0204,2026,R02,4,2026-03-21,Sydney Showground,16:15,,Greater Western Sydney,,St Kilda,,,matt
-2026R0205,2026,R02,5,2026-03-21,Perth Stadium,16:35,,Fremantle,,Melbourne,,,matt
-2026R0206,2026,R02,6,2026-03-22,Adelaide Oval,14:45,,Port Adelaide,,Essendon,,,matt
-2026R0207,2026,R02,7,2026-03-22,Perth Stadium,15:10,,West Coast,,North Melbourne,,,matt
-2026R0301,2026,R03,1,2026-03-26,Kardinia Park,19:30,,Geelong,,Adelaide,,,matt
-2026R0302,2026,R03,2,2026-03-27,Docklands,19:40,,Collingwood,,Greater Western Sydney,,,matt
-2026R0303,2026,R03,3,2026-03-28,Docklands,12:35,,St Kilda,,Brisbane,,,matt
-2026R0304,2026,R03,4,2026-03-28,Perth Stadium,13:15,,Fremantle,,Richmond,,,matt
-2026R0305,2026,R03,5,2026-03-28,Docklands,19:35,,Essendon,,North Melbourne,,,matt
-2026R0306,2026,R03,6,2026-03-29,Adelaide Oval,12:00,,Port Adelaide,,West Coast,,,matt
-2026R0307,2026,R03,7,2026-03-29,M.C.G.,15:15,,Carlton,,Melbourne,,,matt
-2026R0401,2026,R04,1,2026-04-02,Gabba,18:30,,Brisbane,,Collingwood,,,matt
-2026R0402,2026,R04,2,2026-04-03,Docklands,15:15,,North Melbourne,,Carlton,,,matt
-2026R0403,2026,R04,3,2026-04-03,Adelaide Oval,18:45,,Adelaide,,Fremantle,,,matt
-2026R0404,2026,R04,4,2026-04-04,M.C.G.,16:15,,Richmond,,Port Adelaide,,,matt
-2026R0405,2026,R04,5,2026-04-04,Perth Stadium,16:35,,West Coast,,Sydney,,,matt
-2026R0406,2026,R04,6,2026-04-05,M.C.G.,15:15,,Melbourne,,Gold Coast,,,matt
-2026R0407,2026,R04,7,2026-04-05,Docklands,19:20,,Western Bulldogs,,Essendon,,,matt
-2026R0408,2026,R04,8,2026-04-06,M.C.G.,15:15,,Hawthorn,,Geelong,,,matt
-2026R0501,2026,R05,1,2026-04-09,Adelaide Oval,19:10,,Adelaide,,Carlton,,,matt
-2026R0502,2026,R05,2,2026-04-10,Adelaide Oval,19:10,,Collingwood,,Fremantle,,,matt
-2026R0503,2026,R05,3,2026-04-11,Barossa Park,12:05,,North Melbourne,,Brisbane,,,matt
-2026R0504,2026,R05,4,2026-04-11,Adelaide Oval,12:45,,Essendon,,Melbourne,,,matt
-2026R0505,2026,R05,5,2026-04-11,Norwood Oval,15:45,,Sydney,,Gold Coast,,,matt
-2026R0506,2026,R05,6,2026-04-11,Adelaide Oval,19:05,,Hawthorn,,Western Bulldogs,,,matt
-2026R0507,2026,R05,7,2026-04-12,Norwood Oval,12:00,,Geelong,,West Coast,,,matt
-2026R0508,2026,R05,8,2026-04-12,Barossa Park,14:45,,Greater Western Sydney,,Richmond,,,matt
-2026R0509,2026,R05,9,2026-04-12,Adelaide Oval,18:45,,Port Adelaide,,St Kilda,,,matt
-2026R0601,2026,R06,1,2026-04-16,M.C.G.,19:30,,Carlton,,Collingwood,,,matt
-2026R0602,2026,R06,2,2026-04-17,Kardinia Park,19:20,,Geelong,,Western Bulldogs,,,matt
-2026R0603,2026,R06,3,2026-04-17,S.C.G.,19:50,,Sydney,,Greater Western Sydney,,,matt
-2026R0604,2026,R06,4,2026-04-18,Carrara,13:15,,Gold Coast,,Essendon,,,matt
-2026R0605,2026,R06,5,2026-04-18,Docklands,16:15,,Hawthorn,,Port Adelaide,,,matt
-2026R0606,2026,R06,6,2026-04-18,Adelaide Oval,19:05,,Adelaide,,St Kilda,,,matt
-2026R0607,2026,R06,7,2026-04-19,Docklands,13:10,,North Melbourne,,Richmond,,,matt
-2026R0608,2026,R06,8,2026-04-19,Perth Stadium,15:10,,West Coast,,Fremantle,,,matt
-2026R0609,2026,R06,9,2026-04-19,M.C.G.,15:15,,Melbourne,,Brisbane,,,matt
-2026R0701,2026,R07,1,2026-04-23,Docklands,19:30,,Western Bulldogs,,Sydney,,,matt
-2026R0702,2026,R07,2,2026-04-24,M.C.G.,19:40,,Richmond,,Melbourne,,,matt
-2026R0703,2026,R07,3,2026-04-25,York Park,12:15,,Hawthorn,,Gold Coast,,,matt
-2026R0704,2026,R07,4,2026-04-25,M.C.G.,15:15,,Essendon,,Collingwood,,,matt
-2026R0705,2026,R07,5,2026-04-25,Adelaide Oval,18:05,,Port Adelaide,,Geelong,,,matt
-2026R0706,2026,R07,6,2026-04-25,Perth Stadium,18:15,,Fremantle,,Carlton,,,matt
-2026R0707,2026,R07,7,2026-04-26,Docklands,13:10,,St Kilda,,West Coast,,,matt
-2026R0708,2026,R07,8,2026-04-26,Gabba,15:15,,Brisbane,,Adelaide,,,matt
-2026R0709,2026,R07,9,2026-04-26,Manuka Oval,16:40,,Greater Western Sydney,,North Melbourne,,,matt
-2026R0801,2026,R08,1,2026-04-30,M.C.G.,19:30,,Collingwood,,Hawthorn,,,matt
-2026R0802,2026,R08,2,2026-05-01,Docklands,19:30,,Western Bulldogs,,Fremantle,,,matt
-2026R0803,2026,R08,3,2026-05-01,Adelaide Oval,19:40,,Adelaide,,Port Adelaide,,,matt
-2026R0804,2026,R08,4,2026-05-02,Docklands,12:35,,Essendon,,Brisbane,,,matt
-2026R0805,2026,R08,5,2026-05-02,Perth Stadium,14:15,,West Coast,,Richmond,,,matt
-2026R0806,2026,R08,6,2026-05-02,Kardinia Park,16:35,,Geelong,,North Melbourne,,,matt
-2026R0807,2026,R08,7,2026-05-02,Docklands,19:35,,Carlton,,St Kilda,,,matt
-2026R0808,2026,R08,8,2026-05-03,S.C.G.,15:15,,Sydney,,Melbourne,,,matt
-2026R0809,2026,R08,9,2026-05-03,Carrara,19:20,,Gold Coast,,Greater Western Sydney,,,matt
-2026R0901,2026,R09,1,2026-05-07,Perth Stadium,18:10,,Fremantle,,Hawthorn,,,matt
-2026R0902,2026,R09,2,2026-05-08,Gabba,19:30,,Brisbane,,Carlton,,,matt
-2026R0903,2026,R09,3,2026-05-08,Adelaide Oval,19:40,,Port Adelaide,,Western Bulldogs,,,matt
-2026R0904,2026,R09,4,2026-05-09,Docklands,12:35,,North Melbourne,,Sydney,,,matt
-2026R0905,2026,R09,5,2026-05-09,Sydney Showground,16:15,,Greater Western Sydney,,Essendon,,,matt
-2026R0906,2026,R09,6,2026-05-09,Marrara Oval,18:40,,Gold Coast,,St Kilda,,,matt
-2026R0907,2026,R09,7,2026-05-09,M.C.G.,19:35,,Geelong,,Collingwood,,,matt
-2026R0908,2026,R09,8,2026-05-10,Docklands,13:10,,Melbourne,,West Coast,,,matt
-2026R0909,2026,R09,9,2026-05-10,M.C.G.,15:15,,Richmond,,Adelaide,,,matt
-2026R1001,2026,R10,1,2026-05-14,Gabba,19:30,,Brisbane,,Geelong,,,matt
-2026R1002,2026,R10,2,2026-05-15,S.C.G.,19:30,,Sydney,,Collingwood,,,matt
-2026R1003,2026,R10,3,2026-05-15,Marrara Oval,19:40,,Gold Coast,,Port Adelaide,,,matt
-2026R1004,2026,R10,4,2026-05-16,Adelaide Oval,12:45,,Adelaide,,North Melbourne,,,matt
-2026R1005,2026,R10,5,2026-05-16,M.C.G.,16:15,,Melbourne,,Hawthorn,,,matt
-2026R1006,2026,R10,6,2026-05-16,Docklands,19:35,,Carlton,,Western Bulldogs,,,matt
-2026R1007,2026,R10,7,2026-05-17,M.C.G.,13:10,,Essendon,,Fremantle,,,matt
-2026R1008,2026,R10,8,2026-05-17,Docklands,15:15,,St Kilda,,Richmond,,,matt
-2026R1009,2026,R10,9,2026-05-17,Perth Stadium,16:15,,West Coast,,Greater Western Sydney,,,matt
-2026R1101,2026,R11,1,2026-05-21,York Park,19:30,,Hawthorn,,Adelaide,,,matt
-2026R1102,2026,R11,2,2026-05-22,Perth Stadium,18:30,,Fremantle,,St Kilda,,,matt
-2026R1103,2026,R11,3,2026-05-22,M.C.G.,19:40,,Richmond,,Essendon,,,matt
-2026R1104,2026,R11,4,2026-05-23,Docklands,13:15,,North Melbourne,,Gold Coast,,,matt
-2026R1105,2026,R11,5,2026-05-23,Kardinia Park,16:15,,Geelong,,Sydney,,,matt
-2026R1106,2026,R11,6,2026-05-23,M.C.G.,16:35,,Collingwood,,West Coast,,,matt
-2026R1107,2026,R11,7,2026-05-23,Adelaide Oval,19:05,,Port Adelaide,,Carlton,,,matt
-2026R1108,2026,R11,8,2026-05-24,Sydney Showground,12:30,,Greater Western Sydney,,Brisbane,,,matt
-2026R1109,2026,R11,9,2026-05-24,Docklands,15:15,,Western Bulldogs,,Melbourne,,,matt
-2026R1201,2026,R12,1,2026-05-28,Docklands,19:30,,St Kilda,,Hawthorn,,,matt
-2026R1202,2026,R12,2,2026-05-29,M.C.G.,19:40,,Carlton,,Geelong,,,matt
-2026R1203,2026,R12,3,2026-05-30,S.C.G.,13:15,,Sydney,,Richmond,,,matt
-2026R1204,2026,R12,4,2026-05-30,Gabba,16:15,,Brisbane,,Fremantle,,,matt
-2026R1205,2026,R12,5,2026-05-30,Docklands,19:35,,Western Bulldogs,,Collingwood,,,matt
-2026R1206,2026,R12,6,2026-05-31,Traeger Park,14:45,,Melbourne,,Greater Western Sydney,,,matt
-2026R1207,2026,R12,7,2026-05-31,Perth Stadium,17:20,,West Coast,,Essendon,,,matt
-2026R1301,2026,R13,1,2026-06-04,Adelaide Oval,19:00,,Adelaide,,Geelong,,,matt
-2026R1302,2026,R13,2,2026-06-05,M.C.G.,19:40,,Hawthorn,,Western Bulldogs,,,matt
-2026R1303,2026,R13,3,2026-06-06,Hands Oval,12:15,,North Melbourne,,Fremantle,,,matt
-2026R1304,2026,R13,4,2026-06-06,Carrara,17:15,,Gold Coast,,Brisbane,,,matt
-2026R1305,2026,R13,5,2026-06-06,Perth Stadium,18:15,,West Coast,,Port Adelaide,,,matt
-2026R1306,2026,R13,6,2026-06-07,S.C.G.,15:15,,Sydney,,St Kilda,,,matt
-2026R1307,2026,R13,7,2026-06-07,M.C.G.,19:20,,Essendon,,Carlton,,,matt
-2026R1308,2026,R13,8,2026-06-08,M.C.G.,15:15,,Collingwood,,Melbourne,,,matt
-2026R1401,2026,R14,1,2026-06-11,Docklands,19:30,,Western Bulldogs,,Adelaide,,,matt
-2026R1402,2026,R14,2,2026-06-12,Kardinia Park,19:40,,Geelong,,Gold Coast,,,matt
-2026R1403,2026,R14,3,2026-06-13,M.C.G.,13:15,,Melbourne,,Essendon,,,matt
-2026R1404,2026,R14,4,2026-06-13,Perth Stadium,14:15,,North Melbourne,,West Coast,,,matt
-2026R1405,2026,R14,5,2026-06-13,Adelaide Oval,19:05,,Port Adelaide,,Sydney,,,matt
-2026R1406,2026,R14,6,2026-06-14,Bellerive Oval,13:10,,Richmond,,Brisbane,,,matt
-2026R1407,2026,R14,7,2026-06-14,Docklands,15:15,,St Kilda,,Greater Western Sydney,,,matt
-2026R1501,2026,R15,1,2026-06-18,Perth Stadium,18:10,,Fremantle,,Geelong,,,matt
-2026R1502,2026,R15,2,2026-06-19,Carrara,19:40,,Gold Coast,,Hawthorn,,,matt
-2026R1503,2026,R15,3,2026-06-20,Adelaide Oval,12:45,,Adelaide,,Melbourne,,,matt
-2026R1504,2026,R15,4,2026-06-20,Sydney Showground,16:15,,Greater Western Sydney,,Carlton,,,matt
-2026R1505,2026,R15,5,2026-06-20,M.C.G.,19:35,,Collingwood,,Port Adelaide,,,matt
-2026R1506,2026,R15,6,2026-06-21,M.C.G.,13:10,,Richmond,,North Melbourne,,,matt
-2026R1507,2026,R15,7,2026-06-21,Docklands,15:15,,St Kilda,,Western Bulldogs,,,matt
-2026R1601,2026,R16,1,2026-06-27,Gabba,00:00,,Brisbane,,Sydney,,,matt
-2026R1602,2026,R16,2,2026-06-27,Docklands,00:00,,Carlton,,West Coast,,,matt
-2026R1603,2026,R16,3,2026-06-27,M.C.G.,00:00,,Collingwood,,Richmond,,,matt
-2026R1604,2026,R16,4,2026-06-27,M.C.G.,00:00,,Hawthorn,,Greater Western Sydney,,,matt
-2026R1605,2026,R16,5,2026-06-27,Docklands,00:00,,North Melbourne,,Essendon,,,matt
-2026R1606,2026,R16,6,2026-06-27,Adelaide Oval,00:00,,Port Adelaide,,Adelaide,,,matt
-2026R1607,2026,R16,7,2026-06-27,Perth Stadium,00:00,,Fremantle,,Gold Coast,,,matt
-2026R1701,2026,R17,1,2026-07-04,Docklands,00:00,,Essendon,,St Kilda,,,matt
-2026R1702,2026,R17,2,2026-07-04,Kardinia Park,00:00,,Geelong,,Brisbane,,,matt
-2026R1703,2026,R17,3,2026-07-04,Carrara,00:00,,Gold Coast,,Collingwood,,,matt
-2026R1704,2026,R17,4,2026-07-04,Manuka Oval,00:00,,Greater Western Sydney,,Fremantle,,,matt
-2026R1705,2026,R17,5,2026-07-04,York Park,00:00,,Hawthorn,,Melbourne,,,matt
-2026R1706,2026,R17,6,2026-07-04,M.C.G.,00:00,,Richmond,,Carlton,,,matt
-2026R1707,2026,R17,7,2026-07-04,S.C.G.,00:00,,Sydney,,Western Bulldogs,,,matt
-2026R1708,2026,R17,8,2026-07-04,Adelaide Oval,00:00,,Port Adelaide,,North Melbourne,,,matt
-2026R1709,2026,R17,9,2026-07-04,Perth Stadium,00:00,,West Coast,,Adelaide,,,matt
-2026R1801,2026,R18,1,2026-07-11,Gabba,00:00,,Brisbane,,Essendon,,,matt
-2026R1802,2026,R18,2,2026-07-11,M.C.G.,00:00,,Carlton,,Hawthorn,,,matt
-2026R1803,2026,R18,3,2026-07-11,Docklands,00:00,,Collingwood,,North Melbourne,,,matt
-2026R1804,2026,R18,4,2026-07-11,Sydney Showground,00:00,,Greater Western Sydney,,Geelong,,,matt
-2026R1805,2026,R18,5,2026-07-11,M.C.G.,00:00,,Melbourne,,Richmond,,,matt
-2026R1806,2026,R18,6,2026-07-11,Docklands,00:00,,St Kilda,,Port Adelaide,,,matt
-2026R1807,2026,R18,7,2026-07-11,Docklands,00:00,,Western Bulldogs,,West Coast,,,matt
-2026R1808,2026,R18,8,2026-07-11,Adelaide Oval,00:00,,Adelaide,,Gold Coast,,,matt
-2026R1809,2026,R18,9,2026-07-11,Perth Stadium,00:00,,Fremantle,,Sydney,,,matt
-2026R1901,2026,R19,1,2026-07-18,M.C.G.,00:00,,Collingwood,,Carlton,,,matt
-2026R1902,2026,R19,2,2026-07-18,Docklands,00:00,,Essendon,,Greater Western Sydney,,,matt
-2026R1903,2026,R19,3,2026-07-18,Kardinia Park,00:00,,Geelong,,St Kilda,,,matt
-2026R1904,2026,R19,4,2026-07-18,Carrara,00:00,,Gold Coast,,Western Bulldogs,,,matt
-2026R1905,2026,R19,5,2026-07-18,Docklands,00:00,,North Melbourne,,Melbourne,,,matt
-2026R1906,2026,R19,6,2026-07-18,M.C.G.,00:00,,Richmond,,Hawthorn,,,matt
-2026R1907,2026,R19,7,2026-07-18,S.C.G.,00:00,,Sydney,,Adelaide,,,matt
-2026R1908,2026,R19,8,2026-07-18,Adelaide Oval,00:00,,Port Adelaide,,Fremantle,,,matt
-2026R1909,2026,R19,9,2026-07-18,Perth Stadium,00:00,,West Coast,,Brisbane,,,matt
-2026R2001,2026,R20,1,2026-07-25,Gabba,00:00,,Brisbane,,Port Adelaide,,,matt
-2026R2002,2026,R20,2,2026-07-25,Docklands,00:00,,Carlton,,Gold Coast,,,matt
-2026R2003,2026,R20,3,2026-07-25,Sydney Showground,00:00,,Greater Western Sydney,,Sydney,,,matt
-2026R2004,2026,R20,4,2026-07-25,M.C.G.,00:00,,Hawthorn,,Essendon,,,matt
-2026R2005,2026,R20,5,2026-07-25,Docklands,00:00,,North Melbourne,,St Kilda,,,matt
-2026R2006,2026,R20,6,2026-07-25,M.C.G.,00:00,,Melbourne,,Geelong,,,matt
-2026R2007,2026,R20,7,2026-07-25,Docklands,00:00,,Western Bulldogs,,Richmond,,,matt
-2026R2008,2026,R20,8,2026-07-25,Adelaide Oval,00:00,,Adelaide,,Collingwood,,,matt
-2026R2009,2026,R20,9,2026-07-25,Perth Stadium,00:00,,Fremantle,,West Coast,,,matt
-2026R2101,2026,R21,1,2026-08-01,Docklands,00:00,,Carlton,,Brisbane,,,matt
-2026R2102,2026,R21,2,2026-08-01,M.C.G.,00:00,,Collingwood,,Geelong,,,matt
-2026R2103,2026,R21,3,2026-08-01,Docklands,00:00,,Essendon,,Adelaide,,,matt
-2026R2104,2026,R21,4,2026-08-01,Carrara,00:00,,Gold Coast,,Melbourne,,,matt
-2026R2105,2026,R21,5,2026-08-01,York Park,00:00,,Hawthorn,,North Melbourne,,,matt
-2026R2106,2026,R21,6,2026-08-01,M.C.G.,00:00,,Richmond,,West Coast,,,matt
-2026R2107,2026,R21,7,2026-08-01,Docklands,00:00,,St Kilda,,Sydney,,,matt
-2026R2108,2026,R21,8,2026-08-01,Adelaide Oval,00:00,,Port Adelaide,,Greater Western Sydney,,,matt
-2026R2109,2026,R21,9,2026-08-01,Perth Stadium,00:00,,Fremantle,,Western Bulldogs,,,matt
-2026R2201,2026,R22,1,2026-08-08,Gabba,00:00,,Brisbane,,Hawthorn,,,matt
-2026R2202,2026,R22,2,2026-08-08,Kardinia Park,00:00,,Geelong,,Essendon,,,matt
-2026R2203,2026,R22,3,2026-08-08,Manuka Oval,00:00,,Greater Western Sydney,,Gold Coast,,,matt
-2026R2204,2026,R22,4,2026-08-08,M.C.G.,00:00,,Melbourne,,Fremantle,,,matt
-2026R2205,2026,R22,5,2026-08-08,Docklands,00:00,,St Kilda,,Carlton,,,matt
-2026R2206,2026,R22,6,2026-08-08,S.C.G.,00:00,,Sydney,,Port Adelaide,,,matt
-2026R2207,2026,R22,7,2026-08-08,Docklands,00:00,,Western Bulldogs,,North Melbourne,,,matt
-2026R2208,2026,R22,8,2026-08-08,Adelaide Oval,00:00,,Adelaide,,Richmond,,,matt
-2026R2209,2026,R22,9,2026-08-08,Perth Stadium,00:00,,West Coast,,Collingwood,,,matt
-2026R2301,2026,R23,1,2026-08-15,Gabba,00:00,,Brisbane,,Gold Coast,,,matt
-2026R2302,2026,R23,2,2026-08-15,M.C.G.,00:00,,Essendon,,Sydney,,,matt
-2026R2303,2026,R23,3,2026-08-15,Sydney Showground,00:00,,Greater Western Sydney,,West Coast,,,matt
-2026R2304,2026,R23,4,2026-08-15,M.C.G.,00:00,,Hawthorn,,Collingwood,,,matt
-2026R2305,2026,R23,5,2026-08-15,Docklands,00:00,,North Melbourne,,Geelong,,,matt
-2026R2306,2026,R23,6,2026-08-15,M.C.G.,00:00,,Richmond,,St Kilda,,,matt
-2026R2307,2026,R23,7,2026-08-15,Docklands,00:00,,Western Bulldogs,,Carlton,,,matt
-2026R2308,2026,R23,8,2026-08-15,Adelaide Oval,00:00,,Port Adelaide,,Melbourne,,,matt
-2026R2309,2026,R23,9,2026-08-15,Perth Stadium,00:00,,Fremantle,,Adelaide,,,matt
-2026R2401,2026,R24,1,2026-08-22,M.C.G.,00:00,,Collingwood,,Brisbane,,,matt
-2026R2402,2026,R24,2,2026-08-22,Docklands,00:00,,Carlton,,Fremantle,,,matt
-2026R2403,2026,R24,3,2026-08-22,Docklands,00:00,,Essendon,,Port Adelaide,,,matt
-2026R2404,2026,R24,4,2026-08-22,Kardinia Park,00:00,,Geelong,,Richmond,,,matt
-2026R2405,2026,R24,5,2026-08-22,M.C.G.,00:00,,Melbourne,,Western Bulldogs,,,matt
-2026R2406,2026,R24,6,2026-08-22,Docklands,00:00,,St Kilda,,Gold Coast,,,matt
-2026R2407,2026,R24,7,2026-08-22,S.C.G.,00:00,,Sydney,,North Melbourne,,,matt
-2026R2408,2026,R24,8,2026-08-22,Adelaide Oval,00:00,,Adelaide,,Greater Western Sydney,,,matt
-2026R2409,2026,R24,9,2026-08-22,Perth Stadium,00:00,,West Coast,,Hawthorn,,,matt
+2023R0201,2023,R02,1,2023-03-23,M.C.G.,19:20,55861.0,Carlton,90.0,Geelong,82.0,,matt
+2023R0202,2023,R02,2,2023-03-24,Gabba,18:50,30047.0,Brisbane,93.0,Melbourne,82.0,,matt
+2023R0203,2023,R02,3,2023-03-25,M.C.G.,13:45,60744.0,Collingwood,135.0,Port Adelaide,64.0,,matt
+2023R0204,2023,R02,4,2023-03-25,Adelaide Oval,16:05,38492.0,Adelaide,76.0,Richmond,108.0,,matt
+2023R0205,2023,R02,5,2023-03-25,Docklands,19:25,33294.0,Western Bulldogs,41.0,St Kilda,92.0,,matt
+2023R0206,2023,R02,6,2023-03-25,Perth Stadium,16:30,40487.0,Fremantle,72.0,North Melbourne,73.0,,matt
+2023R0207,2023,R02,7,2023-03-26,S.C.G.,13:10,37052.0,Sydney,118.0,Hawthorn,37.0,,matt
+2023R0208,2023,R02,8,2023-03-26,Docklands,15:20,32915.0,Essendon,108.0,Gold Coast,80.0,,matt
+2023R0209,2023,R02,9,2023-03-26,Perth Stadium,15:20,44649.0,West Coast,100.0,Greater Western Sydney,81.0,,matt
+2023R0301,2023,R03,1,2023-03-30,Docklands,19:20,23665.0,Western Bulldogs,67.0,Brisbane,53.0,,matt
+2023R0302,2023,R03,2,2023-03-31,M.C.G.,19:50,85241.0,Collingwood,63.0,Richmond,49.0,,matt
+2023R0303,2023,R03,3,2023-04-01,York Park,13:45,11007.0,Hawthorn,80.0,North Melbourne,61.0,,matt
+2023R0304,2023,R03,4,2023-04-01,Sydney Showground,16:35,9691.0,Greater Western Sydney,64.0,Carlton,74.0,,matt
+2023R0305,2023,R03,5,2023-04-01,M.C.G.,19:25,69255.0,St Kilda,92.0,Essendon,74.0,,matt
+2023R0306,2023,R03,6,2023-04-01,Adelaide Oval,19:00,48962.0,Port Adelaide,86.0,Adelaide,117.0,,matt
+2023R0307,2023,R03,7,2023-04-02,Carrara,14:10,13122.0,Gold Coast,73.0,Geelong,54.0,,matt
+2023R0308,2023,R03,8,2023-04-02,M.C.G.,15:20,42423.0,Melbourne,134.0,Sydney,84.0,,matt
+2023R0309,2023,R03,9,2023-04-02,Perth Stadium,15:20,56090.0,Fremantle,108.0,West Coast,67.0,,matt
+2023R0401,2023,R04,1,2023-04-06,Gabba,19:35,33565.0,Brisbane,116.0,Collingwood,83.0,,matt
+2023R0402,2023,R04,2,2023-04-07,Docklands,16:20,49062.0,North Melbourne,84.0,Carlton,107.0,,matt
+2023R0403,2023,R04,3,2023-04-08,Adelaide Oval,13:15,33725.0,Adelaide,111.0,Fremantle,72.0,,matt
+2023R0404,2023,R04,4,2023-04-08,M.C.G.,16:35,56449.0,Richmond,84.0,Western Bulldogs,89.0,,matt
+2023R0405,2023,R04,5,2023-04-08,Docklands,19:30,21049.0,St Kilda,113.0,Gold Coast,60.0,,matt
+2023R0406,2023,R04,6,2023-04-08,S.C.G.,19:30,31686.0,Sydney,64.0,Port Adelaide,66.0,,matt
+2023R0407,2023,R04,7,2023-04-09,Docklands,14:10,28815.0,Essendon,88.0,Greater Western Sydney,75.0,,matt
+2023R0408,2023,R04,8,2023-04-09,Perth Stadium,15:20,42458.0,West Coast,63.0,Melbourne,126.0,,matt
+2023R0409,2023,R04,9,2023-04-10,M.C.G.,15:20,65335.0,Geelong,127.0,Hawthorn,45.0,,matt
+2023R0501,2023,R05,1,2023-04-13,Adelaide Oval,19:10,47395.0,Adelaide,118.0,Carlton,62.0,,matt
+2023R0502,2023,R05,2,2023-04-14,Norwood Oval,16:40,9329.0,Fremantle,100.0,Gold Coast,90.0,,matt
+2023R0503,2023,R05,3,2023-04-14,Adelaide Oval,19:40,42134.0,Richmond,78.0,Sydney,122.0,,matt
+2023R0504,2023,R05,4,2023-04-15,Adelaide Hills,12:40,7329.0,Brisbane,152.0,North Melbourne,77.0,,matt
+2023R0505,2023,R05,5,2023-04-15,Adelaide Oval,15:40,33832.0,Essendon,104.0,Melbourne,77.0,,matt
+2023R0506,2023,R05,6,2023-04-15,Adelaide Oval,19:20,45115.0,Port Adelaide,70.0,Western Bulldogs,56.0,,matt
+2023R0507,2023,R05,7,2023-04-16,Adelaide Oval,12:40,30120.0,Geelong,136.0,West Coast,89.0,,matt
+2023R0508,2023,R05,8,2023-04-16,Norwood Oval,14:50,9057.0,Greater Western Sydney,77.0,Hawthorn,75.0,,matt
+2023R0509,2023,R05,9,2023-04-16,Adelaide Oval,16:20,43976.0,Collingwood,70.0,St Kilda,64.0,,matt
+2023R0601,2023,R06,1,2023-04-21,Perth Stadium,18:10,47503.0,Fremantle,69.0,Western Bulldogs,118.0,,matt
+2023R0602,2023,R06,2,2023-04-22,Adelaide Oval,13:15,31638.0,Port Adelaide,109.0,West Coast,69.0,,matt
+2023R0603,2023,R06,3,2023-04-22,Manuka Oval,16:35,10461.0,Greater Western Sydney,87.0,Brisbane,108.0,,matt
+2023R0604,2023,R06,4,2023-04-22,Kardinia Park,19:25,23134.0,Geelong,130.0,Sydney,37.0,,matt
+2023R0605,2023,R06,5,2023-04-23,York Park,13:10,10119.0,Hawthorn,76.0,Adelaide,79.0,,matt
+2023R0606,2023,R06,6,2023-04-23,Docklands,15:20,45770.0,Carlton,60.0,St Kilda,82.0,,matt
+2023R0607,2023,R06,7,2023-04-23,Carrara,16:40,9672.0,Gold Coast,97.0,North Melbourne,54.0,,matt
+2023R0608,2023,R06,8,2023-04-24,M.C.G.,19:20,83985.0,Melbourne,96.0,Richmond,78.0,,matt
+2023R0609,2023,R06,9,2023-04-25,M.C.G.,15:20,95179.0,Collingwood,90.0,Essendon,77.0,,matt
+2023R0701,2023,R07,1,2023-04-28,Docklands,19:50,25845.0,St Kilda,76.0,Port Adelaide,83.0,,matt
+2023R0702,2023,R07,2,2023-04-29,Gabba,13:45,25528.0,Brisbane,115.0,Fremantle,67.0,,matt
+2023R0703,2023,R07,3,2023-04-29,S.C.G.,14:10,31615.0,Sydney,106.0,Greater Western Sydney,107.0,,matt
+2023R0704,2023,R07,4,2023-04-29,Docklands,16:35,40119.0,Western Bulldogs,94.0,Hawthorn,65.0,,matt
+2023R0705,2023,R07,5,2023-04-29,M.C.G.,19:25,29455.0,Melbourne,139.0,North Melbourne,49.0,,matt
+2023R0706,2023,R07,6,2023-04-29,Perth Stadium,17:30,47940.0,West Coast,44.0,Carlton,152.0,,matt
+2023R0707,2023,R07,7,2023-04-30,M.C.G.,13:10,67457.0,Essendon,104.0,Geelong,132.0,,matt
+2023R0708,2023,R07,8,2023-04-30,Docklands,15:20,23664.0,Richmond,48.0,Gold Coast,72.0,,matt
+2023R0709,2023,R07,9,2023-04-30,Adelaide Oval,16:10,43942.0,Adelaide,58.0,Collingwood,59.0,,matt
+2023R0801,2023,R08,1,2023-05-05,Docklands,19:50,45458.0,Carlton,74.0,Brisbane,100.0,,matt
+2023R0802,2023,R08,2,2023-05-06,M.C.G.,13:45,28293.0,Richmond,104.0,West Coast,58.0,,matt
+2023R0803,2023,R08,3,2023-05-06,Kardinia Park,14:10,21415.0,Geelong,98.0,Adelaide,72.0,,matt
+2023R0804,2023,R08,4,2023-05-06,Carrara,16:35,11440.0,Gold Coast,85.0,Melbourne,90.0,,matt
+2023R0805,2023,R08,5,2023-05-06,Manuka Oval,19:25,10039.0,Greater Western Sydney,71.0,Western Bulldogs,86.0,,matt
+2023R0806,2023,R08,6,2023-05-06,Perth Stadium,17:30,37160.0,Fremantle,117.0,Hawthorn,48.0,,matt
+2023R0807,2023,R08,7,2023-05-07,Adelaide Oval,12:40,36247.0,Port Adelaide,92.0,Essendon,87.0,,matt
+2023R0808,2023,R08,8,2023-05-07,M.C.G.,15:20,71463.0,Collingwood,77.0,Sydney,48.0,,matt
+2023R0809,2023,R08,9,2023-05-07,Docklands,16:40,22065.0,North Melbourne,34.0,St Kilda,64.0,,matt
+2023R0901,2023,R09,1,2023-05-12,M.C.G.,19:20,58141.0,Richmond,102.0,Geelong,78.0,,matt
+2023R0902,2023,R09,2,2023-05-12,Perth Stadium,18:40,36219.0,West Coast,43.0,Gold Coast,113.0,,matt
+2023R0903,2023,R09,3,2023-05-13,S.C.G.,13:45,28927.0,Sydney,86.0,Fremantle,103.0,,matt
+2023R0904,2023,R09,4,2023-05-13,Bellerive Oval,14:10,6310.0,North Melbourne,65.0,Port Adelaide,135.0,,matt
+2023R0905,2023,R09,5,2023-05-13,M.C.G.,16:35,39818.0,Hawthorn,49.0,Melbourne,103.0,,matt
+2023R0906,2023,R09,6,2023-05-13,Gabba,19:25,31898.0,Brisbane,87.0,Essendon,45.0,,matt
+2023R0907,2023,R09,7,2023-05-13,Docklands,19:30,42756.0,Carlton,59.0,Western Bulldogs,79.0,,matt
+2023R0908,2023,R09,8,2023-05-14,Adelaide Oval,12:40,33805.0,Adelaide,121.0,St Kilda,69.0,,matt
+2023R0909,2023,R09,9,2023-05-14,M.C.G.,16:40,37631.0,Collingwood,120.0,Greater Western Sydney,55.0,,matt
+2023R1001,2023,R10,1,2023-05-19,Adelaide Oval,19:20,37565.0,Port Adelaide,80.0,Melbourne,76.0,,matt
+2023R1002,2023,R10,2,2023-05-20,Docklands,13:45,21003.0,North Melbourne,90.0,Sydney,93.0,,matt
+2023R1003,2023,R10,3,2023-05-20,Eureka Stadium,14:10,10114.0,Western Bulldogs,85.0,Adelaide,40.0,,matt
+2023R1004,2023,R10,4,2023-05-20,Perth Stadium,14:35,45811.0,Fremantle,106.0,Geelong,77.0,,matt
+2023R1005,2023,R10,5,2023-05-20,Gabba,19:30,23286.0,Brisbane,107.0,Gold Coast,64.0,,matt
+2023R1006,2023,R10,6,2023-05-20,M.C.G.,19:40,78300.0,Essendon,71.0,Richmond,70.0,,matt
+2023R1007,2023,R10,7,2023-05-21,York Park,13:10,9135.0,Hawthorn,142.0,West Coast,26.0,,matt
+2023R1008,2023,R10,8,2023-05-21,M.C.G.,15:20,80354.0,Carlton,57.0,Collingwood,85.0,,matt
+2023R1009,2023,R10,9,2023-05-21,Sydney Showground,16:40,7508.0,Greater Western Sydney,80.0,St Kilda,92.0,,matt
+2023R1101,2023,R11,1,2023-05-26,S.C.G.,19:50,36310.0,Sydney,77.0,Carlton,51.0,,matt
+2023R1102,2023,R11,2,2023-05-27,Docklands,13:45,32022.0,St Kilda,78.0,Hawthorn,88.0,,matt
+2023R1103,2023,R11,3,2023-05-27,M.C.G.,14:10,29154.0,Melbourne,72.0,Fremantle,79.0,,matt
+2023R1104,2023,R11,4,2023-05-27,Kardinia Park,16:35,21349.0,Geelong,74.0,Greater Western Sydney,81.0,,matt
+2023R1105,2023,R11,5,2023-05-27,Marrara Oval,18:55,9316.0,Gold Coast,84.0,Western Bulldogs,77.0,,matt
+2023R1106,2023,R11,6,2023-05-27,Perth Stadium,17:30,39269.0,West Coast,46.0,Essendon,96.0,,matt
+2023R1107,2023,R11,7,2023-05-28,M.C.G.,13:10,30357.0,Richmond,67.0,Port Adelaide,77.0,,matt
+2023R1108,2023,R11,8,2023-05-28,Docklands,15:20,39467.0,Collingwood,105.0,North Melbourne,70.0,,matt
+2023R1109,2023,R11,9,2023-05-28,Adelaide Oval,16:10,33188.0,Adelaide,95.0,Brisbane,78.0,,matt
+2023R1201,2023,R12,1,2023-06-02,M.C.G.,19:50,49872.0,Melbourne,61.0,Carlton,44.0,,matt
+2023R1202,2023,R12,2,2023-06-03,Adelaide Oval,13:15,34234.0,Port Adelaide,151.0,Hawthorn,96.0,,matt
+2023R1203,2023,R12,3,2023-06-03,Perth Stadium,14:35,41713.0,West Coast,57.0,Collingwood,120.0,,matt
+2023R1204,2023,R12,4,2023-06-03,Docklands,19:25,41944.0,Western Bulldogs,75.0,Geelong,97.0,,matt
+2023R1205,2023,R12,5,2023-06-03,Marrara Oval,19:00,10772.0,Gold Coast,112.0,Adelaide,87.0,,matt
+2023R1206,2023,R12,6,2023-06-04,Sydney Showground,13:10,9723.0,Greater Western Sydney,104.0,Richmond,110.0,,matt
+2023R1207,2023,R12,7,2023-06-04,Docklands,16:40,40488.0,Essendon,105.0,North Melbourne,99.0,,matt
+2023R1301,2023,R13,1,2023-06-08,S.C.G.,19:20,30123.0,Sydney,66.0,St Kilda,80.0,,matt
+2023R1302,2023,R13,2,2023-06-09,Docklands,19:50,23110.0,Western Bulldogs,85.0,Port Adelaide,107.0,,matt
+2023R1303,2023,R13,3,2023-06-10,M.C.G.,13:45,35869.0,Hawthorn,98.0,Brisbane,73.0,,matt
+2023R1304,2023,R13,4,2023-06-10,Adelaide Oval,16:05,39450.0,Adelaide,174.0,West Coast,52.0,,matt
+2023R1305,2023,R13,5,2023-06-10,Perth Stadium,17:25,46843.0,Fremantle,70.0,Richmond,85.0,,matt
+2023R1306,2023,R13,6,2023-06-11,Bellerive Oval,15:20,5025.0,North Melbourne,75.0,Greater Western Sydney,103.0,,matt
+2023R1307,2023,R13,7,2023-06-11,M.C.G.,19:15,83638.0,Carlton,52.0,Essendon,86.0,,matt
+2023R1308,2023,R13,8,2023-06-12,M.C.G.,15:20,83578.0,Melbourne,66.0,Collingwood,62.0,,matt
+2023R1401,2023,R14,1,2023-06-15,Adelaide Oval,19:10,36316.0,Port Adelaide,110.0,Geelong,72.0,,matt
+2023R1402,2023,R14,2,2023-06-16,Gabba,19:50,28561.0,Brisbane,97.0,Sydney,81.0,,matt
+2023R1403,2023,R14,3,2023-06-17,Sydney Showground,16:35,8633.0,Greater Western Sydney,106.0,Fremantle,36.0,,matt
+2023R1404,2023,R14,4,2023-06-17,M.C.G.,19:25,62686.0,Richmond,90.0,St Kilda,70.0,,matt
+2023R1405,2023,R14,5,2023-06-18,M.C.G.,13:10,29602.0,Carlton,120.0,Gold Coast,61.0,,matt
+2023R1406,2023,R14,6,2023-06-18,Docklands,16:40,23829.0,North Melbourne,84.0,Western Bulldogs,105.0,,matt
+2023R1501,2023,R15,1,2023-06-22,Kardinia Park,19:20,19617.0,Geelong,78.0,Melbourne,63.0,,matt
+2023R1502,2023,R15,2,2023-06-23,Docklands,19:50,28985.0,St Kilda,56.0,Brisbane,84.0,,matt
+2023R1503,2023,R15,3,2023-06-24,S.C.G.,16:35,31367.0,Sydney,205.0,West Coast,34.0,,matt
+2023R1504,2023,R15,4,2023-06-24,Perth Stadium,19:25,43063.0,Fremantle,93.0,Essendon,61.0,,matt
+2023R1505,2023,R15,5,2023-06-25,M.C.G.,13:10,65930.0,Collingwood,82.0,Adelaide,80.0,,matt
+2023R1506,2023,R15,6,2023-06-25,Carrara,16:40,14242.0,Gold Coast,101.0,Hawthorn,34.0,,matt
+2023R1601,2023,R16,1,2023-06-29,Gabba,19:20,30022.0,Brisbane,134.0,Richmond,53.0,,matt
+2023R1602,2023,R16,2,2023-06-30,S.C.G.,19:50,32098.0,Sydney,54.0,Geelong,54.0,,matt
+2023R1603,2023,R16,3,2023-07-01,Adelaide Oval,13:45,35226.0,Adelaide,138.0,North Melbourne,72.0,,matt
+2023R1604,2023,R16,4,2023-07-01,Docklands,13:45,25412.0,Western Bulldogs,102.0,Fremantle,73.0,,matt
+2023R1605,2023,R16,5,2023-07-01,Carrara,16:35,22483.0,Gold Coast,42.0,Collingwood,120.0,,matt
+2023R1606,2023,R16,6,2023-07-01,M.C.G.,19:25,38957.0,Essendon,74.0,Port Adelaide,78.0,,matt
+2023R1607,2023,R16,7,2023-07-02,M.C.G.,13:10,66337.0,Hawthorn,52.0,Carlton,112.0,,matt
+2023R1608,2023,R16,8,2023-07-02,Traeger Park,15:20,3413.0,Melbourne,45.0,Greater Western Sydney,47.0,,matt
+2023R1609,2023,R16,9,2023-07-02,Perth Stadium,16:40,35579.0,West Coast,77.0,St Kilda,85.0,,matt
+2023R1701,2023,R17,1,2023-07-06,M.C.G.,19:20,48443.0,Richmond,88.0,Sydney,75.0,,matt
+2023R1702,2023,R17,2,2023-07-07,Docklands,19:50,43482.0,Western Bulldogs,77.0,Collingwood,89.0,,matt
+2023R1703,2023,R17,3,2023-07-08,Gabba,13:45,24843.0,Brisbane,116.0,West Coast,35.0,,matt
+2023R1704,2023,R17,4,2023-07-08,Sydney Showground,16:35,9007.0,Greater Western Sydney,85.0,Hawthorn,72.0,,matt
+2023R1705,2023,R17,5,2023-07-08,Docklands,19:25,30749.0,St Kilda,58.0,Melbourne,79.0,,matt
+2023R1706,2023,R17,6,2023-07-08,Adelaide Oval,19:40,31053.0,Port Adelaide,106.0,Gold Coast,73.0,,matt
+2023R1707,2023,R17,7,2023-07-09,Kardinia Park,13:10,21066.0,Geelong,125.0,North Melbourne,63.0,,matt
+2023R1708,2023,R17,8,2023-07-09,Docklands,15:20,39606.0,Essendon,115.0,Adelaide,97.0,,matt
+2023R1709,2023,R17,9,2023-07-09,Perth Stadium,16:40,49469.0,Fremantle,45.0,Carlton,98.0,,matt
+2023R1801,2023,R18,1,2023-07-13,S.C.G.,19:20,26221.0,Sydney,78.0,Western Bulldogs,76.0,,matt
+2023R1802,2023,R18,2,2023-07-14,M.C.G.,19:50,38030.0,Melbourne,105.0,Brisbane,104.0,,matt
+2023R1803,2023,R18,3,2023-07-15,M.C.G.,13:45,61157.0,Collingwood,113.0,Fremantle,67.0,,matt
+2023R1804,2023,R18,4,2023-07-15,Carrara,14:10,13015.0,Gold Coast,77.0,St Kilda,51.0,,matt
+2023R1805,2023,R18,5,2023-07-15,Docklands,16:35,34306.0,Carlton,122.0,Port Adelaide,72.0,,matt
+2023R1806,2023,R18,6,2023-07-15,Kardinia Park,19:25,23185.0,Geelong,122.0,Essendon,45.0,,matt
+2023R1807,2023,R18,7,2023-07-15,Adelaide Oval,19:40,36674.0,Adelaide,57.0,Greater Western Sydney,71.0,,matt
+2023R1808,2023,R18,8,2023-07-16,Docklands,13:10,30201.0,North Melbourne,40.0,Hawthorn,88.0,,matt
+2023R1809,2023,R18,9,2023-07-16,Perth Stadium,16:40,40501.0,West Coast,60.0,Richmond,98.0,,matt
+2023R1901,2023,R19,1,2023-07-21,Docklands,19:50,43634.0,Essendon,49.0,Western Bulldogs,90.0,,matt
+2023R1902,2023,R19,2,2023-07-22,M.C.G.,13:45,57654.0,Richmond,96.0,Hawthorn,95.0,,matt
+2023R1903,2023,R19,3,2023-07-22,Docklands,14:10,34954.0,Carlton,140.0,West Coast,69.0,,matt
+2023R1904,2023,R19,4,2023-07-22,Gabba,16:35,32586.0,Brisbane,64.0,Geelong,53.0,,matt
+2023R1905,2023,R19,5,2023-07-22,Perth Stadium,19:40,42433.0,Fremantle,76.0,Sydney,105.0,,matt
+2023R1906,2023,R19,6,2023-07-22,Adelaide Oval,19:40,47965.0,Port Adelaide,83.0,Collingwood,85.0,,matt
+2023R1907,2023,R19,7,2023-07-23,Manuka Oval,13:10,10026.0,Greater Western Sydney,103.0,Gold Coast,63.0,,matt
+2023R1908,2023,R19,8,2023-07-23,M.C.G.,15:20,33122.0,Melbourne,97.0,Adelaide,93.0,,matt
+2023R1909,2023,R19,9,2023-07-23,Docklands,16:40,18279.0,St Kilda,69.0,North Melbourne,61.0,,matt
+2023R2001,2023,R20,1,2023-07-28,M.C.G.,19:50,86785.0,Collingwood,76.0,Carlton,93.0,,matt
+2023R2002,2023,R20,2,2023-07-29,Eureka Stadium,13:45,9080.0,Western Bulldogs,73.0,Greater Western Sydney,78.0,,matt
+2023R2003,2023,R20,3,2023-07-29,Kardinia Park,13:45,21619.0,Geelong,64.0,Fremantle,71.0,,matt
+2023R2004,2023,R20,4,2023-07-29,Carrara,16:35,14097.0,Gold Coast,96.0,Brisbane,55.0,,matt
+2023R2005,2023,R20,5,2023-07-29,Docklands,19:25,38329.0,Essendon,99.0,Sydney,101.0,,matt
+2023R2006,2023,R20,6,2023-07-29,Adelaide Oval,19:40,50023.0,Adelaide,112.0,Port Adelaide,65.0,,matt
+2023R2007,2023,R20,7,2023-07-30,Docklands,13:10,22769.0,Hawthorn,93.0,St Kilda,122.0,,matt
+2023R2008,2023,R20,8,2023-07-30,M.C.G.,15:20,52294.0,Richmond,98.0,Melbourne,130.0,,matt
+2023R2009,2023,R20,9,2023-07-30,Perth Stadium,16:40,38231.0,West Coast,72.0,North Melbourne,67.0,,matt
+2023R2101,2023,R21,1,2023-08-04,Docklands,19:50,39304.0,Western Bulldogs,126.0,Richmond,71.0,,matt
+2023R2102,2023,R21,2,2023-08-05,Docklands,13:45,30742.0,Essendon,73.0,West Coast,72.0,,matt
+2023R2103,2023,R21,3,2023-08-05,Adelaide Oval,14:10,35777.0,Adelaide,89.0,Gold Coast,61.0,,matt
+2023R2104,2023,R21,4,2023-08-05,M.C.G.,16:35,62134.0,Hawthorn,105.0,Collingwood,73.0,,matt
+2023R2105,2023,R21,5,2023-08-05,Kardinia Park,19:25,21279.0,Geelong,97.0,Port Adelaide,85.0,,matt
+2023R2106,2023,R21,6,2023-08-05,Sydney Showground,19:30,19332.0,Greater Western Sydney,85.0,Sydney,96.0,,matt
+2023R2107,2023,R21,7,2023-08-06,Bellerive Oval,13:10,8034.0,North Melbourne,71.0,Melbourne,103.0,,matt
+2023R2108,2023,R21,8,2023-08-06,Docklands,15:20,42656.0,St Kilda,54.0,Carlton,73.0,,matt
+2023R2109,2023,R21,9,2023-08-06,Perth Stadium,16:40,37845.0,Fremantle,74.0,Brisbane,77.0,,matt
+2023R2201,2023,R22,1,2023-08-11,M.C.G.,19:50,78749.0,Collingwood,109.0,Geelong,101.0,,matt
+2023R2202,2023,R22,2,2023-08-12,Docklands,13:45,37231.0,North Melbourne,77.0,Essendon,86.0,,matt
+2023R2203,2023,R22,3,2023-08-12,S.C.G.,14:10,33911.0,Sydney,114.0,Gold Coast,90.0,,matt
+2023R2204,2023,R22,4,2023-08-12,Gabba,16:35,30107.0,Brisbane,99.0,Adelaide,93.0,,matt
+2023R2205,2023,R22,5,2023-08-12,M.C.G.,19:25,68577.0,Carlton,60.0,Melbourne,56.0,,matt
+2023R2206,2023,R22,6,2023-08-12,Perth Stadium,20:10,51172.0,West Coast,33.0,Fremantle,134.0,,matt
+2023R2207,2023,R22,7,2023-08-13,York Park,13:10,12480.0,Hawthorn,67.0,Western Bulldogs,64.0,,matt
+2023R2208,2023,R22,8,2023-08-13,Docklands,15:20,31119.0,St Kilda,93.0,Richmond,57.0,,matt
+2023R2209,2023,R22,9,2023-08-13,Adelaide Oval,16:40,32597.0,Port Adelaide,136.0,Greater Western Sydney,85.0,,matt
+2023R2301,2023,R23,1,2023-08-18,Docklands,19:50,38350.0,Collingwood,100.0,Brisbane,124.0,,matt
+2023R2302,2023,R23,2,2023-08-19,M.C.G.,13:45,59555.0,Richmond,101.0,North Melbourne,72.0,,matt
+2023R2303,2023,R23,3,2023-08-19,Carrara,14:10,19253.0,Gold Coast,87.0,Carlton,91.0,,matt
+2023R2304,2023,R23,4,2023-08-19,Sydney Showground,16:35,10281.0,Greater Western Sydney,162.0,Essendon,36.0,,matt
+2023R2305,2023,R23,5,2023-08-19,Docklands,19:25,40103.0,St Kilda,88.0,Geelong,55.0,,matt
+2023R2306,2023,R23,6,2023-08-19,Adelaide Oval,19:40,44817.0,Adelaide,73.0,Sydney,74.0,,matt
+2023R2307,2023,R23,7,2023-08-20,Docklands,13:10,23965.0,Western Bulldogs,85.0,West Coast,92.0,,matt
+2023R2308,2023,R23,8,2023-08-20,M.C.G.,15:20,50142.0,Melbourne,87.0,Hawthorn,60.0,,matt
+2023R2309,2023,R23,9,2023-08-20,Perth Stadium,16:40,38360.0,Fremantle,58.0,Port Adelaide,74.0,,matt
+2023R2401,2023,R24,1,2023-08-25,M.C.G.,19:50,74344.0,Essendon,31.0,Collingwood,101.0,,matt
+2023R2402,2023,R24,2,2023-08-26,M.C.G.,13:45,27951.0,Hawthorn,56.0,Fremantle,93.0,,matt
+2023R2403,2023,R24,3,2023-08-26,Bellerive Oval,13:45,4378.0,North Melbourne,132.0,Gold Coast,97.0,,matt
+2023R2404,2023,R24,4,2023-08-26,Gabba,16:35,31689.0,Brisbane,72.0,St Kilda,60.0,,matt
+2023R2405,2023,R24,5,2023-08-26,Kardinia Park,19:25,20533.0,Geelong,79.0,Western Bulldogs,104.0,,matt
+2023R2406,2023,R24,6,2023-08-26,Perth Stadium,20:10,47027.0,West Coast,78.0,Adelaide,123.0,,matt
+2023R2407,2023,R24,7,2023-08-27,Adelaide Oval,12:30,39860.0,Port Adelaide,94.0,Richmond,63.0,,matt
+2023R2408,2023,R24,8,2023-08-27,S.C.G.,15:20,41753.0,Sydney,56.0,Melbourne,77.0,,matt
+2023R2409,2023,R24,9,2023-08-27,Docklands,18:10,44354.0,Carlton,73.0,Greater Western Sydney,105.0,,matt
+2024R0001,2024,R00,1,2024-03-07,S.C.G.,19:30,40012.0,Sydney,86.0,Melbourne,64.0,,matt
+2024R0002,2024,R00,2,2024-03-08,Gabba,18:40,33367.0,Brisbane,85.0,Carlton,86.0,,matt
+2024R0003,2024,R00,3,2024-03-09,Carrara,15:20,22086.0,Gold Coast,99.0,Richmond,60.0,,matt
+2024R0004,2024,R00,4,2024-03-09,Sydney Showground,19:30,21235.0,Greater Western Sydney,114.0,Collingwood,82.0,,matt
+2024R0101,2024,R01,1,2024-03-14,M.C.G.,19:30,83881.0,Carlton,86.0,Richmond,81.0,,matt
+2024R0102,2024,R01,2,2024-03-15,M.C.G.,19:40,78933.0,Collingwood,69.0,Sydney,102.0,,matt
+2024R0103,2024,R01,3,2024-03-16,M.C.G.,13:45,73805.0,Essendon,107.0,Hawthorn,83.0,,matt
+2024R0104,2024,R01,4,2024-03-16,Sydney Showground,16:35,8034.0,Greater Western Sydney,121.0,North Melbourne,82.0,,matt
+2024R0105,2024,R01,5,2024-03-16,Carrara,19:10,11466.0,Gold Coast,60.0,Adelaide,54.0,,matt
+2024R0106,2024,R01,6,2024-03-16,Kardinia Park,19:30,39352.0,Geelong,76.0,St Kilda,68.0,,matt
+2024R0107,2024,R01,7,2024-03-17,M.C.G.,13:00,44100.0,Melbourne,109.0,Western Bulldogs,64.0,,matt
+2024R0108,2024,R01,8,2024-03-17,Adelaide Oval,15:30,34078.0,Port Adelaide,120.0,West Coast,70.0,,matt
+2024R0109,2024,R01,9,2024-03-17,Perth Stadium,15:50,40604.0,Fremantle,93.0,Brisbane,70.0,,matt
+2024R0201,2024,R02,1,2024-03-21,M.C.G.,19:30,69517.0,St Kilda,94.0,Collingwood,79.0,,matt
+2024R0202,2024,R02,2,2024-03-22,Adelaide Oval,19:10,44758.0,Adelaide,77.0,Geelong,96.0,,matt
+2024R0203,2024,R02,3,2024-03-23,Docklands,13:45,17589.0,North Melbourne,76.0,Fremantle,102.0,,matt
+2024R0204,2024,R02,4,2024-03-23,M.C.G.,16:35,43960.0,Hawthorn,38.0,Melbourne,93.0,,matt
+2024R0205,2024,R02,5,2024-03-23,S.C.G.,19:30,34954.0,Sydney,131.0,Essendon,101.0,,matt
+2024R0206,2024,R02,6,2024-03-24,Eureka Stadium,13:00,9752.0,Western Bulldogs,115.0,Gold Coast,67.0,,matt
+2024R0207,2024,R02,7,2024-03-24,Perth Stadium,15:50,42401.0,West Coast,43.0,Greater Western Sydney,108.0,,matt
+2024R0208,2024,R02,8,2024-03-24,M.C.G.,16:00,30254.0,Richmond,92.0,Port Adelaide,122.0,,matt
+2024R0301,2024,R03,1,2024-03-28,Gabba,18:30,34022.0,Brisbane,72.0,Collingwood,92.0,,matt
+2024R0302,2024,R03,2,2024-03-29,Docklands,16:20,47565.0,North Melbourne,81.0,Carlton,137.0,,matt
+2024R0303,2024,R03,3,2024-03-29,Perth Stadium,16:20,51037.0,Fremantle,69.0,Adelaide,34.0,,matt
+2024R0304,2024,R03,4,2024-03-30,Docklands,16:20,44412.0,Essendon,71.0,St Kilda,67.0,,matt
+2024R0305,2024,R03,5,2024-03-30,Adelaide Oval,19:00,38105.0,Port Adelaide,89.0,Melbourne,96.0,,matt
+2024R0306,2024,R03,6,2024-03-31,Docklands,13:00,22991.0,Western Bulldogs,106.0,West Coast,30.0,,matt
+2024R0307,2024,R03,7,2024-03-31,M.C.G.,16:00,45112.0,Richmond,82.0,Sydney,77.0,,matt
+2024R0308,2024,R03,8,2024-04-01,M.C.G.,15:20,67020.0,Hawthorn,70.0,Geelong,106.0,,matt
+2024R0401,2024,R04,1,2024-04-04,Adelaide Oval,19:10,48020.0,Adelaide,63.0,Melbourne,78.0,,matt
+2024R0402,2024,R04,2,2024-04-05,Norwood Oval,16:40,9037.0,Brisbane,112.0,North Melbourne,42.0,,matt
+2024R0403,2024,R04,3,2024-04-05,Adelaide Oval,19:40,47461.0,Port Adelaide,111.0,Essendon,42.0,,matt
+2024R0404,2024,R04,4,2024-04-06,Adelaide Hills,13:00,9225.0,West Coast,78.0,Sydney,104.0,,matt
+2024R0405,2024,R04,5,2024-04-06,Adelaide Oval,15:50,43158.0,Fremantle,63.0,Carlton,73.0,,matt
+2024R0406,2024,R04,6,2024-04-06,Adelaide Oval,19:40,45970.0,Western Bulldogs,91.0,Geelong,95.0,,matt
+2024R0407,2024,R04,7,2024-04-07,Adelaide Hills,12:00,9337.0,Gold Coast,89.0,Greater Western Sydney,117.0,,matt
+2024R0408,2024,R04,8,2024-04-07,Norwood Oval,14:50,9425.0,Richmond,60.0,St Kilda,67.0,,matt
+2024R0409,2024,R04,9,2024-04-07,Adelaide Oval,16:40,43198.0,Collingwood,77.0,Hawthorn,72.0,,matt
+2024R0501,2024,R05,1,2024-04-11,M.C.G.,19:30,43098.0,Melbourne,60.0,Brisbane,82.0,,matt
+2024R0502,2024,R05,2,2024-04-12,Docklands,19:40,50144.0,Western Bulldogs,67.0,Essendon,96.0,,matt
+2024R0503,2024,R05,3,2024-04-13,Manuka Oval,13:45,12448.0,Greater Western Sydney,80.0,St Kilda,79.0,,matt
+2024R0504,2024,R05,4,2024-04-13,Docklands,16:35,46283.0,Carlton,98.0,Adelaide,100.0,,matt
+2024R0505,2024,R05,5,2024-04-13,Adelaide Oval,19:00,35658.0,Port Adelaide,66.0,Fremantle,63.0,,matt
+2024R0506,2024,R05,6,2024-04-13,Carrara,19:30,13900.0,Gold Coast,109.0,Hawthorn,56.0,,matt
+2024R0507,2024,R05,7,2024-04-14,Kardinia Park,13:00,31194.0,Geelong,139.0,North Melbourne,64.0,,matt
+2024R0508,2024,R05,8,2024-04-14,Perth Stadium,14:00,47665.0,West Coast,109.0,Richmond,70.0,,matt
+2024R0601,2024,R06,1,2024-04-18,Docklands,19:30,26719.0,St Kilda,64.0,Western Bulldogs,124.0,,matt
+2024R0602,2024,R06,2,2024-04-19,Adelaide Oval,19:10,46700.0,Adelaide,75.0,Essendon,78.0,,matt
+2024R0603,2024,R06,3,2024-04-20,M.C.G.,13:45,65834.0,Collingwood,123.0,Port Adelaide,81.0,,matt
+2024R0604,2024,R06,4,2024-04-20,Docklands,16:35,40474.0,Carlton,117.0,Greater Western Sydney,98.0,,matt
+2024R0605,2024,R06,5,2024-04-20,Perth Stadium,18:10,54473.0,West Coast,105.0,Fremantle,68.0,,matt
+2024R0606,2024,R06,6,2024-04-20,Gabba,19:30,30429.0,Brisbane,37.0,Geelong,63.0,,matt
+2024R0607,2024,R06,7,2024-04-21,S.C.G.,13:00,35649.0,Sydney,110.0,Gold Coast,57.0,,matt
+2024R0608,2024,R06,8,2024-04-21,Docklands,16:00,30648.0,North Melbourne,68.0,Hawthorn,113.0,,matt
+2024R0701,2024,R07,1,2024-04-24,M.C.G.,19:25,72840.0,Richmond,42.0,Melbourne,85.0,,matt
+2024R0702,2024,R07,2,2024-04-25,M.C.G.,15:20,93644.0,Essendon,85.0,Collingwood,85.0,,matt
+2024R0703,2024,R07,3,2024-04-25,Manuka Oval,19:30,13080.0,Greater Western Sydney,113.0,Brisbane,59.0,,matt
+2024R0704,2024,R07,4,2024-04-26,Adelaide Oval,19:10,40306.0,Port Adelaide,82.0,St Kilda,72.0,,matt
+2024R0705,2024,R07,5,2024-04-27,Bellerive Oval,13:45,5365.0,North Melbourne,81.0,Adelaide,138.0,,matt
+2024R0706,2024,R07,6,2024-04-27,M.C.G.,16:35,87775.0,Geelong,118.0,Carlton,105.0,,matt
+2024R0707,2024,R07,7,2024-04-27,Perth Stadium,17:30,45931.0,Fremantle,95.0,Western Bulldogs,71.0,,matt
+2024R0708,2024,R07,8,2024-04-28,Carrara,13:00,11440.0,Gold Coast,112.0,West Coast,75.0,,matt
+2024R0709,2024,R07,9,2024-04-28,M.C.G.,16:00,38052.0,Hawthorn,42.0,Sydney,118.0,,matt
+2024R0801,2024,R08,1,2024-05-02,Adelaide Oval,19:00,52106.0,Adelaide,78.0,Port Adelaide,48.0,,matt
+2024R0802,2024,R08,2,2024-05-03,M.C.G.,19:40,88362.0,Carlton,79.0,Collingwood,85.0,,matt
+2024R0803,2024,R08,3,2024-05-04,S.C.G.,13:45,40337.0,Sydney,98.0,Greater Western Sydney,69.0,,matt
+2024R0804,2024,R08,4,2024-05-04,Docklands,16:35,27009.0,St Kilda,103.0,North Melbourne,65.0,,matt
+2024R0805,2024,R08,5,2024-05-04,Perth Stadium,18:10,51751.0,West Coast,71.0,Essendon,77.0,,matt
+2024R0806,2024,R08,6,2024-05-04,M.C.G.,19:30,51795.0,Melbourne,74.0,Geelong,66.0,,matt
+2024R0807,2024,R08,7,2024-05-05,M.C.G.,13:00,32252.0,Richmond,49.0,Fremantle,103.0,,matt
+2024R0808,2024,R08,8,2024-05-05,Docklands,16:00,29555.0,Western Bulldogs,91.0,Hawthorn,98.0,,matt
+2024R0809,2024,R08,9,2024-05-05,Gabba,19:10,30285.0,Brisbane,79.0,Gold Coast,45.0,,matt
+2024R0901,2024,R09,1,2024-05-09,M.C.G.,19:30,58472.0,Carlton,77.0,Melbourne,76.0,,matt
+2024R0902,2024,R09,2,2024-05-10,Perth Stadium,18:20,46198.0,Fremantle,39.0,Sydney,87.0,,matt
+2024R0903,2024,R09,3,2024-05-10,Kardinia Park,19:10,29942.0,Geelong,95.0,Port Adelaide,101.0,,matt
+2024R0904,2024,R09,4,2024-05-11,York Park,13:45,15112.0,Hawthorn,58.0,St Kilda,53.0,,matt
+2024R0905,2024,R09,5,2024-05-11,Docklands,16:35,37295.0,Essendon,82.0,Greater Western Sydney,62.0,,matt
+2024R0906,2024,R09,6,2024-05-11,Marrara Oval,19:00,7036.0,Gold Coast,120.0,North Melbourne,52.0,,matt
+2024R0907,2024,R09,7,2024-05-11,M.C.G.,19:30,38007.0,Richmond,42.0,Western Bulldogs,133.0,,matt
+2024R0908,2024,R09,8,2024-05-12,Docklands,13:00,37433.0,Collingwood,103.0,West Coast,37.0,,matt
+2024R0909,2024,R09,9,2024-05-12,Adelaide Oval,15:30,40278.0,Adelaide,90.0,Brisbane,90.0,,matt
+2024R1001,2024,R10,1,2024-05-16,Marrara Oval,19:00,12112.0,Gold Coast,164.0,Geelong,100.0,,matt
+2024R1002,2024,R10,2,2024-05-17,S.C.G.,19:40,44047.0,Sydney,117.0,Carlton,65.0,,matt
+2024R1003,2024,R10,3,2024-05-18,M.C.G.,13:45,63925.0,Collingwood,78.0,Adelaide,74.0,,matt
+2024R1004,2024,R10,4,2024-05-18,Sydney Showground,16:35,7747.0,Greater Western Sydney,43.0,Western Bulldogs,70.0,,matt
+2024R1005,2024,R10,5,2024-05-18,Gabba,19:30,27200.0,Brisbane,163.0,Richmond,44.0,,matt
+2024R1006,2024,R10,6,2024-05-18,Docklands,19:30,19265.0,St Kilda,55.0,Fremantle,72.0,,matt
+2024R1007,2024,R10,7,2024-05-19,Docklands,13:10,43125.0,Essendon,106.0,North Melbourne,66.0,,matt
+2024R1008,2024,R10,8,2024-05-19,Adelaide Oval,14:50,36190.0,Port Adelaide,80.0,Hawthorn,79.0,,matt
+2024R1009,2024,R10,9,2024-05-19,Perth Stadium,16:20,43408.0,West Coast,105.0,Melbourne,70.0,,matt
+2024R1101,2024,R11,1,2024-05-23,Docklands,19:30,27377.0,Western Bulldogs,88.0,Sydney,102.0,,matt
+2024R1102,2024,R11,2,2024-05-24,Perth Stadium,18:10,54035.0,Fremantle,75.0,Collingwood,75.0,,matt
+2024R1103,2024,R11,3,2024-05-25,Bellerive Oval,13:45,4705.0,North Melbourne,48.0,Port Adelaide,107.0,,matt
+2024R1104,2024,R11,4,2024-05-25,Docklands,13:45,39597.0,Carlton,102.0,Gold Coast,73.0,,matt
+2024R1105,2024,R11,5,2024-05-25,Kardinia Park,16:35,30821.0,Geelong,74.0,Greater Western Sydney,78.0,,matt
+2024R1106,2024,R11,6,2024-05-25,M.C.G.,19:40,79359.0,Richmond,74.0,Essendon,86.0,,matt
+2024R1107,2024,R11,7,2024-05-26,Docklands,13:10,29664.0,Hawthorn,100.0,Brisbane,75.0,,matt
+2024R1108,2024,R11,8,2024-05-26,M.C.G.,15:20,37403.0,Melbourne,100.0,St Kilda,62.0,,matt
+2024R1109,2024,R11,9,2024-05-26,Adelaide Oval,16:10,40965.0,Adelaide,137.0,West Coast,38.0,,matt
+2024R1201,2024,R12,1,2024-05-30,Adelaide Oval,19:00,40532.0,Port Adelaide,71.0,Carlton,107.0,,matt
+2024R1202,2024,R12,2,2024-05-31,Docklands,19:40,43298.0,Collingwood,82.0,Western Bulldogs,100.0,,matt
+2024R1203,2024,R12,3,2024-06-01,M.C.G.,13:45,36086.0,Hawthorn,107.0,Adelaide,80.0,,matt
+2024R1204,2024,R12,4,2024-06-01,Perth Stadium,14:35,47526.0,West Coast,68.0,St Kilda,82.0,,matt
+2024R1205,2024,R12,5,2024-06-01,Kardinia Park,19:30,31054.0,Geelong,99.0,Richmond,69.0,,matt
+2024R1206,2024,R12,6,2024-06-02,Traeger Park,12:30,6109.0,Melbourne,49.0,Fremantle,141.0,,matt
+2024R1207,2024,R12,7,2024-06-02,Carrara,16:00,21759.0,Gold Coast,91.0,Essendon,80.0,,matt
+2024R1301,2024,R13,1,2024-06-06,Adelaide Oval,19:00,37342.0,Adelaide,71.0,Richmond,79.0,,matt
+2024R1302,2024,R13,2,2024-06-07,Docklands,19:40,31280.0,Western Bulldogs,71.0,Brisbane,114.0,,matt
+2024R1303,2024,R13,3,2024-06-08,York Park,13:45,11568.0,Hawthorn,85.0,Greater Western Sydney,79.0,,matt
+2024R1304,2024,R13,4,2024-06-08,Perth Stadium,14:35,43276.0,West Coast,65.0,North Melbourne,74.0,,matt
+2024R1305,2024,R13,5,2024-06-08,Docklands,19:30,17992.0,St Kilda,51.0,Gold Coast,48.0,,matt
+2024R1306,2024,R13,6,2024-06-09,S.C.G.,15:20,44714.0,Sydney,112.0,Geelong,82.0,,matt
+2024R1307,2024,R13,7,2024-06-09,M.C.G.,19:20,88510.0,Essendon,70.0,Carlton,96.0,,matt
+2024R1308,2024,R13,8,2024-06-10,M.C.G.,15:20,84659.0,Collingwood,89.0,Melbourne,51.0,,matt
+2024R1401,2024,R14,1,2024-06-14,Gabba,19:40,27445.0,Brisbane,126.0,St Kilda,106.0,,matt
+2024R1402,2024,R14,2,2024-06-15,Docklands,13:45,21796.0,Western Bulldogs,149.0,Fremantle,82.0,,matt
+2024R1403,2024,R14,3,2024-06-15,M.C.G.,16:35,92311.0,Richmond,49.0,Hawthorn,97.0,,matt
+2024R1404,2024,R14,4,2024-06-15,Adelaide Oval,19:00,41535.0,Adelaide,67.0,Sydney,109.0,,matt
+2024R1405,2024,R14,5,2024-06-16,Docklands,13:00,38311.0,North Melbourne,118.0,Collingwood,119.0,,matt
+2024R1406,2024,R14,6,2024-06-16,Sydney Showground,16:00,8914.0,Greater Western Sydney,73.0,Port Adelaide,51.0,,matt
+2024R1501,2024,R15,1,2024-06-21,M.C.G.,19:40,75218.0,Carlton,138.0,Geelong,75.0,,matt
+2024R1502,2024,R15,2,2024-06-22,Adelaide Oval,13:15,32862.0,Port Adelaide,73.0,Brisbane,152.0,,matt
+2024R1503,2024,R15,3,2024-06-22,Sydney Showground,16:35,19751.0,Greater Western Sydney,75.0,Sydney,102.0,,matt
+2024R1504,2024,R15,4,2024-06-22,M.C.G.,19:30,28774.0,Melbourne,70.0,North Melbourne,67.0,,matt
+2024R1505,2024,R15,5,2024-06-23,Docklands,13:00,40840.0,Essendon,122.0,West Coast,92.0,,matt
+2024R1506,2024,R15,6,2024-06-23,Perth Stadium,14:00,40637.0,Fremantle,85.0,Gold Coast,65.0,,matt
+2024R1601,2024,R16,1,2024-06-28,Gabba,19:40,29617.0,Brisbane,86.0,Melbourne,81.0,,matt
+2024R1602,2024,R16,2,2024-06-29,Docklands,13:45,27005.0,North Melbourne,60.0,Western Bulldogs,77.0,,matt
+2024R1603,2024,R16,3,2024-06-29,S.C.G.,13:45,35477.0,Sydney,98.0,Fremantle,99.0,,matt
+2024R1604,2024,R16,4,2024-06-29,Carrara,16:35,23029.0,Gold Coast,101.0,Collingwood,90.0,,matt
+2024R1605,2024,R16,5,2024-06-29,Adelaide Oval,19:30,29802.0,Adelaide,94.0,Greater Western Sydney,78.0,,matt
+2024R1606,2024,R16,6,2024-06-29,M.C.G.,19:30,54698.0,Geelong,105.0,Essendon,60.0,,matt
+2024R1607,2024,R16,7,2024-06-30,Docklands,13:10,18052.0,St Kilda,60.0,Port Adelaide,62.0,,matt
+2024R1608,2024,R16,8,2024-06-30,M.C.G.,15:20,58298.0,Richmond,70.0,Carlton,131.0,,matt
+2024R1609,2024,R16,9,2024-06-30,Perth Stadium,16:40,49454.0,West Coast,33.0,Hawthorn,94.0,,matt
+2024R1701,2024,R17,1,2024-07-05,M.C.G.,19:40,81711.0,Collingwood,80.0,Essendon,92.0,,matt
+2024R1702,2024,R17,2,2024-07-06,Docklands,13:45,17781.0,North Melbourne,87.0,Gold Coast,83.0,,matt
+2024R1703,2024,R17,3,2024-07-06,Adelaide Oval,13:45,31590.0,Port Adelaide,102.0,Western Bulldogs,54.0,,matt
+2024R1704,2024,R17,4,2024-07-06,Kardinia Park,16:35,33188.0,Geelong,110.0,Hawthorn,59.0,,matt
+2024R1705,2024,R17,5,2024-07-06,Sydney Showground,19:30,11730.0,Greater Western Sydney,116.0,Carlton,104.0,,matt
+2024R1706,2024,R17,6,2024-07-06,Perth Stadium,20:10,42690.0,Fremantle,105.0,Richmond,54.0,,matt
+2024R1707,2024,R17,7,2024-07-07,M.C.G.,13:10,32000.0,Melbourne,112.0,West Coast,58.0,,matt
+2024R1708,2024,R17,8,2024-07-07,Docklands,15:20,30267.0,St Kilda,84.0,Sydney,82.0,,matt
+2024R1709,2024,R17,9,2024-07-07,Gabba,16:10,30183.0,Brisbane,97.0,Adelaide,86.0,,matt
+2024R1801,2024,R18,1,2024-07-12,M.C.G.,19:40,73435.0,Collingwood,71.0,Geelong,91.0,,matt
+2024R1802,2024,R18,2,2024-07-13,York Park,13:45,11146.0,Hawthorn,87.0,Fremantle,74.0,,matt
+2024R1803,2024,R18,3,2024-07-13,S.C.G.,13:45,34663.0,Sydney,138.0,North Melbourne,59.0,,matt
+2024R1804,2024,R18,4,2024-07-13,Docklands,16:35,45387.0,Western Bulldogs,100.0,Carlton,86.0,,matt
+2024R1805,2024,R18,5,2024-07-13,Adelaide Oval,19:30,34549.0,Adelaide,71.0,St Kilda,39.0,,matt
+2024R1806,2024,R18,6,2024-07-13,M.C.G.,19:30,52866.0,Melbourne,84.0,Essendon,67.0,,matt
+2024R1807,2024,R18,7,2024-07-14,Carrara,13:10,14526.0,Gold Coast,96.0,Port Adelaide,82.0,,matt
+2024R1808,2024,R18,8,2024-07-14,M.C.G.,15:20,19040.0,Richmond,84.0,Greater Western Sydney,108.0,,matt
+2024R1809,2024,R18,9,2024-07-14,Perth Stadium,16:40,41489.0,West Coast,93.0,Brisbane,106.0,,matt
+2024R1901,2024,R19,1,2024-07-19,Docklands,19:40,36020.0,Essendon,113.0,Adelaide,115.0,,matt
+2024R1902,2024,R19,2,2024-07-20,Sydney Showground,13:45,8013.0,Greater Western Sydney,89.0,Gold Coast,50.0,,matt
+2024R1903,2024,R19,3,2024-07-20,Docklands,13:45,18251.0,St Kilda,113.0,West Coast,41.0,,matt
+2024R1904,2024,R19,4,2024-07-20,M.C.G.,16:35,74171.0,Hawthorn,133.0,Collingwood,67.0,,matt
+2024R1905,2024,R19,5,2024-07-20,Kardinia Park,19:30,27967.0,Geelong,48.0,Western Bulldogs,95.0,,matt
+2024R1906,2024,R19,6,2024-07-20,Adelaide Oval,19:30,27704.0,Port Adelaide,116.0,Richmond,75.0,,matt
+2024R1907,2024,R19,7,2024-07-21,Gabba,13:10,33924.0,Brisbane,79.0,Sydney,77.0,,matt
+2024R1908,2024,R19,8,2024-07-21,Perth Stadium,15:20,42215.0,Fremantle,116.0,Melbourne,66.0,,matt
+2024R1909,2024,R19,9,2024-07-21,Docklands,16:40,40014.0,Carlton,107.0,North Melbourne,88.0,,matt
+2024R2001,2024,R20,1,2024-07-26,Docklands,19:40,40500.0,Carlton,65.0,Port Adelaide,79.0,,matt
+2024R2002,2024,R20,2,2024-07-27,Bellerive Oval,13:45,10045.0,North Melbourne,66.0,Geelong,106.0,,matt
+2024R2003,2024,R20,3,2024-07-27,Carrara,16:35,21043.0,Gold Coast,65.0,Brisbane,93.0,,matt
+2024R2004,2024,R20,4,2024-07-27,Docklands,16:35,39761.0,St Kilda,108.0,Essendon,55.0,,matt
+2024R2005,2024,R20,5,2024-07-27,M.C.G.,19:30,16246.0,Melbourne,83.0,Greater Western Sydney,85.0,,matt
+2024R2006,2024,R20,6,2024-07-27,Perth Stadium,20:10,56536.0,Fremantle,110.0,West Coast,75.0,,matt
+2024R2007,2024,R20,7,2024-07-28,M.C.G.,13:10,58342.0,Collingwood,93.0,Richmond,67.0,,matt
+2024R2008,2024,R20,8,2024-07-28,S.C.G.,15:20,36028.0,Sydney,48.0,Western Bulldogs,87.0,,matt
+2024R2009,2024,R20,9,2024-07-28,Adelaide Oval,16:10,41823.0,Adelaide,58.0,Hawthorn,124.0,,matt
+2024R2101,2024,R21,1,2024-08-02,Docklands,19:15,33000.0,Western Bulldogs,110.0,Melbourne,59.0,,matt
+2024R2102,2024,R21,2,2024-08-02,Perth Stadium,20:30,38671.0,West Coast,97.0,Gold Coast,87.0,,matt
+2024R2103,2024,R21,3,2024-08-03,Docklands,13:45,35861.0,North Melbourne,90.0,Richmond,77.0,,matt
+2024R2104,2024,R21,4,2024-08-03,Kardinia Park,16:35,28939.0,Geelong,90.0,Adelaide,85.0,,matt
+2024R2105,2024,R21,5,2024-08-03,M.C.G.,19:30,86879.0,Collingwood,84.0,Carlton,81.0,,matt
+2024R2106,2024,R21,6,2024-08-03,Adelaide Oval,19:30,37501.0,Port Adelaide,148.0,Sydney,36.0,,matt
+2024R2107,2024,R21,7,2024-08-04,Manuka Oval,13:10,13268.0,Greater Western Sydney,84.0,Hawthorn,82.0,,matt
+2024R2108,2024,R21,8,2024-08-04,M.C.G.,15:20,34381.0,Essendon,90.0,Fremantle,89.0,,matt
+2024R2109,2024,R21,9,2024-08-04,Docklands,16:40,23053.0,St Kilda,39.0,Brisbane,124.0,,matt
+2024R2201,2024,R22,1,2024-08-09,S.C.G.,19:40,37854.0,Sydney,89.0,Collingwood,86.0,,matt
+2024R2202,2024,R22,2,2024-08-10,Gabba,13:45,31364.0,Brisbane,64.0,Greater Western Sydney,82.0,,matt
+2024R2203,2024,R22,3,2024-08-10,Bellerive Oval,13:45,6619.0,North Melbourne,97.0,West Coast,102.0,,matt
+2024R2204,2024,R22,4,2024-08-10,Perth Stadium,16:35,50600.0,Fremantle,62.0,Geelong,73.0,,matt
+2024R2205,2024,R22,5,2024-08-10,Docklands,19:30,29401.0,Essendon,86.0,Gold Coast,87.0,,matt
+2024R2206,2024,R22,6,2024-08-10,M.C.G.,19:30,17867.0,Melbourne,51.0,Port Adelaide,53.0,,matt
+2024R2207,2024,R22,7,2024-08-11,M.C.G.,13:10,84773.0,Carlton,38.0,Hawthorn,112.0,,matt
+2024R2208,2024,R22,8,2024-08-11,Docklands,15:20,21375.0,Richmond,51.0,St Kilda,99.0,,matt
+2024R2209,2024,R22,9,2024-08-11,Adelaide Oval,16:10,39177.0,Adelaide,111.0,Western Bulldogs,72.0,,matt
+2024R2301,2024,R23,1,2024-08-16,Docklands,19:40,33830.0,Essendon,59.0,Sydney,98.0,,matt
+2024R2302,2024,R23,2,2024-08-17,Carrara,13:45,13026.0,Gold Coast,63.0,Melbourne,117.0,,matt
+2024R2303,2024,R23,3,2024-08-17,Sydney Showground,13:45,10801.0,Greater Western Sydney,101.0,Fremantle,92.0,,matt
+2024R2304,2024,R23,4,2024-08-17,M.C.G.,16:35,61218.0,Collingwood,79.0,Brisbane,78.0,,matt
+2024R2305,2024,R23,5,2024-08-17,Adelaide Oval,19:30,52459.0,Port Adelaide,80.0,Adelaide,58.0,,matt
+2024R2306,2024,R23,6,2024-08-17,Docklands,19:30,31945.0,St Kilda,107.0,Geelong,89.0,,matt
+2024R2307,2024,R23,7,2024-08-18,Docklands,13:10,33182.0,Western Bulldogs,138.0,North Melbourne,42.0,,matt
+2024R2308,2024,R23,8,2024-08-18,M.C.G.,15:20,58231.0,Hawthorn,131.0,Richmond,68.0,,matt
+2024R2309,2024,R23,9,2024-08-18,Perth Stadium,16:40,48455.0,West Coast,34.0,Carlton,99.0,,matt
+2024R2401,2024,R24,1,2024-08-23,M.C.G.,19:40,53957.0,Melbourne,57.0,Collingwood,103.0,,matt
+2024R2402,2024,R24,2,2024-08-24,Kardinia Park,13:45,32545.0,Geelong,168.0,West Coast,75.0,,matt
+2024R2403,2024,R24,3,2024-08-24,M.C.G.,14:10,34557.0,Richmond,66.0,Gold Coast,94.0,,matt
+2024R2404,2024,R24,4,2024-08-24,York Park,16:35,11392.0,Hawthorn,170.0,North Melbourne,46.0,,matt
+2024R2405,2024,R24,5,2024-08-24,Gabba,19:25,31663.0,Brisbane,87.0,Essendon,67.0,,matt
+2024R2406,2024,R24,6,2024-08-24,S.C.G.,19:40,36491.0,Sydney,121.0,Adelaide,90.0,,matt
+2024R2407,2024,R24,7,2024-08-25,Eureka Stadium,12:30,10224.0,Western Bulldogs,98.0,Greater Western Sydney,61.0,,matt
+2024R2408,2024,R24,8,2024-08-25,Docklands,15:20,43843.0,Carlton,74.0,St Kilda,76.0,,matt
+2024R2409,2024,R24,9,2024-08-25,Perth Stadium,18:10,45322.0,Fremantle,67.0,Port Adelaide,87.0,,matt
+2025R0002,2025,R00,2,2025-03-07,S.C.G.,19:40,40310.0,Sydney,76.0,Hawthorn,96.0,,matt
+2025R0004,2025,R00,4,2025-03-09,Sydney Showground,15:20,19248.0,Greater Western Sydney,104.0,Collingwood,52.0,,matt
+2025R0101,2025,R01,1,2025-03-13,M.C.G.,19:30,80009.0,Richmond,82.0,Carlton,69.0,,matt
+2025R0102,2025,R01,2,2025-03-14,M.C.G.,19:40,80735.0,Hawthorn,111.0,Essendon,85.0,,matt
+2025R0103,2025,R01,3,2025-03-15,Kardinia Park,13:20,25372.0,Geelong,147.0,Fremantle,69.0,,matt
+2025R0104,2025,R01,4,2025-03-15,S.C.G.,16:15,34906.0,Sydney,82.0,Brisbane,86.0,,matt
+2025R0105,2025,R01,5,2025-03-15,M.C.G.,19:35,63282.0,Collingwood,136.0,Port Adelaide,45.0,,matt
+2025R0106,2025,R01,6,2025-03-15,Docklands,19:35,34406.0,Western Bulldogs,113.0,North Melbourne,97.0,,matt
+2025R0107,2025,R01,7,2025-03-16,Adelaide Oval,12:05,42985.0,Adelaide,135.0,St Kilda,72.0,,matt
+2025R0108,2025,R01,8,2025-03-16,Perth Stadium,15:10,46532.0,West Coast,49.0,Gold Coast,136.0,,matt
+2025R0109,2025,R01,9,2025-03-16,M.C.G.,15:20,23278.0,Melbourne,74.0,Greater Western Sydney,77.0,,matt
+2025R0201,2025,R02,1,2025-03-20,M.C.G.,19:30,62735.0,Carlton,60.0,Hawthorn,80.0,,matt
+2025R0202,2025,R02,2,2025-03-21,M.C.G.,19:40,78027.0,Western Bulldogs,70.0,Collingwood,76.0,,matt
+2025R0203,2025,R02,3,2025-03-22,M.C.G.,13:20,46688.0,Essendon,100.0,Adelaide,161.0,,matt
+2025R0204,2025,R02,4,2025-03-22,Adelaide Oval,15:45,37342.0,Port Adelaide,140.0,Richmond,68.0,,matt
+2025R0205,2025,R02,5,2025-03-22,Docklands,19:35,36663.0,St Kilda,98.0,Geelong,91.0,,matt
+2025R0206,2025,R02,6,2025-03-23,Gabba,12:10,30012.0,Brisbane,94.0,West Coast,75.0,,matt
+2025R0207,2025,R02,7,2025-03-23,Perth Stadium,15:10,43882.0,Fremantle,65.0,Sydney,68.0,,matt
+2025R0208,2025,R02,8,2025-03-23,Docklands,15:20,28768.0,North Melbourne,125.0,Melbourne,66.0,,matt
+2025R0301,2025,R03,1,2025-03-27,Docklands,19:30,25114.0,Essendon,72.0,Port Adelaide,60.0,,matt
+2025R0302,2025,R03,2,2025-03-28,Docklands,19:40,44894.0,Carlton,75.0,Western Bulldogs,83.0,,matt
+2025R0303,2025,R03,3,2025-03-29,M.C.G.,13:20,24506.0,Melbourne,62.0,Gold Coast,120.0,,matt
+2025R0304,2025,R03,4,2025-03-29,Docklands,16:15,41147.0,St Kilda,135.0,Richmond,53.0,,matt
+2025R0305,2025,R03,5,2025-03-29,York Park,19:35,14021.0,Hawthorn,76.0,Greater Western Sydney,64.0,,matt
+2025R0306,2025,R03,6,2025-03-30,Adelaide Oval,14:50,46511.0,Adelaide,114.0,North Melbourne,78.0,,matt
+2025R0307,2025,R03,7,2025-03-30,Perth Stadium,15:10,53289.0,West Coast,68.0,Fremantle,106.0,,matt
+2025R0308,2025,R03,8,2025-03-29,Gabba,19:35,27966.0,Brisbane,70.0,Geelong,61.0,,matt
+2025R0401,2025,R04,1,2025-04-03,M.C.G.,19:30,82058.0,Collingwood,63.0,Carlton,46.0,,matt
+2025R0402,2025,R04,2,2025-04-04,Kardinia Park,19:40,30397.0,Geelong,85.0,Melbourne,46.0,,matt
+2025R0403,2025,R04,3,2025-04-05,Carrara,12:20,16211.0,Gold Coast,91.0,Adelaide,90.0,,matt
+2025R0404,2025,R04,4,2025-04-05,M.C.G.,16:15,42578.0,Richmond,90.0,Brisbane,118.0,,matt
+2025R0405,2025,R04,5,2025-04-05,Docklands,19:35,31955.0,North Melbourne,52.0,Sydney,117.0,,matt
+2025R0406,2025,R04,6,2025-04-06,Sydney Showground,13:10,9231.0,Greater Western Sydney,132.0,West Coast,51.0,,matt
+2025R0407,2025,R04,7,2025-04-06,Adelaide Oval,14:50,34201.0,Port Adelaide,72.0,St Kilda,89.0,,matt
+2025R0408,2025,R04,8,2025-04-06,Perth Stadium,15:10,41491.0,Fremantle,97.0,Western Bulldogs,81.0,,matt
+2025R0501,2025,R05,1,2025-04-10,Adelaide Oval,19:10,50073.0,Adelaide,100.0,Geelong,119.0,,matt
+2025R0502,2025,R05,2,2025-04-11,Adelaide Oval,19:10,47649.0,Collingwood,109.0,Sydney,78.0,,matt
+2025R0503,2025,R05,3,2025-04-12,Barossa Park,12:05,9317.0,North Melbourne,89.0,Gold Coast,141.0,,matt
+2025R0504,2025,R05,4,2025-04-12,Adelaide Oval,12:50,41252.0,Carlton,121.0,West Coast,50.0,,matt
+2025R0505,2025,R05,5,2025-04-12,Norwood Oval,15:45,9242.0,Western Bulldogs,97.0,Brisbane,118.0,,matt
+2025R0506,2025,R05,6,2025-04-12,Adelaide Oval,19:05,45039.0,Melbourne,57.0,Essendon,96.0,,matt
+2025R0507,2025,R05,7,2025-04-13,Barossa Park,12:05,10028.0,Richmond,47.0,Fremantle,108.0,,matt
+2025R0508,2025,R05,8,2025-04-13,Norwood Oval,14:50,9235.0,St Kilda,82.0,Greater Western Sydney,110.0,,matt
+2025R0509,2025,R05,9,2025-04-13,Adelaide Oval,18:50,47671.0,Port Adelaide,121.0,Hawthorn,91.0,,matt
+2025R0601,2025,R06,1,2025-04-17,Gabba,19:30,34802.0,Brisbane,53.0,Collingwood,105.0,,matt
+2025R0602,2025,R06,2,2025-04-18,Docklands,15:20,46373.0,North Melbourne,71.0,Carlton,153.0,,matt
+2025R0603,2025,R06,3,2025-04-18,Perth Stadium,16:10,46080.0,West Coast,75.0,Essendon,77.0,,matt
+2025R0604,2025,R06,4,2025-04-19,M.C.G.,13:20,25202.0,Melbourne,107.0,Fremantle,97.0,,matt
+2025R0605,2025,R06,5,2025-04-19,Adelaide Oval,15:45,40062.0,Adelaide,52.0,Greater Western Sydney,34.0,,matt
+2025R0606,2025,R06,6,2025-04-19,Docklands,19:35,18423.0,Richmond,80.0,Gold Coast,69.0,,matt
+2025R0607,2025,R06,7,2025-04-20,S.C.G.,15:20,36636.0,Sydney,77.0,Port Adelaide,85.0,,matt
+2025R0608,2025,R06,8,2025-04-20,Docklands,19:20,35511.0,Western Bulldogs,127.0,St Kilda,56.0,,matt
+2025R0609,2025,R06,9,2025-04-21,M.C.G.,15:20,88746.0,Geelong,86.0,Hawthorn,79.0,,matt
+2025R0701,2025,R07,1,2025-04-24,M.C.G.,19:30,71635.0,Melbourne,83.0,Richmond,63.0,,matt
+2025R0702,2025,R07,2,2025-04-25,M.C.G.,15:20,92044.0,Collingwood,107.0,Essendon,66.0,,matt
+2025R0703,2025,R07,3,2025-04-25,Perth Stadium,18:10,53048.0,Fremantle,85.0,Adelaide,67.0,,matt
+2025R0704,2025,R07,4,2025-04-26,Docklands,13:20,29901.0,St Kilda,73.0,Brisbane,118.0,,matt
+2025R0705,2025,R07,5,2025-04-26,Adelaide Oval,15:45,35004.0,Port Adelaide,97.0,North Melbourne,88.0,,matt
+2025R0706,2025,R07,6,2025-04-26,Manuka Oval,19:35,12234.0,Greater Western Sydney,81.0,Western Bulldogs,113.0,,matt
+2025R0707,2025,R07,7,2025-04-27,Carrara,13:10,18034.0,Gold Coast,117.0,Sydney,79.0,,matt
+2025R0708,2025,R07,8,2025-04-27,M.C.G.,15:20,67658.0,Carlton,94.0,Geelong,76.0,,matt
+2025R0709,2025,R07,9,2025-04-27,Docklands,16:40,26425.0,Hawthorn,124.0,West Coast,74.0,,matt
+2025R0801,2025,R08,1,2025-05-01,Docklands,19:30,35439.0,Essendon,65.0,North Melbourne,62.0,,matt
+2025R0802,2025,R08,2,2025-05-02,Docklands,19:40,20522.0,St Kilda,94.0,Fremantle,33.0,,matt
+2025R0803,2025,R08,3,2025-05-03,Eureka Stadium,13:20,4814.0,Western Bulldogs,131.0,Port Adelaide,41.0,,matt
+2025R0804,2025,R08,4,2025-05-03,Adelaide Oval,15:45,46057.0,Adelaide,110.0,Carlton,50.0,,matt
+2025R0805,2025,R08,5,2025-05-03,Perth Stadium,17:35,41991.0,West Coast,76.0,Melbourne,108.0,,matt
+2025R0806,2025,R08,6,2025-05-03,M.C.G.,19:35,82514.0,Collingwood,87.0,Geelong,90.0,,matt
+2025R0807,2025,R08,7,2025-05-04,S.C.G.,13:10,39260.0,Sydney,87.0,Greater Western Sydney,73.0,,matt
+2025R0808,2025,R08,8,2025-05-04,M.C.G.,15:20,62321.0,Hawthorn,109.0,Richmond,44.0,,matt
+2025R0809,2025,R08,9,2025-05-04,Gabba,19:20,33612.0,Brisbane,66.0,Gold Coast,49.0,,matt
+2025R0901,2025,R09,1,2025-05-08,Perth Stadium,18:10,47780.0,Fremantle,83.0,Collingwood,97.0,,matt
+2025R0902,2025,R09,2,2025-05-09,M.C.G.,19:40,65680.0,St Kilda,62.0,Carlton,77.0,,matt
+2025R0903,2025,R09,3,2025-05-10,M.C.G.,13:20,50351.0,Melbourne,56.0,Hawthorn,91.0,,matt
+2025R0904,2025,R09,4,2025-05-10,Docklands,16:15,43799.0,Essendon,71.0,Sydney,63.0,,matt
+2025R0905,2025,R09,5,2025-05-10,Marrara Oval,19:05,9816.0,Gold Coast,106.0,Western Bulldogs,96.0,,matt
+2025R0906,2025,R09,6,2025-05-10,Adelaide Oval,19:40,53117.0,Port Adelaide,84.0,Adelaide,89.0,,matt
+2025R0907,2025,R09,7,2025-05-11,M.C.G.,13:10,29539.0,Richmond,81.0,West Coast,79.0,,matt
+2025R0908,2025,R09,8,2025-05-11,Kardinia Park,15:20,28407.0,Geelong,101.0,Greater Western Sydney,105.0,,matt
+2025R0909,2025,R09,9,2025-05-11,Bellerive Oval,16:40,7395.0,North Melbourne,71.0,Brisbane,71.0,,matt
+2025R1001,2025,R10,1,2025-05-15,Marrara Oval,19:00,12314.0,Gold Coast,104.0,Hawthorn,96.0,,matt
+2025R1002,2025,R10,2,2025-05-16,S.C.G.,19:40,39082.0,Sydney,78.0,Carlton,62.0,,matt
+2025R1003,2025,R10,3,2025-05-17,M.C.G.,13:20,67697.0,Collingwood,78.0,Adelaide,68.0,,matt
+2025R1004,2025,R10,4,2025-05-17,Adelaide Oval,15:45,35508.0,Port Adelaide,39.0,Geelong,115.0,,matt
+2025R1005,2025,R10,5,2025-05-17,Sydney Showground,16:15,8092.0,Greater Western Sydney,61.0,Fremantle,95.0,,matt
+2025R1006,2025,R10,6,2025-05-17,Docklands,19:35,47266.0,Western Bulldogs,127.0,Essendon,36.0,,matt
+2025R1007,2025,R10,7,2025-05-18,M.C.G.,13:10,54060.0,Richmond,74.0,North Melbourne,78.0,,matt
+2025R1008,2025,R10,8,2025-05-18,Perth Stadium,14:40,42860.0,West Coast,108.0,St Kilda,80.0,,matt
+2025R1009,2025,R10,9,2025-05-18,Gabba,15:20,30473.0,Brisbane,88.0,Melbourne,99.0,,matt
+2025R1101,2025,R11,1,2025-05-22,Kardinia Park,19:30,32641.0,Geelong,127.0,Western Bulldogs,113.0,,matt
+2025R1102,2025,R11,2,2025-05-23,M.C.G.,19:40,76051.0,Essendon,81.0,Richmond,58.0,,matt
+2025R1103,2025,R11,3,2025-05-24,Docklands,12:35,36468.0,Carlton,82.0,Greater Western Sydney,110.0,,matt
+2025R1104,2025,R11,4,2025-05-24,M.C.G.,16:15,57919.0,Hawthorn,60.0,Brisbane,93.0,,matt
+2025R1105,2025,R11,5,2025-05-24,Perth Stadium,18:10,40466.0,Fremantle,100.0,Port Adelaide,51.0,,matt
+2025R1106,2025,R11,6,2025-05-24,Docklands,19:35,40479.0,North Melbourne,63.0,Collingwood,108.0,,matt
+2025R1107,2025,R11,7,2025-05-25,Adelaide Oval,12:40,39271.0,Adelaide,128.0,West Coast,62.0,,matt
+2025R1108,2025,R11,8,2025-05-25,M.C.G.,15:20,38520.0,Melbourne,131.0,Sydney,78.0,,matt
+2025R1109,2025,R11,9,2025-05-25,Docklands,16:40,13486.0,St Kilda,61.0,Gold Coast,80.0,,matt
+2025R1201,2025,R12,1,2025-05-29,Gabba,19:30,26441.0,Brisbane,90.0,Essendon,72.0,,matt
+2025R1202,2025,R12,2,2025-05-30,M.C.G.,19:40,83706.0,Collingwood,107.0,Hawthorn,56.0,,matt
+2025R1203,2025,R12,3,2025-05-31,Carrara,13:20,11750.0,Gold Coast,64.0,Fremantle,75.0,,matt
+2025R1204,2025,R12,4,2025-05-31,Sydney Showground,16:15,9770.0,Greater Western Sydney,80.0,Richmond,77.0,,matt
+2025R1205,2025,R12,5,2025-05-31,S.C.G.,19:35,35229.0,Sydney,41.0,Adelaide,131.0,,matt
+2025R1206,2025,R12,6,2025-06-01,Traeger Park,14:50,6721.0,Melbourne,63.0,St Kilda,91.0,,matt
+2025R1207,2025,R12,7,2025-06-01,Perth Stadium,17:20,42501.0,West Coast,73.0,Geelong,116.0,,matt
+2025R1301,2025,R13,1,2025-06-05,Docklands,19:30,35725.0,Western Bulldogs,59.0,Hawthorn,81.0,,matt
+2025R1302,2025,R13,2,2025-06-06,Adelaide Oval,19:10,42921.0,Adelaide,68.0,Brisbane,63.0,,matt
+2025R1303,2025,R13,3,2025-06-07,M.C.G.,13:20,41452.0,Richmond,36.0,Sydney,80.0,,matt
+2025R1304,2025,R13,4,2025-06-07,Kardinia Park,16:15,29502.0,Geelong,61.0,Gold Coast,37.0,,matt
+2025R1305,2025,R13,5,2025-06-07,Manuka Oval,19:35,9005.0,Greater Western Sydney,50.0,Port Adelaide,66.0,,matt
+2025R1306,2025,R13,6,2025-06-08,Hands Oval,13:20,12715.0,North Melbourne,62.0,West Coast,52.0,,matt
+2025R1307,2025,R13,7,2025-06-08,M.C.G.,19:20,74280.0,Carlton,78.0,Essendon,70.0,,matt
+2025R1308,2025,R13,8,2025-06-09,M.C.G.,15:20,77761.0,Melbourne,71.0,Collingwood,72.0,,matt
+2025R1401,2025,R14,1,2025-06-12,Docklands,19:30,20508.0,St Kilda,60.0,Western Bulldogs,132.0,,matt
+2025R1402,2025,R14,2,2025-06-13,York Park,19:40,15129.0,Hawthorn,47.0,Adelaide,44.0,,matt
+2025R1403,2025,R14,3,2025-06-14,Gabba,13:20,30711.0,Brisbane,96.0,Greater Western Sydney,107.0,,matt
+2025R1404,2025,R14,4,2025-06-14,M.C.G.,16:15,61643.0,Essendon,56.0,Geelong,151.0,,matt
+2025R1405,2025,R14,5,2025-06-14,Perth Stadium,17:35,31408.0,North Melbourne,67.0,Fremantle,73.0,,matt
+2025R1406,2025,R14,6,2025-06-15,Adelaide Oval,14:50,30144.0,Port Adelaide,93.0,Melbourne,68.0,,matt
+2025R1407,2025,R14,7,2025-06-15,Perth Stadium,16:10,43803.0,West Coast,52.0,Carlton,86.0,,matt
+2025R1501,2025,R15,1,2025-06-19,Perth Stadium,18:10,37570.0,Fremantle,104.0,Essendon,63.0,,matt
+2025R1502,2025,R15,2,2025-06-20,Kardinia Park,19:40,35367.0,Geelong,51.0,Brisbane,92.0,,matt
+2025R1503,2025,R15,3,2025-06-21,M.C.G.,13:20,56236.0,Carlton,73.0,North Melbourne,84.0,,matt
+2025R1504,2025,R15,4,2025-06-21,Adelaide Oval,15:45,33576.0,Port Adelaide,52.0,Sydney,71.0,,matt
+2025R1505,2025,R15,5,2025-06-21,Docklands,19:35,43039.0,Collingwood,108.0,St Kilda,74.0,,matt
+2025R1506,2025,R15,6,2025-06-22,Sydney Showground,13:10,10504.0,Greater Western Sydney,106.0,Gold Coast,99.0,,matt
+2025R1507,2025,R15,7,2025-06-22,Docklands,15:20,38280.0,Western Bulldogs,135.0,Richmond,56.0,,matt
+2025R1601,2025,R16,1,2025-06-26,Adelaide Oval,19:30,30381.0,Port Adelaide,110.0,Carlton,60.0,,matt
+2025R1602,2025,R16,2,2025-06-29,Perth Stadium,17:10,41600.0,Fremantle,81.0,St Kilda,69.0,,matt
+2025R1603,2025,R16,3,2025-06-28,York Park,16:15,13287.0,Hawthorn,150.0,North Melbourne,65.0,,matt
+2025R1604,2025,R16,4,2025-06-27,S.C.G.,19:40,29246.0,Sydney,96.0,Western Bulldogs,105.0,,matt
+2025R1605,2025,R16,5,2025-06-28,Carrara,13:20,13064.0,Gold Coast,104.0,Melbourne,85.0,,matt
+2025R1606,2025,R16,6,2025-06-29,M.C.G.,15:20,23231.0,Richmond,54.0,Adelaide,122.0,,matt
+2025R1607,2025,R16,7,2025-06-28,Docklands,19:35,38126.0,Collingwood,88.0,West Coast,59.0,,matt
+2025R1701,2025,R17,1,2025-07-05,Docklands,19:40,36035.0,St Kilda,74.0,Hawthorn,94.0,,matt
+2025R1702,2025,R17,2,2025-07-04,Perth Stadium,20:20,38152.0,West Coast,52.0,Greater Western Sydney,111.0,,matt
+2025R1703,2025,R17,3,2025-07-06,Adelaide Oval,15:20,43306.0,Adelaide,90.0,Melbourne,77.0,,matt
+2025R1704,2025,R17,4,2025-07-05,Gabba,19:35,30017.0,Brisbane,120.0,Port Adelaide,92.0,,matt
+2025R1705,2025,R17,5,2025-07-05,Kardinia Park,16:15,31060.0,Geelong,124.0,Richmond,52.0,,matt
+2025R1706,2025,R17,6,2025-07-06,S.C.G.,13:10,32007.0,Sydney,94.0,Fremantle,83.0,,matt
+2025R1707,2025,R17,7,2025-07-04,M.C.G.,19:20,75827.0,Carlton,59.0,Collingwood,115.0,,matt
+2025R1708,2025,R17,8,2025-07-05,Docklands,12:35,29672.0,Essendon,74.0,Gold Coast,115.0,,matt
+2025R1709,2025,R17,9,2025-07-03,Docklands,19:30,25009.0,North Melbourne,85.0,Western Bulldogs,134.0,,matt
+2025R1801,2025,R18,1,2025-07-13,Docklands,15:20,29589.0,St Kilda,87.0,Sydney,92.0,,matt
+2025R1802,2025,R18,2,2025-07-12,Sydney Showground,16:15,13349.0,Greater Western Sydney,111.0,Geelong,85.0,,matt
+2025R1803,2025,R18,3,2025-07-12,Docklands,13:20,41198.0,Western Bulldogs,98.0,Adelaide,109.0,,matt
+2025R1804,2025,R18,4,2025-07-10,Docklands,19:30,32898.0,Carlton,66.0,Brisbane,103.0,,matt
+2025R1805,2025,R18,5,2025-07-13,M.C.G.,13:10,35844.0,Melbourne,119.0,North Melbourne,83.0,,matt
+2025R1806,2025,R18,6,2025-07-12,M.C.G.,19:35,52125.0,Richmond,46.0,Essendon,37.0,,matt
+2025R1807,2025,R18,7,2025-07-11,Carrara,19:40,22831.0,Gold Coast,69.0,Collingwood,63.0,,matt
+2025R1808,2025,R18,8,2025-07-13,Adelaide Oval,16:40,30553.0,Port Adelaide,87.0,West Coast,61.0,,matt
+2025R1809,2025,R18,9,2025-07-12,Perth Stadium,20:10,49460.0,Fremantle,77.0,Hawthorn,64.0,,matt
+2025R1901,2025,R19,1,2025-07-18,Gabba,19:40,29039.0,Brisbane,86.0,Western Bulldogs,76.0,,matt
+2025R1902,2025,R19,2,2025-07-19,Perth Stadium,20:10,44252.0,West Coast,56.0,Richmond,105.0,,matt
+2025R1903,2025,R19,3,2025-07-20,Adelaide Oval,16:40,44249.0,Adelaide,107.0,Gold Coast,46.0,,matt
+2025R1904,2025,R19,4,2025-07-19,S.C.G.,16:15,31909.0,Sydney,84.0,North Melbourne,53.0,,matt
+2025R1905,2025,R19,5,2025-07-20,M.C.G.,15:20,62198.0,Collingwood,78.0,Fremantle,79.0,,matt
+2025R1906,2025,R19,6,2025-07-19,M.C.G.,19:35,40869.0,Carlton,78.0,Melbourne,70.0,,matt
+2025R1907,2025,R19,7,2025-07-17,Docklands,19:30,20347.0,Essendon,56.0,Greater Western Sydney,104.0,,matt
+2025R1908,2025,R19,8,2025-07-19,York Park,13:20,12772.0,Hawthorn,87.0,Port Adelaide,49.0,,matt
+2025R1909,2025,R19,9,2025-07-20,Kardinia Park,13:10,29985.0,Geelong,113.0,St Kilda,82.0,,matt
+2025R2001,2025,R20,1,2025-07-26,Carrara,13:20,20833.0,Gold Coast,130.0,Brisbane,64.0,,matt
+2025R2002,2025,R20,2,2025-07-26,Perth Stadium,16:15,54384.0,Fremantle,126.0,West Coast,77.0,,matt
+2025R2003,2025,R20,3,2025-07-26,Adelaide Oval,20:10,46018.0,Adelaide,133.0,Port Adelaide,35.0,,matt
+2025R2004,2025,R20,4,2025-07-24,M.C.G.,19:30,51271.0,Hawthorn,85.0,Carlton,61.0,,matt
+2025R2005,2025,R20,5,2025-07-27,M.C.G.,14:10,59454.0,Richmond,57.0,Collingwood,93.0,,matt
+2025R2006,2025,R20,6,2025-07-25,Docklands,19:20,29367.0,Essendon,50.0,Western Bulldogs,143.0,,matt
+2025R2007,2025,R20,7,2025-07-27,Docklands,15:20,22570.0,St Kilda,96.0,Melbourne,90.0,,matt
+2025R2008,2025,R20,8,2025-07-26,Docklands,19:35,25445.0,North Melbourne,49.0,Geelong,150.0,,matt
+2025R2009,2025,R20,9,2025-07-25,Sydney Showground,19:50,18536.0,Greater Western Sydney,102.0,Sydney,58.0,,matt
+2025R2101,2025,R21,1,2025-08-02,Carrara,16:10,14841.0,Gold Coast,107.0,Richmond,23.0,,matt
+2025R2102,2025,R21,2,2025-08-02,S.C.G.,16:15,20805.0,Sydney,68.0,Essendon,54.0,,matt
+2025R2103,2025,R21,3,2025-08-03,Perth Stadium,17:10,39358.0,Fremantle,94.0,Carlton,67.0,,matt
+2025R2104,2025,R21,4,2025-08-03,Kardinia Park,15:20,28064.0,Geelong,153.0,Port Adelaide,65.0,,matt
+2025R2105,2025,R21,5,2025-08-03,Docklands,13:40,31978.0,St Kilda,78.0,North Melbourne,69.0,,matt
+2025R2106,2025,R21,6,2025-08-02,Docklands,13:20,16394.0,Melbourne,139.0,West Coast,56.0,,matt
+2025R2107,2025,R21,7,2025-07-31,Docklands,19:30,23898.0,Western Bulldogs,132.0,Greater Western Sydney,44.0,,matt
+2025R2108,2025,R21,8,2025-08-02,M.C.G.,19:35,82326.0,Collingwood,65.0,Brisbane,92.0,,matt
+2025R2109,2025,R21,9,2025-08-01,Adelaide Oval,19:40,50654.0,Adelaide,101.0,Hawthorn,87.0,,matt
+2025R2201,2025,R22,1,2025-08-09,Gabba,16:15,31424.0,Brisbane,90.0,Sydney,92.0,,matt
+2025R2202,2025,R22,2,2025-08-08,Kardinia Park,19:40,30289.0,Geelong,109.0,Essendon,65.0,,matt
+2025R2203,2025,R22,3,2025-08-10,Manuka Oval,13:40,11753.0,Greater Western Sydney,133.0,North Melbourne,79.0,,matt
+2025R2204,2025,R22,4,2025-08-09,Docklands,19:35,24120.0,Carlton,74.0,Gold Coast,93.0,,matt
+2025R2205,2025,R22,5,2025-08-09,M.C.G.,13:20,41395.0,Richmond,52.0,St Kilda,56.0,,matt
+2025R2206,2025,R22,6,2025-08-10,M.C.G.,15:20,34733.0,Melbourne,99.0,Western Bulldogs,105.0,,matt
+2025R2207,2025,R22,7,2025-08-07,M.C.G.,19:30,68515.0,Hawthorn,110.0,Collingwood,46.0,,matt
+2025R2208,2025,R22,8,2025-08-09,Adelaide Oval,20:10,30390.0,Port Adelaide,86.0,Fremantle,92.0,,matt
+2025R2209,2025,R22,9,2025-08-10,Perth Stadium,17:10,32845.0,West Coast,78.0,Adelaide,87.0,,matt
+2025R2301,2025,R23,1,2025-08-15,Perth Stadium,20:20,54302.0,Fremantle,44.0,Brisbane,101.0,,matt
+2025R2302,2025,R23,2,2025-08-16,Adelaide Oval,19:35,54283.0,Adelaide,59.0,Collingwood,56.0,,matt
+2025R2303,2025,R23,3,2025-08-17,S.C.G.,15:20,37656.0,Sydney,68.0,Geelong,111.0,,matt
+2025R2304,2025,R23,4,2025-08-16,Carrara,12:35,16007.0,Gold Coast,76.0,Greater Western Sydney,111.0,,matt
+2025R2305,2025,R23,5,2025-08-16,M.C.G.,16:15,53871.0,Hawthorn,92.0,Melbourne,56.0,,matt
+2025R2306,2025,R23,6,2025-08-16,Docklands,13:20,25020.0,Carlton,118.0,Port Adelaide,64.0,,matt
+2025R2307,2025,R23,7,2025-08-17,Docklands,16:40,21207.0,Western Bulldogs,126.0,West Coast,32.0,,matt
+2025R2308,2025,R23,8,2025-08-15,Docklands,19:20,31107.0,Essendon,75.0,St Kilda,77.0,,matt
+2025R2309,2025,R23,9,2025-08-17,Bellerive Oval,13:10,11176.0,North Melbourne,135.0,Richmond,87.0,,matt
+2025R2401,2025,R24,1,2025-08-23,Perth Stadium,17:35,36029.0,West Coast,51.0,Sydney,118.0,,matt
+2025R2402,2025,R24,2,2025-08-23,Docklands,13:20,17494.0,North Melbourne,100.0,Adelaide,113.0,,matt
+2025R2403,2025,R24,3,2025-08-24,Sydney Showground,12:20,10563.0,Greater Western Sydney,104.0,St Kilda,93.0,,matt
+2025R2404,2025,R24,4,2025-08-22,Adelaide Oval,19:40,40897.0,Port Adelaide,71.0,Gold Coast,67.0,,matt
+2025R2405,2025,R24,5,2025-08-24,Gabba,19:20,32086.0,Brisbane,89.0,Hawthorn,79.0,,matt
+2025R2406,2025,R24,6,2025-08-21,M.C.G.,19:30,41150.0,Essendon,56.0,Carlton,90.0,,matt
+2025R2407,2025,R24,7,2025-08-23,M.C.G.,16:15,46109.0,Richmond,64.0,Geelong,103.0,,matt
+2025R2408,2025,R24,8,2025-08-22,M.C.G.,19:10,60611.0,Collingwood,82.0,Melbourne,76.0,,matt
+2025R2409,2025,R24,9,2025-08-24,Docklands,15:15,44069.0,Western Bulldogs,97.0,Fremantle,112.0,,matt
+2025R2410,2025,R24,10,2025-08-27,Carrara,19:20,16768.0,Gold Coast,153.0,Essendon,58.0,,matt
+2026R0001,2026,R00,1,2026-03-05,S.C.G.,19:30,40372.0,Sydney,132.0,Carlton,69.0,,matt
+2026R0002,2026,R00,2,2026-03-06,Carrara,19:05,19859.0,Gold Coast,125.0,Geelong,69.0,,matt
+2026R0003,2026,R00,3,2026-03-07,Sydney Showground,16:15,16157.0,Greater Western Sydney,122.0,Hawthorn,95.0,,matt
+2026R0004,2026,R00,4,2026-03-07,Gabba,18:35,31606.0,Brisbane,106.0,Western Bulldogs,111.0,,matt
+2026R0005,2026,R00,5,2026-03-08,M.C.G.,19:20,82528.0,St Kilda,66.0,Collingwood,78.0,,matt
+2026R0101,2026,R01,1,2026-03-12,M.C.G.,19:30,74313.0,Carlton,75.0,Richmond,71.0,,matt
+2026R0102,2026,R01,2,2026-03-13,M.C.G.,19:40,71384.0,Essendon,83.0,Hawthorn,145.0,,matt
+2026R0103,2026,R01,3,2026-03-14,Docklands,13:15,28318.0,Western Bulldogs,134.0,Greater Western Sydney,53.0,,matt
+2026R0104,2026,R01,4,2026-03-14,Kardinia Park,16:15,28715.0,Geelong,110.0,Fremantle,100.0,,matt
+2026R0105,2026,R01,5,2026-03-14,S.C.G.,19:10,38128.0,Sydney,104.0,Brisbane,60.0,,matt
+2026R0106,2026,R01,6,2026-03-14,M.C.G.,19:35,62482.0,Collingwood,79.0,Adelaide,93.0,,matt
+2026R0107,2026,R01,7,2026-03-15,Docklands,13:10,23318.0,North Melbourne,113.0,Port Adelaide,67.0,,matt
+2026R0108,2026,R01,8,2026-03-15,M.C.G.,15:15,44577.0,Melbourne,120.0,St Kilda,107.0,,matt
+2026R0109,2026,R01,9,2026-03-15,Carrara,17:10,13309.0,Gold Coast,131.0,West Coast,72.0,,matt
+2026R0201,2026,R02,1,2026-03-19,M.C.G.,19:30,47945.0,Hawthorn,99.0,Sydney,82.0,,matt
+2026R0202,2026,R02,2,2026-03-20,Adelaide Oval,19:10,49185.0,Adelaide,88.0,Western Bulldogs,94.0,,matt
+2026R0203,2026,R02,3,2026-03-21,M.C.G.,13:15,30468.0,Richmond,60.0,Gold Coast,128.0,,matt
+2026R0204,2026,R02,4,2026-03-21,Sydney Showground,16:15,9149.0,Greater Western Sydney,74.0,St Kilda,78.0,,matt
+2026R0205,2026,R02,5,2026-03-21,Perth Stadium,16:35,44736.0,Fremantle,118.0,Melbourne,70.0,,matt
+2026R0206,2026,R02,6,2026-03-22,Adelaide Oval,14:45,36049.0,Port Adelaide,133.0,Essendon,70.0,,matt
+2026R0207,2026,R02,7,2026-03-22,Perth Stadium,15:10,47083.0,West Coast,111.0,North Melbourne,94.0,,matt
+2026R0301,2026,R03,1,2026-03-26,Kardinia Park,19:30,20403.0,Geelong,68.0,Adelaide,60.0,,matt
+2026R0302,2026,R03,2,2026-03-27,Docklands,19:40,41607.0,Collingwood,87.0,Greater Western Sydney,54.0,,matt
+2026R0303,2026,R03,3,2026-03-28,Docklands,12:35,31854.0,St Kilda,80.0,Brisbane,113.0,,matt
+2026R0304,2026,R03,4,2026-03-28,Perth Stadium,13:15,35245.0,Fremantle,103.0,Richmond,43.0,,matt
+2026R0305,2026,R03,5,2026-03-28,Docklands,19:35,40154.0,Essendon,69.0,North Melbourne,81.0,,matt
+2026R0306,2026,R03,6,2026-03-29,Adelaide Oval,12:00,33754.0,Port Adelaide,90.0,West Coast,92.0,,matt
+2026R0307,2026,R03,7,2026-03-29,M.C.G.,15:15,67763.0,Carlton,77.0,Melbourne,100.0,,matt
+2026R0401,2026,R04,1,2026-04-02,Gabba,18:30,34648.0,Brisbane,119.0,Collingwood,65.0,,matt
+2026R0402,2026,R04,2,2026-04-03,Docklands,15:15,45919.0,North Melbourne,96.0,Carlton,86.0,,matt
+2026R0403,2026,R04,3,2026-04-03,Adelaide Oval,18:45,48627.0,Adelaide,76.0,Fremantle,78.0,,matt
+2026R0404,2026,R04,4,2026-04-04,M.C.G.,16:15,34471.0,Richmond,48.0,Port Adelaide,90.0,,matt
+2026R0405,2026,R04,5,2026-04-04,Perth Stadium,16:35,50723.0,West Coast,35.0,Sydney,163.0,,matt
+2026R0406,2026,R04,6,2026-04-05,M.C.G.,15:15,24287.0,Melbourne,109.0,Gold Coast,89.0,,matt
+2026R0407,2026,R04,7,2026-04-05,Docklands,19:20,38786.0,Western Bulldogs,99.0,Essendon,65.0,,matt
+2026R0408,2026,R04,8,2026-04-06,M.C.G.,15:15,84712.0,Hawthorn,92.0,Geelong,91.0,,matt
+2026R0501,2026,R05,1,2026-04-09,Adelaide Oval,19:10,49184.0,Adelaide,114.0,Carlton,86.0,,matt
+2026R0502,2026,R05,2,2026-04-10,Adelaide Oval,19:10,47275.0,Collingwood,39.0,Fremantle,45.0,,matt
+2026R0503,2026,R05,3,2026-04-11,Barossa Park,12:05,10613.0,North Melbourne,66.0,Brisbane,92.0,,matt
+2026R0504,2026,R05,4,2026-04-11,Adelaide Oval,12:45,38006.0,Essendon,113.0,Melbourne,68.0,,matt
+2026R0505,2026,R05,5,2026-04-11,Norwood Oval,15:45,9228.0,Sydney,100.0,Gold Coast,68.0,,matt
+2026R0506,2026,R05,6,2026-04-11,Adelaide Oval,19:05,48451.0,Hawthorn,104.0,Western Bulldogs,64.0,,matt
+2026R0507,2026,R05,7,2026-04-12,Norwood Oval,12:00,9434.0,Geelong,122.0,West Coast,76.0,,matt
+2026R0508,2026,R05,8,2026-04-12,Barossa Park,14:45,10508.0,Greater Western Sydney,131.0,Richmond,75.0,,matt
+2026R0509,2026,R05,9,2026-04-12,Adelaide Oval,18:45,47319.0,Port Adelaide,67.0,St Kilda,81.0,,matt
+2026R0601,2026,R06,1,2026-04-16,M.C.G.,19:30,78058.0,Carlton,83.0,Collingwood,88.0,,matt
+2026R0602,2026,R06,2,2026-04-17,Kardinia Park,19:20,33200.0,Geelong,131.0,Western Bulldogs,56.0,,matt
+2026R0603,2026,R06,3,2026-04-17,S.C.G.,19:50,43986.0,Sydney,107.0,Greater Western Sydney,66.0,,matt
+2026R0604,2026,R06,4,2026-04-18,Carrara,13:15,19039.0,Gold Coast,119.0,Essendon,110.0,,matt
+2026R0605,2026,R06,5,2026-04-18,Docklands,16:15,37070.0,Hawthorn,89.0,Port Adelaide,86.0,,matt
+2026R0606,2026,R06,6,2026-04-18,Adelaide Oval,19:05,45854.0,Adelaide,103.0,St Kilda,102.0,,matt
+2026R0607,2026,R06,7,2026-04-19,Docklands,13:10,36584.0,North Melbourne,130.0,Richmond,55.0,,matt
+2026R0608,2026,R06,8,2026-04-19,Perth Stadium,15:10,54232.0,West Coast,41.0,Fremantle,97.0,,matt
+2026R0609,2026,R06,9,2026-04-19,M.C.G.,15:15,41629.0,Melbourne,104.0,Brisbane,102.0,,matt
+2026R0701,2026,R07,1,2026-04-23,Docklands,19:30,29523.0,Western Bulldogs,60.0,Sydney,126.0,,matt
+2026R0702,2026,R07,2,2026-04-24,M.C.G.,19:40,67364.0,Richmond,72.0,Melbourne,126.0,,matt
+2026R0703,2026,R07,3,2026-04-25,York Park,12:15,8263.0,Hawthorn,112.0,Gold Coast,63.0,,matt
+2026R0704,2026,R07,4,2026-04-25,M.C.G.,15:15,92231.0,Essendon,60.0,Collingwood,137.0,,matt
+2026R0705,2026,R07,5,2026-04-25,Adelaide Oval,18:05,41164.0,Port Adelaide,95.0,Geelong,65.0,,matt
+2026R0706,2026,R07,6,2026-04-25,Perth Stadium,18:15,54100.0,Fremantle,103.0,Carlton,89.0,,matt
+2026R0707,2026,R07,7,2026-04-26,Docklands,13:10,29070.0,St Kilda,143.0,West Coast,42.0,,matt
+2026R0708,2026,R07,8,2026-04-26,Gabba,15:15,32629.0,Brisbane,127.0,Adelaide,75.0,,matt
+2026R0709,2026,R07,9,2026-04-26,Manuka Oval,16:40,12597.0,Greater Western Sydney,105.0,North Melbourne,98.0,,matt
+2026R0801,2026,R08,1,2026-04-30,M.C.G.,19:30,76632.0,Collingwood,93.0,Hawthorn,93.0,,matt
+2026R0802,2026,R08,2,2026-05-01,Docklands,19:30,23071.0,Western Bulldogs,102.0,Fremantle,114.0,,matt
+2026R0803,2026,R08,3,2026-05-01,Adelaide Oval,19:40,53045.0,Adelaide,76.0,Port Adelaide,75.0,,matt
+2026R0804,2026,R08,4,2026-05-02,Docklands,12:35,31595.0,Essendon,79.0,Brisbane,143.0,,matt
+2026R0805,2026,R08,5,2026-05-02,Perth Stadium,14:15,46350.0,West Coast,88.0,Richmond,99.0,,matt
+2026R0806,2026,R08,6,2026-05-02,Kardinia Park,16:35,32485.0,Geelong,135.0,North Melbourne,86.0,,matt
+2026R0807,2026,R08,7,2026-05-02,Docklands,19:35,41062.0,Carlton,69.0,St Kilda,108.0,,matt
+2026R0808,2026,R08,8,2026-05-03,S.C.G.,15:15,40673.0,Sydney,131.0,Melbourne,114.0,,matt
+2026R0809,2026,R08,9,2026-05-03,Carrara,19:20,13537.0,Gold Coast,83.0,Greater Western Sydney,63.0,,matt
+2026R0901,2026,R09,1,2026-05-07,Perth Stadium,18:10,54140.0,Fremantle,88.0,Hawthorn,73.0,,matt
+2026R0902,2026,R09,2,2026-05-08,Gabba,19:30,31147.0,Brisbane,100.0,Carlton,89.0,,matt
+2026R0903,2026,R09,3,2026-05-08,Adelaide Oval,19:40,33883.0,Port Adelaide,72.0,Western Bulldogs,74.0,,matt
+2026R0904,2026,R09,4,2026-05-09,Docklands,12:35,28156.0,North Melbourne,97.0,Sydney,105.0,,matt
+2026R0905,2026,R09,5,2026-05-09,Sydney Showground,16:15,9416.0,Greater Western Sydney,103.0,Essendon,89.0,,matt
+2026R0906,2026,R09,6,2026-05-09,Marrara Oval,18:40,10672.0,Gold Coast,89.0,St Kilda,60.0,,matt
+2026R0907,2026,R09,7,2026-05-09,M.C.G.,19:35,83166.0,Geelong,122.0,Collingwood,68.0,,matt
+2026R0908,2026,R09,8,2026-05-10,Docklands,13:10,16650.0,Melbourne,99.0,West Coast,67.0,,matt
+2026R0909,2026,R09,9,2026-05-10,M.C.G.,15:15,22123.0,Richmond,61.0,Adelaide,98.0,,matt
+2026R1001,2026,R10,1,2026-05-14,Gabba,19:30,29221.0,Brisbane,76.0,Geelong,117.0,,matt
+2026R1002,2026,R10,2,2026-05-15,S.C.G.,19:30,40627.0,Sydney,81.0,Collingwood,75.0,,matt
+2026R1003,2026,R10,3,2026-05-15,Marrara Oval,19:40,11974.0,Gold Coast,98.0,Port Adelaide,73.0,,matt
+2026R1004,2026,R10,4,2026-05-16,Adelaide Oval,12:45,41313.0,Adelaide,133.0,North Melbourne,65.0,,matt
+2026R1005,2026,R10,5,2026-05-16,M.C.G.,16:15,68557.0,Melbourne,120.0,Hawthorn,81.0,,matt
+2026R1006,2026,R10,6,2026-05-16,Docklands,19:35,39217.0,Carlton,74.0,Western Bulldogs,62.0,,matt
+2026R1007,2026,R10,7,2026-05-17,M.C.G.,13:10,25100.0,Essendon,61.0,Fremantle,104.0,,matt
+2026R1008,2026,R10,8,2026-05-17,Docklands,15:15,31230.0,St Kilda,109.0,Richmond,73.0,,matt
+2026R1009,2026,R10,9,2026-05-17,Perth Stadium,16:15,36781.0,West Coast,88.0,Greater Western Sydney,71.0,,matt
+2026R1101,2026,R11,1,2026-05-21,York Park,19:30,8312.0,Hawthorn,75.0,Adelaide,66.0,,matt
+2026R1102,2026,R11,2,2026-05-22,Perth Stadium,18:30,53707.0,Fremantle,104.0,St Kilda,74.0,,matt
+2026R1103,2026,R11,3,2026-05-22,M.C.G.,19:40,78815.0,Richmond,74.0,Essendon,56.0,,matt
+2026R1104,2026,R11,4,2026-05-23,Docklands,13:15,16260.0,North Melbourne,111.0,Gold Coast,105.0,,matt
+2026R1105,2026,R11,5,2026-05-23,Kardinia Park,16:15,35869.0,Geelong,107.0,Sydney,80.0,,matt
+2026R1106,2026,R11,6,2026-05-23,M.C.G.,16:35,90028.0,Collingwood,92.0,West Coast,82.0,,matt
+2026R1107,2026,R11,7,2026-05-23,Adelaide Oval,19:05,40597.0,Port Adelaide,58.0,Carlton,92.0,,matt
+2026R1108,2026,R11,8,2026-05-24,Sydney Showground,12:30,8394.0,Greater Western Sydney,166.0,Brisbane,88.0,,matt
+2026R1109,2026,R11,9,2026-05-24,Docklands,15:15,29708.0,Western Bulldogs,93.0,Melbourne,90.0,,matt
+2026R1201,2026,R12,1,2026-05-28,Docklands,19:30,33476.0,St Kilda,67.0,Hawthorn,119.0,,matt
+2026R1202,2026,R12,2,2026-05-29,M.C.G.,19:40,61081.0,Carlton,88.0,Geelong,84.0,,matt
+2026R1203,2026,R12,3,2026-05-30,S.C.G.,13:15,38013.0,Sydney,170.0,Richmond,56.0,,matt
+2026R1204,2026,R12,4,2026-05-30,Gabba,16:15,32423.0,Brisbane,78.0,Fremantle,103.0,,matt
+2026R1205,2026,R12,5,2026-05-30,Docklands,19:35,43430.0,Western Bulldogs,97.0,Collingwood,93.0,,matt
+2026R1206,2026,R12,6,2026-05-31,Traeger Park,14:45,6374.0,Melbourne,70.0,Greater Western Sydney,119.0,,matt
+2026R1207,2026,R12,7,2026-05-31,Perth Stadium,17:20,37623.0,West Coast,85.0,Essendon,55.0,,matt
+2026R1301,2026,R13,1,2026-06-04,Adelaide Oval,19:00,42340.0,Adelaide,75.0,Geelong,74.0,,matt
+2026R1302,2026,R13,2,2026-06-05,M.C.G.,19:40,59556.0,Hawthorn,71.0,Western Bulldogs,77.0,,matt
+2026R1303,2026,R13,3,2026-06-06,Hands Oval,12:15,13331.0,North Melbourne,31.0,Fremantle,155.0,,matt
+2026R1304,2026,R13,4,2026-06-06,Carrara,17:15,21139.0,Gold Coast,75.0,Brisbane,106.0,,matt
+2026R1305,2026,R13,5,2026-06-06,Perth Stadium,18:15,47479.0,West Coast,71.0,Port Adelaide,77.0,,matt
+2026R1306,2026,R13,6,2026-06-07,S.C.G.,15:15,42143.0,Sydney,104.0,St Kilda,102.0,,matt
+2026R1307,2026,R13,7,2026-06-07,M.C.G.,19:20,76745.0,Essendon,67.0,Carlton,72.0,,matt
+2026R1308,2026,R13,8,2026-06-08,M.C.G.,15:15,88019.0,Collingwood,75.0,Melbourne,83.0,,matt
+2026R1401,2026,R14,1,2026-06-11,Docklands,19:30,22761.0,Western Bulldogs,64.0,Adelaide,121.0,,matt
+2026R1402,2026,R14,2,2026-06-12,Kardinia Park,19:40,30276.0,Geelong,105.0,Gold Coast,60.0,,matt
+2026R1403,2026,R14,3,2026-06-13,M.C.G.,13:15,41438.0,Melbourne,95.0,Essendon,50.0,,matt
+2026R1404,2026,R14,4,2026-06-13,Perth Stadium,14:15,42409.0,North Melbourne,74.0,West Coast,73.0,,matt
+2026R1405,2026,R14,5,2026-06-13,Adelaide Oval,19:05,31350.0,Port Adelaide,90.0,Sydney,93.0,,matt
+2026R1406,2026,R14,6,2026-06-14,Bellerive Oval,13:10,10200.0,Richmond,80.0,Brisbane,115.0,,matt
+2026R1407,2026,R14,7,2026-06-14,Docklands,15:15,17748.0,St Kilda,96.0,Greater Western Sydney,88.0,,matt
+2026R1501,2026,R15,1,2026-06-18,Perth Stadium,18:10,55201.0,Fremantle,99.0,Geelong,90.0,,matt
+2026R1502,2026,R15,2,2026-06-19,Carrara,19:40,19576.0,Gold Coast,97.0,Hawthorn,113.0,,matt
+2026R1503,2026,R15,3,2026-06-20,Adelaide Oval,12:45,46337.0,Adelaide,79.0,Melbourne,62.0,,matt
+2026R1504,2026,R15,4,2026-06-20,Sydney Showground,16:15,13709.0,Greater Western Sydney,65.0,Carlton,88.0,,matt
+2026R1505,2026,R15,5,2026-06-20,M.C.G.,19:35,40860.0,Collingwood,78.0,Port Adelaide,52.0,,matt
+2026R1506,2026,R15,6,2026-06-21,M.C.G.,13:10,41806.0,Richmond,48.0,North Melbourne,73.0,,matt
+2026R1507,2026,R15,7,2026-06-21,Docklands,15:15,30194.0,St Kilda,61.0,Western Bulldogs,83.0,,matt
+2026R1601,2026,R16,1,2026-06-25,Gabba,19:30,29700.0,Brisbane,126.0,Sydney,83.0,,matt
+2026R1602,2026,R16,2,2026-06-27,Docklands,13:15,41861.0,Carlton,117.0,West Coast,64.0,,matt
+2026R1603,2026,R16,3,2026-06-27,M.C.G.,16:15,62117.0,Collingwood,106.0,Richmond,72.0,,matt
+2026R1604,2026,R16,4,2026-06-26,M.C.G.,19:40,35238.0,Hawthorn,96.0,Greater Western Sydney,82.0,,matt
+2026R1605,2026,R16,5,2026-06-28,Docklands,15:15,37054.0,North Melbourne,79.0,Essendon,65.0,,matt
+2026R1606,2026,R16,6,2026-06-27,Adelaide Oval,19:05,50087.0,Port Adelaide,97.0,Adelaide,71.0,,matt
+2026R1607,2026,R16,7,2026-06-28,Perth Stadium,15:10,50602.0,Fremantle,80.0,Gold Coast,29.0,,matt
+2026R1701,2026,R17,1,2026-07-05,Docklands,15:15,34713.0,Essendon,50.0,St Kilda,117.0,,matt
+2026R1702,2026,R17,2,2026-07-02,Kardinia Park,19:30,26757.0,Geelong,101.0,Brisbane,123.0,,matt
+2026R1703,2026,R17,3,2026-07-04,Carrara,16:15,21072.0,Gold Coast,98.0,Collingwood,104.0,,matt
+2026R1704,2026,R17,4,2026-07-04,Manuka Oval,13:35,11856.0,Greater Western Sydney,109.0,Fremantle,88.0,,matt
+2026R1705,2026,R17,5,2026-07-04,York Park,13:15,9377.0,Hawthorn,90.0,Melbourne,125.0,,matt
+2026R1706,2026,R17,6,2026-07-04,M.C.G.,19:35,54923.0,Richmond,72.0,Carlton,74.0,,matt
+2026R1707,2026,R17,7,2026-07-03,S.C.G.,19:40,35227.0,Sydney,90.0,Western Bulldogs,55.0,,matt
+2026R1708,2026,R17,8,2026-07-05,Adelaide Oval,16:10,33105.0,Port Adelaide,73.0,North Melbourne,52.0,,matt
+2026R1709,2026,R17,9,2026-07-03,Perth Stadium,18:10,40770.0,West Coast,74.0,Adelaide,99.0,,matt
+2026R1801,2026,R18,1,2026-07-12,Gabba,16:40,30505.0,Brisbane,149.0,Essendon,59.0,,matt
+2026R1802,2026,R18,2,2026-07-11,M.C.G.,19:35,70314.0,Carlton,39.0,Hawthorn,103.0,,matt
+2026R1803,2026,R18,3,2026-07-10,Docklands,19:40,48369.0,Collingwood,89.0,North Melbourne,85.0,,matt
+2026R1804,2026,R18,4,2026-07-11,Sydney Showground,16:15,13281.0,Greater Western Sydney,86.0,Geelong,73.0,,matt
+2026R1805,2026,R18,5,2026-07-12,M.C.G.,15:15,32893.0,Melbourne,111.0,Richmond,65.0,,matt
+2026R1806,2026,R18,6,2026-07-11,Docklands,13:15,22074.0,St Kilda,87.0,Port Adelaide,73.0,,matt
+2026R1807,2026,R18,7,2026-07-12,Docklands,13:10,25909.0,Western Bulldogs,86.0,West Coast,70.0,,matt
+2026R1808,2026,R18,8,2026-07-11,Adelaide Oval,19:40,40165.0,Adelaide,128.0,Gold Coast,49.0,,matt
+2026R1809,2026,R18,9,2026-07-09,Perth Stadium,18:10,55966.0,Fremantle,111.0,Sydney,73.0,,matt
+2026R1901,2026,R19,1,2026-07-18,M.C.G.,19:35,83885.0,Collingwood,90.0,Carlton,69.0,,matt
+2026R1902,2026,R19,2,2026-07-19,Docklands,16:40,14601.0,Essendon,67.0,Greater Western Sydney,64.0,,matt
+2026R1903,2026,R19,3,2026-07-16,Kardinia Park,19:30,23737.0,Geelong,102.0,St Kilda,75.0,,matt
+2026R1904,2026,R19,4,2026-07-19,Carrara,15:15,14809.0,Gold Coast,68.0,Western Bulldogs,77.0,,matt
+2026R1905,2026,R19,5,2026-07-18,Docklands,16:15,25025.0,North Melbourne,76.0,Melbourne,92.0,,matt
+2026R1906,2026,R19,6,2026-07-19,M.C.G.,13:10,49127.0,Richmond,52.0,Hawthorn,122.0,,matt
+2026R1907,2026,R19,7,2026-07-17,S.C.G.,19:40,33413.0,Sydney,71.0,Adelaide,87.0,,matt
+2026R1908,2026,R19,8,2026-07-18,Adelaide Oval,12:45,28727.0,Port Adelaide,75.0,Fremantle,103.0,,matt
+2026R1909,2026,R19,9,2026-07-18,Perth Stadium,18:10,41560.0,West Coast,69.0,Brisbane,93.0,,matt
+2026R2001,2026,R20,1,2026-07-26,Gabba,13:10,30722.0,Brisbane,126.0,Port Adelaide,67.0,,matt
+2026R2002,2026,R20,2,2026-07-25,Docklands,13:05,26945.0,Carlton,110.0,Gold Coast,97.0,,matt
+2026R2003,2026,R20,3,2026-07-25,Sydney Showground,16:35,20141.0,Greater Western Sydney,88.0,Sydney,139.0,,matt
+2026R2004,2026,R20,4,2026-07-25,M.C.G.,16:15,42509.0,Hawthorn,132.0,Essendon,39.0,,matt
+2026R2005,2026,R20,5,2026-07-26,Docklands,15:15,25523.0,North Melbourne,62.0,St Kilda,93.0,,matt
+2026R2006,2026,R20,6,2026-07-24,M.C.G.,19:40,49292.0,Melbourne,97.0,Geelong,117.0,,matt
+2026R2007,2026,R20,7,2026-07-25,Docklands,19:40,25154.0,Western Bulldogs,105.0,Richmond,48.0,,matt
+2026R2008,2026,R20,8,2026-07-23,Adelaide Oval,19:00,50109.0,Adelaide,74.0,Collingwood,108.0,,matt
+2026R2009,2026,R20,9,2026-07-24,Perth Stadium,18:10,56616.0,Fremantle,112.0,West Coast,42.0,,matt
+2026R2101,2026,R21,1,2026-08-01,Docklands,19:40,40988.0,Carlton,154.0,Brisbane,78.0,,matt
+2026R2102,2026,R21,2,2026-07-30,M.C.G.,19:30,60023.0,Collingwood,72.0,Geelong,97.0,,matt
+2026R2103,2026,R21,3,2026-08-02,Docklands,16:40,20518.0,Essendon,73.0,Adelaide,145.0,,matt
+2026R2104,2026,R21,4,2026-08-02,Carrara,15:15,14963.0,Gold Coast,105.0,Melbourne,114.0,,matt
+2026R2105,2026,R21,5,2026-08-01,York Park,13:35,9420.0,Hawthorn,99.0,North Melbourne,83.0,,matt
+2026R2106,2026,R21,6,2026-08-02,M.C.G.,13:10,33737.0,Richmond,84.0,West Coast,73.0,,matt
+2026R2107,2026,R21,7,2026-08-01,Docklands,13:05,32512.0,St Kilda,88.0,Sydney,107.0,,matt
+2026R2108,2026,R21,8,2026-08-01,Adelaide Oval,18:05,30758.0,Port Adelaide,63.0,Greater Western Sydney,75.0,,matt
+2026R2109,2026,R21,9,2026-07-31,Perth Stadium,18:10,53524.0,Fremantle,78.0,Western Bulldogs,41.0,,matt
+2026R2201,2026,R22,1,2026-08-07,Gabba,19:40,33003.0,Brisbane,125.0,Hawthorn,58.0,,matt
+2026R2202,2026,R22,2,2026-08-08,Kardinia Park,16:35,33379.0,Geelong,117.0,Essendon,50.0,,matt
+2026R2203,2026,R22,3,2026-08-09,Manuka Oval,13:10,5814.0,Greater Western Sydney,77.0,Gold Coast,79.0,,matt
+2026R2204,2026,R22,4,2026-08-08,M.C.G.,13:15,40938.0,Melbourne,113.0,Fremantle,109.0,,matt
+2026R2205,2026,R22,5,2026-08-09,Docklands,19:20,43434.0,St Kilda,62.0,Carlton,106.0,,matt
+2026R2206,2026,R22,6,2026-08-08,S.C.G.,16:15,40014.0,Sydney,167.0,Port Adelaide,70.0,,matt
+2026R2207,2026,R22,7,2026-08-06,Docklands,19:30,25052.0,Western Bulldogs,77.0,North Melbourne,100.0,,matt
+2026R2208,2026,R22,8,2026-08-08,Adelaide Oval,19:05,42762.0,Adelaide,63.0,Richmond,54.0,,matt
+2026R2209,2026,R22,9,2026-08-09,Perth Stadium,14:10,47609.0,West Coast,98.0,Collingwood,117.0,,matt
+2026R2301,2026,R23,1,2026-08-15,Gabba,16:15,30413.0,Brisbane,95.0,Gold Coast,53.0,,matt
+2026R2302,2026,R23,2,2026-08-16,M.C.G.,16:40,24767.0,Essendon,76.0,Sydney,112.0,,matt
+2026R2303,2026,R23,3,2026-08-16,Sydney Showground,13:40,7345.0,Greater Western Sydney,111.0,West Coast,57.0,,matt
+2026R2304,2026,R23,4,2026-08-15,M.C.G.,19:40,76186.0,Hawthorn,92.0,Collingwood,92.0,,matt
+2026R2305,2026,R23,5,2026-08-15,Docklands,15:45,35529.0,North Melbourne,110.0,Geelong,125.0,,matt
+2026R2306,2026,R23,6,2026-08-15,M.C.G.,12:35,35850.0,Richmond,45.0,St Kilda,94.0,,matt
+2026R2307,2026,R23,7,2026-08-16,Docklands,15:15,44106.0,Western Bulldogs,82.0,Carlton,82.0,,matt
+2026R2308,2026,R23,8,2026-08-15,Adelaide Oval,19:40,28417.0,Port Adelaide,56.0,Melbourne,132.0,,matt
+2026R2309,2026,R23,9,2026-08-14,Perth Stadium,18:10,55010.0,Fremantle,112.0,Adelaide,88.0,,matt
+2026R2401,2026,R24,1,2026-08-21,M.C.G.,19:40,66846.0,Collingwood,96.0,Brisbane,159.0,,matt
+2026R2402,2026,R24,2,2026-08-22,Docklands,13:15,42020.0,Carlton,119.0,Fremantle,82.0,,matt
+2026R2403,2026,R24,3,2026-08-23,Docklands,12:20,29200.0,Essendon,95.0,Port Adelaide,105.0,,matt
+2026R2404,2026,R24,4,2026-08-22,Kardinia Park,19:45,29194.0,Geelong,133.0,Richmond,76.0,,matt
+2026R2405,2026,R24,5,2026-08-22,M.C.G.,16:15,44258.0,Melbourne,87.0,Western Bulldogs,108.0,,matt
+2026R2406,2026,R24,6,2026-08-20,Docklands,19:30,14429.0,St Kilda,80.0,Gold Coast,103.0,,matt
+2026R2407,2026,R24,7,2026-08-23,S.C.G.,15:20,30058.0,Sydney,123.0,North Melbourne,70.0,,matt
+2026R2408,2026,R24,8,2026-08-22,Adelaide Oval,19:40,52332.0,Adelaide,157.0,Greater Western Sydney,101.0,,matt
+2026R2409,2026,R24,9,2026-08-23,Perth Stadium,17:20,43066.0,West Coast,45.0,Hawthorn,107.0,,matt
 2027R0101,2027,R01,1,2027-03-17,S.C.G.,19:30,,Sydney,,Geelong,,,zerohanger
 2027R0102,2027,R01,2,2027-03-18,Perth Stadium,17:10,,Fremantle,,Western Bulldogs,,,zerohanger
 2027R0103,2027,R01,3,2027-03-19,M.C.G.,19:50,,Hawthorn,,Brisbane,,,zerohanger
