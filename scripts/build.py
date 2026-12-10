@@ -563,11 +563,27 @@ def apply_prices_2027(p):
     return p
 
 
+def apply_dob_2027(p):
+    """Dates of birth for 2027-listed players with none (mostly Nov 2026 draftees), from FootyWire's 2027
+    club lists (data/sources/footywire_dob_2027.csv, read 11 Dec 2026). Matched on name + 2027 club."""
+    d = pd.read_csv(SRC / "footywire_dob_2027.csv")
+    key = p.displayName + "|" + p.team2027.fillna("")
+    dob = dict(zip(d.displayName + "|" + d.team2027, d.dob))
+    unmatched = set(dob) - set(key)
+    assert not unmatched, f"footywire_dob_2027.csv rows not on a 2027 list: {sorted(unmatched)}"
+    fill = p.dob.isna() & key.isin(dob)
+    p.loc[fill, "dob"] = key[fill].map(dob)
+    left = p[p.active2027.fillna(False).astype(bool) & p.dob.isna()].displayName.tolist()
+    print(f"dates of birth: {fill.sum()} added from FootyWire; {len(left)} 2027-listed players still without: {left}")
+    return p
+
+
 def main():
     games = build_games()
     stats, new_ids = build_stats(games)
     players = apply_positions_2027(apply_drafts_2026(apply_list_changes(build_players(stats, new_ids))))
     players = apply_prices_2027(players)
+    players = apply_dob_2027(players)
     valid = build_valid(stats, games)
     games = pd.concat([games, fixture_2027()], ignore_index=True)
     _, alias = venue_lookup()

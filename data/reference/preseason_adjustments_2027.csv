@@ -22,7 +22,7 @@ Darcy Moore,"Moore, Darcy",True,COL,Injury,0.0,1,"Hamstring surgery Jul 2026; ba
 Nic Martin,"Martin, Nic",True,ESS,Injury,-0.05,2,ACL rehab; R1 realistic but not confirmed,Medium,TF Injury,2026-12-10,
 Vigo Visentini,"Visentini, Vigo",True,ESS,Role change,0.1,0,"Hamstring surgery, training again in Jan; contender for No.1 ruck ahead of Nick Bryan",Low,TF Injury,2026-12-10,
 Sullivan Robey,"Robey, Sullivan",True,ESS,Injury,0.0,1,"Recurring niggles; running in Dec, main training after Christmas",Low,TF Injury,2026-12-10,
-Bedendo,"Bedendo, Dominic",False,FRE,Team change,0.1,0,"Recruit from the Western Bulldogs, slotted onto a wing to replace O'Driscoll",Low,TF Positional,2026-12-10,First name to confirm on AFL.com.au
+Bedendo,"Bedendo, Dominic",True,FRE,Team change,0.1,0,"Recruit from the Western Bulldogs, slotted onto a wing to replace O'Driscoll",Low,TF Positional,2026-12-10,First name to confirm on AFL.com.au
 Alex Pearce,"Pearce, Alex",True,FRE,Injury,0.0,1,"Partial Achilles tear in the Grand Final; avoided surgery, tracking for R1",Medium,TF Injury,2026-12-10,
 Jhye Clark,"Clark, Jhye",True,GEE,Role change,0.05,0,Doing more work at half-back as well as inside mid,Low,TF Positional,2026-12-10,
 Bailey Smith,"Smith, Bailey",True,GEE,Injury,0.0,0,Shoulder surgery (Sept); back on the track from 23 Nov,Medium,TF Injury,2026-12-10,
@@ -40,7 +40,7 @@ Conor Nash,"Nash, Conor",True,HAW,Injury,0.0,0,Surgery; full training before Chr
 Jai Newcombe,"Newcombe, Jai",True,HAW,Managed,0.0,0,Modified training (load management),Low,TF Injury,2026-12-10,
 Xavier Taylor,"Taylor, Xavier",True,MEL,Role change,0.0,0,Added a lot of size; pushing for a senior key-back role,Low,TF Positional,2026-12-10,Games upside rather than average
 Jai Culley,"Culley, Jai",True,MEL,Injury,0.0,12,ACL; targeting a mid-season return,High,TF Injury,2026-12-10,
-Brodie Mihocek,"Mihocek, Brody",False,MEL,Injury,0.0,2,Neck fracture; contact training unlikely before Jan,Low,TF Injury,2026-12-10,Name mis-captioned; confirm player
+Brodie Mihocek,"Mihocek, Brody",True,MEL,Injury,0.0,2,Neck fracture; contact training unlikely before Jan,Low,TF Injury,2026-12-10,Name mis-captioned; confirm player
 Caleb Daniel,"Daniel, Caleb",True,NTH,Role change,-0.15,2,"Moved out of the backline, training with the forwards; says he's still finding his place under Jaymie Graham",Medium,TF Positional,2026-12-10,
 Colby McKercher,"McKercher, Colby",True,NTH,Role change,-0.05,0,Main quarterback at training while Blakey on light duties; tipped to move higher (wing) once Blakey is back,Low,TF Positional,2026-12-10,
 Nick Blakey,"Blakey, Nick",True,NTH,Team change,0.05,0,"Joined from Sydney; tipped to play half-back; AC joint, shoulder strapped, light duties",Medium,TF Both,2026-12-10,
@@ -58,7 +58,7 @@ Steely Green,"Green, Steely",True,RIC,Role change,0.05,0,Training with the defen
 Nathan O'Driscoll,"O'Driscoll, Nathan",True,RIC,Team change,0.1,0,Joined from Fremantle; may play off a half-back flank,Low,TF Positional,2026-12-10,
 Sam Lalor,"Lalor, Sam",True,RIC,Role change,0.1,2,"Tipped for inside midfield; shoulder history, managing load",Low,TF Both,2026-12-10,
 Kane McAuliffe,"McAuliffe, Kane",True,RIC,Role change,0.05,0,Playing inside midfield,Low,TF Positional,2026-12-10,
-Harry Van Hadam,"Van Hattum, Harry",False,RIC,Role change,0.0,0,Draftee expected to take the ruck,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
+Harry Van Hadam,"Van Hattum, Harry",True,RIC,Role change,0.0,0,Draftee expected to take the ruck,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
 Josh Smillie,"Smillie, Josh",True,RIC,Team change,0.0,0,Back training consistently after a run of injuries,Low,TF Injury,2026-12-10,Club per video; confirm
 Josh Gibcus,"Gibcus, Josh",True,RIC,Injury,0.0,15,Left ACL sprain (no surgery); 4 games since 2022,Low,TF Injury,2026-12-10,
 Jake Stringer,"Stringer, Jake",True,STK,Role change,0.1,0,Called into the midfield by Wanganeen-Milera in match sim (4 Dec) after lining up deep forward,Low,TF Positional,2026-12-10,
@@ -67,7 +67,7 @@ Darcy Wilson,"Wilson, Darcy",True,STK,Injury,0.0,2,Fresh calf injury; severity u
 Max King,"King, Max",True,STK,Injury,0.0,4,On an individual program,Low,TF Injury,2026-12-10,
 Tom De Koning,"De Koning, Tom",True,STK,Injury,0.0,1,Working back; also missed full preseason last year,Low,TF Injury,2026-12-10,
 Tobie Travaglia,"Travaglia, Tobie",True,STK,Injury,0.0,1,Foot; full training in Jan the goal,Low,TF Injury,2026-12-10,
-Kalin Murray,"Murray, Caylen",False,SYD,Role change,0.0,0,Draftee training with the defenders to cover Blakey's exit,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
+Kalin Murray,"Murray, Caylen",True,SYD,Role change,0.0,0,Draftee training with the defenders to cover Blakey's exit,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
 Callum Mills,"Mills, Callum",True,SYD,Injury,0.0,14,ACL in the qualifying final; second-half return at best,High,TF Injury,2026-12-10,
 Tom Papley,"Papley, Tom",True,SYD,Injury,0.0,3,Bilateral knee surgery; managed program,Medium,TF Injury,2026-12-10,
 Will Edwards,"Edwards, William",True,SYD,Injury,0.0,6,Bad leg break; building load after surgery,Low,TF Injury,2026-12-10,
