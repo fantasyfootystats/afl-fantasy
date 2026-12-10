@@ -34,10 +34,7 @@ import draft_board_2027 as DB                               # noqa: E402
 ROOT = DB.ROOT
 OUT = DB.OUT
 TEMPLATE = ROOT / "views" / "classic_board.html"
-SALARY_CAP = 18_400_000
-SQUAD = {"DEF": 8, "MID": 10, "RUC": 3, "FWD": 8, "UTIL": 1}   # 6/8/2/6 on field + 2/2/1/2 bench + 1 utility
 ROOKIE_MAX, PREMIUM_MIN, FWD_PREMIUM_MIN = 400_000, 950_000, 850_000
-CLUB_MAX = 3
 LAST2 = {}   # in season: {displayName: (score, score)} from the weekly update -> breakevens
 
 
@@ -77,7 +74,7 @@ def build():
                      "nextChange": -2, "p100": 3, "p120": 3, "ceil": 0, "tog": 0, "cba": 0, "prev": 1})
     out.to_csv(OUT / "classic_board_2027.csv", index=False)
 
-    meta = {"season": DB.SEASON, "cap": SALARY_CAP, "squad": SQUAD, "clubMax": CLUB_MAX, "magic": round(mn),
+    meta = {"season": DB.SEASON, "magic": round(mn),
             "preseason": not LAST2, "built": pd.Timestamp.now().strftime("%Y-%m-%d %H:%M")}
     html = TEMPLATE.read_text(encoding="utf-8")
     html = html.replace("/*__DATA__*/null", json.dumps(json.loads(out.to_json(orient="records")), separators=(",", ":")))

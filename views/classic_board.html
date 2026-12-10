@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Classic Board 2027</title>
-<meta name="claude:search" content="A price-versus-projection board for AFL Fantasy Classic, the salary-cap game. Every player's price, the average it implies, a projected average, dollars per point, the value gap, breakeven and expected price change, with filters by position, price tier and club. Players can be ticked onto a watchlist that tallies salary cap, lines and players per club.">
+<meta name="claude:search" content="A price-versus-projection board for AFL Fantasy Classic, the salary-cap game. Every player's price, the average it implies, a projected average, dollars per point, the value gap, breakeven and expected price change, with filters by position, price tier and club. Players can be starred onto a watchlist of possible future trade targets.">
 <style>
   /* VOICE plain working tool; IDEA a trader's price sheet; PICTURE the table itself; COLOUR ink, white, one green for value, red for overpriced; TYPE system sans, mono numbers */
   :root {
@@ -58,15 +58,9 @@
   aside { display: flex; flex-direction: column; gap: 12px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
   .card h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 0 0 8px; }
-  .need { display: grid; grid-template-columns: 40px 1fr 44px; gap: 6px; align-items: center; margin: 3px 0; }
-  .bar { height: 7px; background: #eceff3; border-radius: 4px; overflow: hidden; }
-  .bar i { display: block; height: 100%; background: var(--accent); }
-  .bar i.over { background: var(--down); }
   .wl div { display: flex; justify-content: space-between; gap: 6px; padding: 2px 0; border-bottom: 1px dashed var(--line); }
   .wl .p { color: var(--muted); font-size: 11px; font-family: var(--mono); }
   .wl h3 { font-size: 11px; margin: 8px 0 2px; }
-  .clubs span { display: inline-block; margin: 2px 6px 2px 0; font-family: var(--mono); font-size: 11px; }
-  .clubs span.over { color: var(--down); font-weight: 700; }
   .muted { color: var(--muted); }
   .small { font-size: 11px; }
   .card button { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 3px 8px; cursor: pointer; }
@@ -117,10 +111,7 @@
   <aside>
     <div class="card">
       <h2 id="wlTitle">Watchlist</h2>
-      <div id="lines"></div>
-      <div class="clubs small" id="clubs" style="margin-top:6px"></div>
       <div class="wl" id="wl"></div>
-      <p style="margin:8px 0 0"><button id="addMock" title="Tick every player in the mock starting 30">Add mock 30</button></p>
     </div>
   </aside>
 </div>
@@ -244,35 +235,13 @@ function render() {
 
 function renderSide(W) {
   const list = state.watch.map(id => byId.get(id)).filter(Boolean);
-  const cost = list.reduce((s, r) => s + (r.price || 0), 0);
-  const left = META.cap - cost;
-  document.getElementById("cap").innerHTML =
-    `Watchlist <b>${list.length}</b> · cost <b>${money(cost)}</b> · cap left <b class="${left < 0 ? "over" : ""}">${left < 0 ? "−" : ""}${money(Math.abs(left))}</b> <span class="muted">of ${money(META.cap)}</span>`;
-  document.getElementById("wlTitle").textContent = `Watchlist — ${list.length} / 30`;
-  // single-position players first, then dual-position players into whichever line is least full;
-  // one player beyond a full line takes the utility spot
-  const have = { DEF: 0, MID: 0, RUC: 0, FWD: 0 }, need = META.squad;
-  let util = 0;
-  const place = ps => {
-    const open = ps.filter(p => have[p] < need[p]);
-    if (open.length) { const p = open.sort((a, b) => have[a] / need[a] - have[b] / need[b])[0]; have[p]++; }
-    else if (util < need.UTIL) util++;
-    else { const p = ps.sort((a, b) => have[a] / need[a] - have[b] / need[b])[0]; have[p]++; }
-  };
-  list.filter(r => !(r.position || "").includes("/")).forEach(r => place([r.position]));
-  list.filter(r => (r.position || "").includes("/")).forEach(r => place(r.position.split("/")));
-  const bar = (label, n, max, cls) => `<div class="need"><span class="pos ${cls}">${label}</span><div class="bar"><i class="${n > max ? "over" : ""}" style="width:${Math.min(100, 100 * n / max)}%"></i></div><span class="num">${n}/${max}</span></div>`;
-  document.getElementById("lines").innerHTML = POS.map(p => bar(p, have[p], need[p], p)).join("") + bar("UTIL", util, need.UTIL, "") +
-    `<div class="muted small">Squad 8/10/3/8 + 1 utility. Dual-position players go where there's room.</div>`;
-  const clubs = {};
-  list.forEach(r => clubs[r.club] = (clubs[r.club] || 0) + 1);
-  document.getElementById("clubs").innerHTML = Object.entries(clubs).sort((a, b) => b[1] - a[1])
-    .map(([c, n]) => `<span class="${n > META.clubMax ? "over" : ""}" title="${n > META.clubMax ? "More than " + META.clubMax + " from one club" : ""}">${c} ${n}</span>`).join("");
+  document.getElementById("cap").innerHTML = `Watchlist <b>${list.length}</b>`;
+  document.getElementById("wlTitle").textContent = `Watchlist — ${list.length}`;
   document.getElementById("wl").innerHTML = POS.map(p => {
-    const rs = list.filter(r => (r.position || "").split("/")[0] === p).sort((a, b) => b.price - a.price);
+    const rs = list.filter(r => (r.position || "").split("/")[0] === p).sort((a, b) => b.proj - a.proj);
     if (!rs.length) return "";
     return `<h3 class="${p}">${p}</h3>` + rs.map(r => `<div><span>${esc(r.name)}</span><span class="p">${money(r.price)} · ${n1(r.proj)}</span></div>`).join("");
-  }).join("") || `<p class="muted">Tick ☆ to add players.</p>`;
+  }).join("") || `<p class="muted">Tick ☆ to add players you might bring in during the season.</p>`;
 }
 
 function toggle(id) {
@@ -311,10 +280,6 @@ document.getElementById("compact").addEventListener("input", e => {
   document.getElementById("xGrp").colSpan = e.target.checked ? 1 : 7;
 });
 document.getElementById("rows").addEventListener("click", e => { const b = e.target.closest("button.star"); if (b) toggle(b.dataset.id); });
-document.getElementById("addMock").onclick = () => {
-  DATA.filter(r => r.mock && !state.watch.includes(pid(r))).forEach(r => state.watch.push(pid(r)));
-  save(); render();
-};
 let clearArmed = null;
 document.getElementById("clearBtn").onclick = e => {
   const b = e.target;
