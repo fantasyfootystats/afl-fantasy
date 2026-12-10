@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WAFL Draft Board 2027</title>
-<meta name="claude:search" content="A live draft board for a 10-team AFL Fantasy draft league. Filter and sort every listed player by projected total, average, chance of 100 and 120, time on ground, centre bounces and value over replacement, then mark who each team drafts; drafted players drop out of view. A side panel tracks the pick on the clock, your squad by position line and the best available at each position.">
+<meta name="claude:search" content="A live draft board for an AFL Fantasy draft league. Filter and sort every listed player by projected total, average, chance of 100 and 120, time on ground, centre bounces and value over replacement, then mark who each team drafts; drafted players drop out of view. A side panel tracks the pick on the clock, your squad by position line and the best available at each position.">
 <style>
   :root {
     --bg: #f6f7f9; --panel: #fff; --ink: #16191f; --muted: #6b7280; --line: #e3e6eb;
@@ -74,7 +74,7 @@
 </head>
 <body>
 <header>
-  <h1>WAFL Draft Board <span id="season"></span></h1>
+  <h1><span id="title"></span> <span id="season"></span></h1>
   <div class="clock" id="clock"></div>
   <div class="sp"></div>
   <button id="undo" title="Undo the last pick">Undo</button>
@@ -104,7 +104,7 @@
             <th class="grp l" colspan="7" id="idGrp"></th>
             <th class="grp" colspan="6" id="projGrp">2027 projection</th>
             <th class="grp x" colspan="2">Role</th>
-            <th class="grp" colspan="3">WAFL</th>
+            <th class="grp" colspan="3" id="lgGrp">Draft value</th>
             <th class="grp"></th>
           </tr>
           <tr id="hdr"></tr>
@@ -137,7 +137,7 @@
 <script>
 const DATA = /*__DATA__*/null;
 const META = /*__META__*/null;
-const KEY = "wafl-draft-" + META.season;
+const KEY = (META.league === "wafl" ? "wafl" : META.league) + "-draft-" + META.season;   // wafl key kept from v1
 const POS = ["DEF", "MID", "RUC", "FWD"];
 
 // columns: key, label, title, cls (x = hidden in compact), fmt
@@ -151,6 +151,7 @@ const COLS = [
   ["age", "Age", "Age at the first 2027 game (" + META.firstGame + ")", "", v => v == null ? "" : v.toFixed(2)],
   ["best23", "B23", "Best 23 (data/reference/best23_2027.csv)", "", v => v ? "Y" : ""],
   ["bye", "Bye", "2027 bye round", ""],
+  ...(META.loop ? [["loop", "Loop", "Games on a Wed / Thu / Fri (before the Saturday lockout), so his score can be looped. Rounds 1-16 only until the rest of the fixture is dated", "", v => v || ""]] : []),
   ["prev", "'26", "2026 average (valid games)", "x", n1],
   ["total", "Total", "Projected season total = Avg x expected games", "", n0],
   ["avg", "Avg", "Projected average when he plays (adjustments applied)", "", n1],
@@ -161,7 +162,7 @@ const COLS = [
   ["tog", "TOG", "2026 average time on ground (valid games)", "x", v => v == null ? "" : v + "%"],
   ["cba", "CBA", "2025 centre bounce attendance % (2026 not released yet)", "x", v => v == null ? "" : v + "%"],
   ["miss", "Miss", "Expected games to miss from known injury / suspension (preseason adjustments list)", "", v => v ? v : ""],
-  ["vbd", "VBD", "Points above WAFL replacement at his best position, over his expected games", "", n0],
+  ["vbd", "VBD", "Points above league replacement at his best position, over his expected games", "", n0],
   ["posRank", "#Pos", "Rank by VBD within the position he counts at", "", (v, r) => v ? (r.vbd_pos || "") + Math.round(v) : ""],
   ["drafted", "Drafted by", "", "l", null],
 ];
@@ -250,7 +251,7 @@ function renderSide(picks) {
   const n = state.picks.length, T = state.order.length;
   const total = META.rounds * T;
   const on = teamOnClock(n), mine = nextMine(n);
-  const away = mine == null ? "" : mine === n ? `<span class="mine">your pick!</span>` : `next Suns pick in <b class="mine">${mine - n}</b>`;
+  const away = mine == null ? "" : mine === n ? `<span class="mine">your pick!</span>` : `next ${state.myTeam} pick in <b class="mine">${mine - n}</b>`;
   document.getElementById("clock").innerHTML = n >= total ? "<b>Draft complete</b>" :
     `Pick <b>${n + 1}</b> (R${Math.floor(n / T) + 1}.${n % T + 1}) · on the clock: <b class="${on === state.myTeam ? "mine" : ""}">${on}</b> · ${away}`;
   document.getElementById("myTitle").textContent = state.myTeam + " — " + state.picks.filter(p => p.team === state.myTeam).length + " / " + META.rounds;
@@ -264,7 +265,7 @@ function renderSide(picks) {
   document.getElementById("needs").innerHTML = POS.map(p => {
     const w = Math.min(100, 100 * have[p] / META.squad[p]);
     return `<div class="need"><span class="pos"><span class="${p}">${p}</span></span><div class="bar"><i style="width:${w}%"></i></div><span class="num">${have[p]}/${META.squad[p]}</span></div>`;
-  }).join("") + `<div class="muted" style="margin-top:4px">Squad guide 6/7/2/6 + 2 flex (constitution)</div>`;
+  }).join("") + `<div class="muted" style="margin-top:4px">${META.squadNote}</div>`;
   document.getElementById("roster").innerHTML = mineRows.map(r => `<div><span>${r.name}</span><span class="p">${r.position} · #${r.no}</span></div>`).join("") || `<span class="muted">No picks yet</span>`;
   const avail = DATA.filter(r => !picks.has(pid(r))).sort((a, b) => (b.vbd ?? -1e9) - (a.vbd ?? -1e9));
   document.getElementById("best").innerHTML = POS.map(p => {
@@ -285,6 +286,8 @@ function setPick(id, team) {
 
 // ---- wiring
 document.getElementById("season").textContent = META.season;
+document.getElementById("title").textContent = META.title;
+document.getElementById("lgGrp").textContent = META.title.split(" ")[0];
 document.getElementById("hdr").innerHTML = COLS.map(([k, l, t, c]) => `<th data-k="${k}" class="${c || ""}${k === sort.key ? " sorted" : ""}" title="${t}">${l}</th>`).join("");
 document.getElementById("hdr").addEventListener("click", e => {
   const th = e.target.closest("th"); if (!th) return;
@@ -304,7 +307,7 @@ document.getElementById("club").innerHTML += clubs.map(c => `<option>${c}</optio
 const byes = [...new Set(DATA.map(r => r.bye).filter(Boolean))].sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
 document.getElementById("bye").innerHTML += byes.map(c => `<option>${c}</option>`).join("");
 ["q", "club", "bye", "hideDrafted", "b23"].forEach(id => document.getElementById(id).addEventListener("input", render));
-document.getElementById("compact").addEventListener("input", e => { document.body.classList.toggle("compact", e.target.checked); document.getElementById("projGrp").colSpan = e.target.checked ? 3 : 6; document.getElementById("idGrp").colSpan = e.target.checked ? 6 : 7; });
+document.getElementById("compact").addEventListener("input", e => { document.body.classList.toggle("compact", e.target.checked); document.getElementById("projGrp").colSpan = e.target.checked ? 3 : 6; document.getElementById("idGrp").colSpan = (e.target.checked ? 6 : 7) + (META.loop ? 1 : 0); });
 document.getElementById("rows").addEventListener("click", e => {
   const b = e.target.closest("button.pick"); if (b) setPick(b.dataset.id, teamOnClock(state.picks.length));
 });
@@ -350,6 +353,7 @@ document.getElementById("ioClose").onclick = () => io.close();
 document.getElementById("ioCopy").onclick = () => { const t = document.getElementById("ioText"); t.select(); try { navigator.clipboard.writeText(t.value).catch(() => {}); } catch (e) {} };
 document.getElementById("injDepth").addEventListener("input", e => { state.injDepth = e.target.checked; save(); applyDepth(); render(); });
 applyDepth();
+document.getElementById("idGrp").colSpan = 7 + (META.loop ? 1 : 0);
 render();
 </script>
 </body>
