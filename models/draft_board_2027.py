@@ -163,9 +163,9 @@ def vbd(df, teams, depth=1.0):
     return pd.Series(v, index=df.index), df.vbd_pos, repl
 
 
-def build(league):
-    cfg = LEAGUES[league]
-    teams = len(cfg["teams"])
+def player_table(league=None):
+    """Every 2027-listed player with the shared columns (also used by classic_board_2027.py).
+    league: positions from data/reference/positions_<league>_2027.csv override the AFL Fantasy ones."""
     pr = projections()
     players = pd.read_csv(CLEAN / "players.csv", parse_dates=["dob"])
     first, byes = first_game_and_byes()
@@ -180,7 +180,7 @@ def build(league):
     df["bye"] = df.team.map(byes)
     df["loop"] = df.team.map(loop_games()).fillna(0).astype(int)
     pos_path = REF / f"positions_{league}_2027.csv"
-    if pos_path.exists():
+    if league and pos_path.exists():
         pos = pd.read_csv(pos_path).set_index("displayName").position
         df["position"] = df.name.map(pos).fillna(df.position)
     df["adjPct"] = df.name.map(adj.avgAdjPct).fillna(0)
@@ -201,6 +201,15 @@ def build(league):
     df["cba"] = df.playerId.map(dfs.prev_cbaPct) * 100
     df["prev"] = df.prev1_avg
     df["best23"] = df.name.isin(b23)
+    df["club"] = df.team.map(TEAM_ABBR)
+    return df
+
+
+def build(league):
+    cfg = LEAGUES[league]
+    teams = len(cfg["teams"])
+    first, _ = first_game_and_byes()
+    df = player_table(league)
     df["vbd"], df["vbd_pos"], repl = vbd(df, teams)
     df["vbdInj"], df["vbd_posInj"], repl_inj = vbd(df, teams, 1 / AVAILABILITY)
     df["rankInj"] = df.vbdInj.rank(ascending=False, method="first")
@@ -208,7 +217,6 @@ def build(league):
     df = df.sort_values("vbd", ascending=False).reset_index(drop=True)
     df["rank"] = np.arange(1, len(df) + 1)
     df["posRank"] = df.groupby("vbd_pos").vbd.rank(ascending=False, method="first")
-    df["club"] = df.team.map(TEAM_ABBR)
 
     cols = ["playerId", "name", "club", "position", "vbd_pos", "age", "best23", "bye", "loop", "total", "avg", "ceil", "floor",
             "p100", "p120", "tog", "cba", "miss", "games", "vbd", "rank", "posRank",
@@ -236,7 +244,7 @@ def build(league):
     print(f"{league}: {len(out)} players; replacement averages: starters {meta['repl']}, injury depth {meta['replInj']}")
     print(out.head(30)[["rank", "name", "club", "position", "vbd_pos", "avg", "games", "total", "vbd",
                         "p100", "p120"]].to_string(index=False))
-    unmatched = set(adj.index) - set(df.name)
+    unmatched = set(adjustments().index) - set(df.name)
     if unmatched:
         print("adjustments not matched to a projected player:", sorted(unmatched))
 

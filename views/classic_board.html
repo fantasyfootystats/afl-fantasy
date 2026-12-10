@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Board 2027</title>
+<meta name="claude:search" content="A price-versus-projection board for AFL Fantasy Classic, the salary-cap game. Every player's price, the average it implies, a projected average, dollars per point, the value gap, breakeven and expected price change, with filters by position, price tier and club. Players can be ticked onto a watchlist that tallies salary cap, lines and players per club.">
+<style>
+  /* VOICE plain working tool; IDEA a trader's price sheet; PICTURE the table itself; COLOUR ink, white, one green for value, red for overpriced; TYPE system sans, mono numbers */
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #16191f; --muted: #6b7280; --line: #e3e6eb;
+    --accent: #0f5c4d; --accent-soft: #e3f1ee; --warn: #9a3412; --up: #0f7a3d; --down: #b42318;
+    --def: #2563eb; --mid: #7c3aed; --ruc: #b45309; --fwd: #be123c;
+    --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; padding: 8px 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 650; }
+  .cap { display: flex; gap: 14px; align-items: baseline; }
+  .cap b { font-size: 15px; color: #7ee0c8; } .cap b.over { color: #fca5a5; }
+  header .sp { flex: 1; }
+  button, select, input { font: inherit; }
+  header button { background: #2b313b; color: #fff; border: 1px solid #3b4350; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  header button:hover { background: #3b4350; }
+  .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 12px; padding: 10px 14px; }
+  @media (max-width: 1100px) { .wrap { grid-template-columns: 1fr; } }
+  .filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+  .filters input[type=search] { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; width: 180px; }
+  .chips { display: flex; gap: 4px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+  .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .filters select { padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+  .filters label { display: flex; gap: 4px; align-items: center; color: var(--muted); cursor: pointer; }
+  .count { color: var(--muted); margin-left: auto; }
+  .tablewrap { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: auto; max-height: calc(100vh - 120px); }
+  table { border-collapse: collapse; width: 100%; white-space: nowrap; }
+  th, td { padding: 4px 7px; border-bottom: 1px solid var(--line); text-align: right; }
+  th { position: sticky; top: 0; background: #eef0f3; font-weight: 600; font-size: 12px; cursor: pointer; user-select: none; z-index: 2; }
+  th.grp { cursor: default; text-align: center; color: var(--muted); font-weight: 500; }
+  thead tr:nth-child(2) th { top: 25px; }
+  th.sorted::after { content: " \25BE"; } th.sorted.asc::after { content: " \25B4"; }
+  td.l, th.l { text-align: left; }
+  td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  tbody tr:hover { background: #f3f8f6; }
+  tr.watched { background: #fffbea; }
+  .name { font-weight: 600; }
+  .pos { font-size: 11px; font-weight: 650; }
+  .DEF { color: var(--def); } .MID { color: var(--mid); } .RUC { color: var(--ruc); } .FWD { color: var(--fwd); }
+  .flag { cursor: help; color: var(--warn); margin-left: 4px; }
+  .young { font-size: 10px; color: var(--muted); margin-left: 3px; }
+  .mockb { font-size: 10px; color: var(--accent); margin-left: 3px; font-weight: 700; }
+  .up { color: var(--up); } .down { color: var(--down); }
+  .adj { cursor: help; }
+  .star { background: none; border: 0; cursor: pointer; font-size: 16px; line-height: 1; color: #c4c9d1; padding: 0 2px; }
+  .star.on { color: #e0a100; }
+  body.compact .x { display: none; }
+  aside { display: flex; flex-direction: column; gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .card h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 0 0 8px; }
+  .need { display: grid; grid-template-columns: 40px 1fr 44px; gap: 6px; align-items: center; margin: 3px 0; }
+  .bar { height: 7px; background: #eceff3; border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .bar i.over { background: var(--down); }
+  .wl div { display: flex; justify-content: space-between; gap: 6px; padding: 2px 0; border-bottom: 1px dashed var(--line); }
+  .wl .p { color: var(--muted); font-size: 11px; font-family: var(--mono); }
+  .wl h3 { font-size: 11px; margin: 8px 0 2px; }
+  .clubs span { display: inline-block; margin: 2px 6px 2px 0; font-family: var(--mono); font-size: 11px; }
+  .clubs span.over { color: var(--down); font-weight: 700; }
+  .muted { color: var(--muted); }
+  .small { font-size: 11px; }
+  .card button { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+  dialog { border: 1px solid var(--line); border-radius: 10px; padding: 16px; width: 380px; }
+  dialog textarea { width: 100%; height: 160px; font-family: var(--mono); font-size: 12px; }
+  .foot { color: var(--muted); font-size: 11px; padding: 0 14px 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Classic Board <span id="season"></span></h1>
+  <div class="cap" id="cap"></div>
+  <div class="sp"></div>
+  <button id="exportBtn" title="Copy the watchlist (backup)">Export</button>
+  <button id="importBtn">Import</button>
+  <button id="clearBtn">Clear watchlist</button>
+</header>
+
+<div class="wrap">
+  <main>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search player or club…">
+      <div class="chips" id="posChips"></div>
+      <div class="chips" id="tierChips"></div>
+      <select id="club"><option value="">All clubs</option></select>
+      <select id="bye"><option value="">All byes</option></select>
+      <label><input type="checkbox" id="wOnly"> Watchlist only</label>
+      <label><input type="checkbox" id="mOnly"> Mock 30</label>
+      <label><input type="checkbox" id="b23"> Best 23</label>
+      <label><input type="checkbox" id="compact"> Compact</label>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="grp l" colspan="8" id="idGrp"></th>
+            <th class="grp" colspan="7" id="priceGrp">Price v projection</th>
+            <th class="grp" colspan="3" id="beGrp">Breakeven</th>
+            <th class="grp" colspan="7" id="xGrp">Upside &amp; role</th>
+          </tr>
+          <tr id="hdr"></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+  <aside>
+    <div class="card">
+      <h2 id="wlTitle">Watchlist</h2>
+      <div id="lines"></div>
+      <div class="clubs small" id="clubs" style="margin-top:6px"></div>
+      <div class="wl" id="wl"></div>
+      <p style="margin:8px 0 0"><button id="addMock" title="Tick every player in the mock starting 30">Add mock 30</button></p>
+    </div>
+  </aside>
+</div>
+<div class="foot" id="foot"></div>
+
+<dialog id="io">
+  <h3 style="margin-top:0" id="ioTitle"></h3>
+  <textarea id="ioText"></textarea>
+  <p><button id="ioCopy">Copy</button> <button id="ioOk">OK</button> <button id="ioClose">Close</button></p>
+</dialog>
+
+<script>
+{
+const DATA = /*__DATA__*/null;
+const META = /*__META__*/null;
+const KEY = "classic-board-" + META.season;
+const POS = ["DEF", "MID", "RUC", "FWD"];
+const TIERS = ["Premium", "Value", "Rookie"];
+
+const money = v => v == null ? "" : "$" + Math.round(v / 1000).toLocaleString() + "k";
+const signedMoney = v => v == null ? "" : (v >= 0 ? "+" : "−") + "$" + Math.abs(Math.round(v / 1000)).toLocaleString() + "k";
+const pct = v => v == null ? "" : Math.round(v * 100) + "%";
+const n0 = v => v == null ? "" : Math.round(v);
+const n1 = v => v == null ? "" : v.toFixed(1);
+const signed1 = v => v == null ? "" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1);
+const signedPct = v => v == null ? "" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + "%";
+const tone = v => v == null ? "" : v > 0 ? " up" : v < 0 ? " down" : "";
+
+// key, label, tooltip, classes (x = hidden in compact), format, tone?
+const COLS = [
+  ["watch", "★", "Watchlist", "", null],
+  ["name", "Player", "", "l", null],
+  ["club", "Team", "", "l", null],
+  ["position", "Pos", "Official AFL Fantasy 2027 position", "l", null],
+  ["best23", "B23", "Best 23 (data/reference/best23_2027.csv)", "", v => v ? "Y" : ""],
+  ["bye", "Bye", "2027 bye round", "", null],
+  ["loop", "Loop", "Games on a Wed / Thu / Fri, before Saturday, for looping the vice-captain. Rounds 1-16 only until the rest of the fixture is dated", "", v => v || ""],
+  ["adjPct", "Adj", "Our preseason adjustment: average % and games missed (data/reference/preseason_adjustments_2027.csv). Hover a value for the reason", "", null],
+  ["price", "Price", "Classic starting price", "", money],
+  ["implied", "Implied", "The average his price is set at (price / magic number)", "", n1],
+  ["proj", "Proj", "Our projected average (adjustments applied)", "", n1],
+  ["games", "Games", "Our expected games (job security). Under 5 career games: chance of playing x 12", "", n1],
+  ["perPt", "$/pt", "Price per projected point (lower is better value)", "", v => v == null ? "" : "$" + Math.round(v).toLocaleString()],
+  ["diffPct", "Diff", "Our projection v the implied average", "", signedPct, true],
+  ["valueGap", "Value", "(Our projection − implied) x magic number: how far his price moves over the season if he averages our projection", "", signedMoney, true],
+  ["be", "BE", META.preseason ? "Breakeven. Pre-season = the implied average; in season = 3 x price / magic number − his last 2 scores" : "Breakeven: 3 x price / magic number − his last 2 scores", "", n0],
+  ["beMargin", "BE ±", "Our projection − breakeven, in points (works when BE is negative, where a % doesn't)", "", signed1, true],
+  ["nextChange", "Next $", "Price change after the next round if he scores our projection = magic number x (projection − BE) / 12", "", signedMoney, true],
+  ["p100", "100+", "Chance of 100+ in a game he plays (captaincy)", "", pct],
+  ["p120", "120+", "Chance of 120+ in a game he plays", "x", pct],
+  ["ceil", "Max", "Ceiling: 90th percentile game score", "x", n0],
+  ["tog", "TOG", "2026 average time on ground", "x", v => v == null ? "" : v + "%"],
+  ["cba", "CBA", "2025 centre bounce attendance % (2026 not released yet)", "x", v => v == null ? "" : v + "%"],
+  ["prev", "'26", "2026 average (valid games)", "x", n1],
+  ["tier", "Tier", "Rookie ≤ $400k, Premium ≥ $950k ($850k for forwards), Value in between", "x", null],
+];
+
+let state = load();
+let sort = { key: "valueGap", asc: false };
+let posFilter = "", tierFilter = "";
+const pid = r => r.playerId || r.name;
+const byId = new Map(DATA.map(r => [pid(r), r]));
+
+function load() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  return s && Array.isArray(s.watch) ? s : { watch: [] };
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+const watched = () => new Set(state.watch);
+const posHtml = p => (p || "").split("/").map(x => `<span class="${x}">${x}</span>`).join("/");
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+
+function adjHtml(r) {
+  const bits = [];
+  if (r.adjPct) bits.push((r.adjPct > 0 ? "+" : "−") + Math.round(Math.abs(r.adjPct) * 100) + "%");
+  if (r.miss) bits.push("−" + r.miss + "g");
+  if (!bits.length) return "";
+  return `<span class="adj${tone(r.adjPct || -r.miss)}" title="${esc(r.note || "")}">${bits.join(" ")}</span>`;
+}
+
+function render() {
+  const W = watched();
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const club = document.getElementById("club").value, bye = document.getElementById("bye").value;
+  const wOnly = document.getElementById("wOnly").checked, mOnly = document.getElementById("mOnly").checked;
+  const b23 = document.getElementById("b23").checked;
+  const rows = DATA.filter(r =>
+    (!posFilter || (r.position || "").split("/").includes(posFilter)) &&
+    (!tierFilter || r.tier === tierFilter) &&
+    (!club || r.club === club) && (!bye || r.bye === bye) &&
+    (!wOnly || W.has(pid(r))) && (!mOnly || r.mock) && (!b23 || r.best23) &&
+    (!q || r.name.toLowerCase().includes(q) || (r.club || "").toLowerCase().includes(q)));
+  const k = sort.key, dir = sort.asc ? 1 : -1;
+  rows.sort((a, b) => {
+    let x = a[k], y = b[k];
+    if (k === "watch") { x = W.has(pid(a)) ? 1 : 0; y = W.has(pid(b)) ? 1 : 0; }
+    if (k === "adjPct") { x = (a.adjPct || 0) * 100 - (a.miss || 0); y = (b.adjPct || 0) * 100 - (b.miss || 0); }
+    if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir;
+  });
+  document.getElementById("rows").innerHTML = rows.map(r => {
+    const on = W.has(pid(r));
+    const tds = COLS.map(([key, , , c, fmt, toned]) => {
+      const cls = c || "";
+      if (key === "watch") return `<td><button class="star${on ? " on" : ""}" data-id="${esc(pid(r))}" title="${on ? "Remove from" : "Add to"} watchlist">${on ? "★" : "☆"}</button></td>`;
+      if (key === "name") return `<td class="l"><span class="name">${esc(r.name)}</span>${r.group === "young" ? '<span class="young" title="Under 5 career games: projected average assumes he plays">YNG</span>' : ""}${r.mock ? '<span class="mockb" title="In the mock starting 30">M</span>' : ""}</td>`;
+      if (key === "club") return `<td class="l">${esc(r.club || "")}</td>`;
+      if (key === "position") return `<td class="l pos">${posHtml(r.position)}</td>`;
+      if (key === "adjPct") return `<td class="num">${adjHtml(r)}</td>`;
+      if (key === "bye" || key === "tier") return `<td class="${cls}">${esc(r[key] || "")}</td>`;
+      const v = r[key];
+      return `<td class="num ${cls}${toned ? tone(v) : ""}">${fmt ? fmt(v) : (v ?? "")}</td>`;
+    }).join("");
+    return `<tr class="${on ? "watched" : ""}">${tds}</tr>`;
+  }).join("");
+  document.getElementById("count").textContent = `${rows.length} players`;
+  renderSide(W);
+}
+
+function renderSide(W) {
+  const list = state.watch.map(id => byId.get(id)).filter(Boolean);
+  const cost = list.reduce((s, r) => s + (r.price || 0), 0);
+  const left = META.cap - cost;
+  document.getElementById("cap").innerHTML =
+    `Watchlist <b>${list.length}</b> · cost <b>${money(cost)}</b> · cap left <b class="${left < 0 ? "over" : ""}">${left < 0 ? "−" : ""}${money(Math.abs(left))}</b> <span class="muted">of ${money(META.cap)}</span>`;
+  document.getElementById("wlTitle").textContent = `Watchlist — ${list.length} / 30`;
+  // single-position players first, then dual-position players into whichever line is least full;
+  // one player beyond a full line takes the utility spot
+  const have = { DEF: 0, MID: 0, RUC: 0, FWD: 0 }, need = META.squad;
+  let util = 0;
+  const place = ps => {
+    const open = ps.filter(p => have[p] < need[p]);
+    if (open.length) { const p = open.sort((a, b) => have[a] / need[a] - have[b] / need[b])[0]; have[p]++; }
+    else if (util < need.UTIL) util++;
+    else { const p = ps.sort((a, b) => have[a] / need[a] - have[b] / need[b])[0]; have[p]++; }
+  };
+  list.filter(r => !(r.position || "").includes("/")).forEach(r => place([r.position]));
+  list.filter(r => (r.position || "").includes("/")).forEach(r => place(r.position.split("/")));
+  const bar = (label, n, max, cls) => `<div class="need"><span class="pos ${cls}">${label}</span><div class="bar"><i class="${n > max ? "over" : ""}" style="width:${Math.min(100, 100 * n / max)}%"></i></div><span class="num">${n}/${max}</span></div>`;
+  document.getElementById("lines").innerHTML = POS.map(p => bar(p, have[p], need[p], p)).join("") + bar("UTIL", util, need.UTIL, "") +
+    `<div class="muted small">Squad 8/10/3/8 + 1 utility. Dual-position players go where there's room.</div>`;
+  const clubs = {};
+  list.forEach(r => clubs[r.club] = (clubs[r.club] || 0) + 1);
+  document.getElementById("clubs").innerHTML = Object.entries(clubs).sort((a, b) => b[1] - a[1])
+    .map(([c, n]) => `<span class="${n > META.clubMax ? "over" : ""}" title="${n > META.clubMax ? "More than " + META.clubMax + " from one club" : ""}">${c} ${n}</span>`).join("");
+  document.getElementById("wl").innerHTML = POS.map(p => {
+    const rs = list.filter(r => (r.position || "").split("/")[0] === p).sort((a, b) => b.price - a.price);
+    if (!rs.length) return "";
+    return `<h3 class="${p}">${p}</h3>` + rs.map(r => `<div><span>${esc(r.name)}</span><span class="p">${money(r.price)} · ${n1(r.proj)}</span></div>`).join("");
+  }).join("") || `<p class="muted">Tick ☆ to add players.</p>`;
+}
+
+function toggle(id) {
+  const i = state.watch.indexOf(id);
+  if (i >= 0) state.watch.splice(i, 1); else state.watch.push(id);
+  save(); render();
+}
+
+// ---- wiring
+document.getElementById("season").textContent = META.season;
+document.getElementById("hdr").innerHTML = COLS.map(([k, l, t, c]) => `<th data-k="${k}" class="${c || ""}${k === sort.key ? " sorted" : ""}" title="${esc(t)}">${l}</th>`).join("");
+document.getElementById("hdr").addEventListener("click", e => {
+  const th = e.target.closest("th"); if (!th) return;
+  const k = th.dataset.k;
+  sort = { key: k, asc: sort.key === k ? !sort.asc : ["name", "club", "position", "bye", "perPt", "be", "tier"].includes(k) };
+  document.querySelectorAll("#hdr th").forEach(h => h.classList.remove("sorted", "asc"));
+  th.classList.add("sorted"); if (sort.asc) th.classList.add("asc");
+  render();
+});
+function chips(el, items, set) {
+  el.innerHTML = ["All", ...items].map(p => `<span class="chip${p === "All" ? " on" : ""}" data-p="${p === "All" ? "" : p}">${p}</span>`).join("");
+  el.addEventListener("click", e => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    set(c.dataset.p); el.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === c)); render();
+  });
+}
+chips(document.getElementById("posChips"), POS, v => posFilter = v);
+chips(document.getElementById("tierChips"), TIERS, v => tierFilter = v);
+const clubs = [...new Set(DATA.map(r => r.club).filter(Boolean))].sort();
+document.getElementById("club").innerHTML += clubs.map(c => `<option>${c}</option>`).join("");
+const byes = [...new Set(DATA.map(r => r.bye).filter(Boolean))].sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
+document.getElementById("bye").innerHTML += byes.map(c => `<option>${c}</option>`).join("");
+["q", "club", "bye", "wOnly", "mOnly", "b23"].forEach(id => document.getElementById(id).addEventListener("input", render));
+document.getElementById("compact").addEventListener("input", e => {
+  document.body.classList.toggle("compact", e.target.checked);
+  document.getElementById("xGrp").colSpan = e.target.checked ? 1 : 7;
+});
+document.getElementById("rows").addEventListener("click", e => { const b = e.target.closest("button.star"); if (b) toggle(b.dataset.id); });
+document.getElementById("addMock").onclick = () => {
+  DATA.filter(r => r.mock && !state.watch.includes(pid(r))).forEach(r => state.watch.push(pid(r)));
+  save(); render();
+};
+let clearArmed = null;
+document.getElementById("clearBtn").onclick = e => {
+  const b = e.target;
+  if (!clearArmed) { b.textContent = "Clear all?"; clearArmed = setTimeout(() => { b.textContent = "Clear watchlist"; clearArmed = null; }, 3000); return; }
+  clearTimeout(clearArmed); clearArmed = null; b.textContent = "Clear watchlist"; state.watch = []; save(); render();
+};
+const io = document.getElementById("io");
+let ioMode = "";
+document.getElementById("exportBtn").onclick = () => {
+  ioMode = "export"; document.getElementById("ioTitle").textContent = "Watchlist (copy to keep a backup)";
+  document.getElementById("ioText").value = JSON.stringify(state); io.showModal(); document.getElementById("ioText").select();
+};
+document.getElementById("importBtn").onclick = () => {
+  ioMode = "import"; document.getElementById("ioTitle").textContent = "Paste an exported watchlist";
+  document.getElementById("ioText").value = ""; io.showModal();
+};
+document.getElementById("ioOk").onclick = () => {
+  if (ioMode === "import") {
+    try { const s = JSON.parse(document.getElementById("ioText").value); if (!Array.isArray(s.watch)) throw 0; state = s; save(); render(); }
+    catch (e) { document.getElementById("ioTitle").textContent = "That doesn't look like an exported watchlist."; return; }
+  }
+  io.close();
+};
+document.getElementById("ioClose").onclick = () => io.close();
+document.getElementById("ioCopy").onclick = () => { const t = document.getElementById("ioText"); t.select(); try { navigator.clipboard.writeText(t.value).catch(() => {}); } catch (e) {} };
+document.getElementById("foot").textContent =
+  `Built ${META.built} · magic number ${META.magic.toLocaleString()} · ${META.preseason ? "pre-season: breakeven = implied average" : "breakevens from the last 2 scores"} · ` +
+  `M = in the mock starting 30 · YNG = under 5 career games · Adj hover = reason`;
+render();
+}
+</script>
+</body>
+</html>
