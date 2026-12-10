@@ -94,6 +94,7 @@
       <label><input type="checkbox" id="hideDrafted" checked> Hide drafted</label>
       <label><input type="checkbox" id="b23"> Best 23 only</label>
       <label><input type="checkbox" id="compact"> Compact</label>
+      <label title="VBD replacement level allows for injuries: each team fills its lines over a season with starters / 0.85 (about 85% availability) instead of starters only"><input type="checkbox" id="injDepth"> VBD injury depth</label>
       <span class="count" id="count"></span>
     </div>
     <div class="tablewrap">
@@ -166,6 +167,19 @@ const COLS = [
 ];
 
 let state = load();
+const BASE = DATA.map(r => ({ vbd: r.vbd, vbd_pos: r.vbd_pos, rank: r.rank, posRank: r.posRank }));
+function applyDepth() {
+  const inj = !!state.injDepth;
+  DATA.forEach((r, i) => {
+    if (inj) { r.vbd = r.vbdInj; r.vbd_pos = r.vbd_posInj; r.rank = r.rankInj; r.posRank = r.posRankInj; }
+    else Object.assign(r, BASE[i]);
+  });
+  document.getElementById("injDepth").checked = inj;
+  const repl = inj ? META.replInj : META.repl;
+  document.getElementById("foot").textContent =
+    `Built ${META.built} · VBD replacement averages (${inj ? "injury depth, starters / " + META.availability : "starters only"}): ` +
+    `${Object.entries(repl).map(([k, v]) => k + " " + v).join(", ")} · ⚑ = preseason adjustment applied (hover for the reason) · YNG = under 5 career games`;
+}
 let sort = { key: "vbd", asc: false };
 let posFilter = "";
 
@@ -252,7 +266,7 @@ function renderSide(picks) {
     return `<div class="need"><span class="pos"><span class="${p}">${p}</span></span><div class="bar"><i style="width:${w}%"></i></div><span class="num">${have[p]}/${META.squad[p]}</span></div>`;
   }).join("") + `<div class="muted" style="margin-top:4px">Squad guide 6/7/2/6 + 2 flex (constitution)</div>`;
   document.getElementById("roster").innerHTML = mineRows.map(r => `<div><span>${r.name}</span><span class="p">${r.position} · #${r.no}</span></div>`).join("") || `<span class="muted">No picks yet</span>`;
-  const avail = DATA.filter(r => !picks.has(pid(r)));
+  const avail = DATA.filter(r => !picks.has(pid(r))).sort((a, b) => (b.vbd ?? -1e9) - (a.vbd ?? -1e9));
   document.getElementById("best").innerHTML = POS.map(p => {
     const top = avail.filter(r => r.vbd_pos === p).slice(0, 3);
     return `<tr><td class="pos"><span class="${p}">${p}</span></td><td>${top.map(r => `${r.name.split(", ")[0]} <span class="muted">${Math.round(r.vbd)}</span>`).join(", ")}</td></tr>`;
@@ -334,9 +348,8 @@ document.getElementById("ioOk").onclick = () => {
 };
 document.getElementById("ioClose").onclick = () => io.close();
 document.getElementById("ioCopy").onclick = () => { const t = document.getElementById("ioText"); t.select(); try { navigator.clipboard.writeText(t.value).catch(() => {}); } catch (e) {} };
-document.getElementById("foot").textContent =
-  `Built ${META.built} · replacement averages ${Object.entries(META.repl).map(([k, v]) => k + " " + v).join(", ")} · ` +
-  `⚑ = preseason adjustment applied (hover for the reason) · YNG = under 5 career games`;
+document.getElementById("injDepth").addEventListener("input", e => { state.injDepth = e.target.checked; save(); applyDepth(); render(); });
+applyDepth();
 render();
 </script>
 </body>

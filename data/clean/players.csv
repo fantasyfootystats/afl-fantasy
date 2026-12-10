@@ -70,7 +70,7 @@ True,True,TRUE,2021663355,"Bergman, Miles",Port Adelaide,2001-10-18,Defender,Def
 False,False,FALSE,2022070502,"Bergman, Miller",North Melbourne,2003-01-25,Defender,,47.8,,,2022.0,2024.0,,,False,,,
 True,True,TRUE,2017669695,"Berry, Jarrod",Brisbane,1998-02-05,Midfielder,Midfielder,77.3,5.31%,,2017.0,2026.0,Brisbane,listed,True,MID,798000,75.1
 True,True,TRUE,2025010501,"Berry, Joe",Port Adelaide,2006-04-18,Forward,Forward,48.5,3.09%,,2025.0,2026.0,Port Adelaide,listed,True,FWD,565000,53.2
-True,False,FALSE,,"Berry, Oscar",Melbourne,,Defender,Defender,,,,,,Melbourne,listed,True,DEF,230000,21.6
+True,False,FALSE,,"Berry, Oscar",Melbourne,2002-01-04,Defender,Defender,,,,,,Melbourne,listed,True,DEF,230000,21.6
 True,True,TRUE,2021661124,"Berry, Sam",Adelaide,2002-02-12,Midfielder,Midfielder,69.5,4.54%,,2021.0,2026.0,Adelaide,listed,True,MID,972000,91.5
 False,False,FALSE,2020669775,"Berry, Thomas",Gold Coast,2001-05-01,Forward,,46.3,,,2020.0,2024.0,,,False,,,
 True,False,X,2014668825,"Bews, Jed",Geelong,1993-12-14,Defender,Defender,49.5,3.64%,,2014.0,2025.0,,delisted,False,,,
@@ -737,7 +737,7 @@ True,False,FALSE,2026170502,"Mraz, Noah",Hawthorn,2006-02-20,Defender,Defender,7
 True,True,X,2023110401,"Mullin, Oisin",Geelong,2000-02-11,Defender/Midfielder,Defender/Midfielder,49.7,2.91%,,2023.0,2026.0,Geelong,listed,True,MID,625000,58.8
 False,False,FALSE,2005777934,"Mundy, David",Fremantle,1985-07-20,Midfielder,,93.0,,,2005.0,2022.0,,,False,,,
 True,False,X,2026010904,"Murdock, Milan",West Coast,2000-06-30,Midfielder/Forward,Midfielder/Forward,69.8,,,2026.0,2026.0,West Coast,listed,True,FWD,741000,69.7
-True,False,FALSE,,"Murphy, Ben",Brisbane,,Defender,Defender,,,LT,,,Brisbane,listed,True,DEF,230000,21.6
+True,False,FALSE,,"Murphy, Ben",Brisbane,2007-02-01,Defender,Defender,,,LT,,,Brisbane,listed,True,DEF,230000,21.6
 False,False,FALSE,2018774782,"Murphy, Lachlan",Adelaide,1998-12-04,Forward,,55.5,2.57%,,2018.0,2025.0,,,False,,,
 False,False,FALSE,2018776267,"Murphy, Nathan",Collingwood,1999-12-15,Defender,,45.4,,,2018.0,2023.0,,,False,,,
 True,False,FALSE,,"Murphy, Ollie",Fremantle,2005-09-16,Defender,Defender,,,,,,,delisted,False,,,
@@ -2626,19 +2626,19 @@ False,,,,"Downes, Max",,2008-07-09,,,,,,,,Geelong,rookie draft pick 11,True,MID,
 False,,,,"MacGowan, Albert",,2008-07-27,,,,,,,,Hawthorn,rookie draft pick 12,True,MID,230000,21.6
 False,,,,"Parker, Kai",,2008-10-17,,,,,,,,Brisbane,rookie draft pick 15,True,DEF,230000,21.6
 False,,,,"Robbins, Charlie",,2008-02-08,,,,,,,,Geelong,rookie draft pick 22,True,MID,230000,21.6
-False,,,,"Roarty, Finnbarr",,,,,,,,,,Collingwood,category B rookie (international),True,,,
-False,,,,"Purcell, Oliver",,,,,,,,,,Hawthorn,category B rookie,True,,,
+False,,,,"Roarty, Finnbarr",,2006-01-01,,,,,,,,Collingwood,category B rookie (international),True,,,
+False,,,,"Purcell, Oliver",,2000-09-05,,,,,,,,Hawthorn,category B rookie,True,,,
 False,,,,"Carr, Patrick",,2005-08-10,,,,,,,,Richmond,category B rookie (international),True,RUC,230000,21.6
-False,,,,"Yeo, Finlay",,,,,,,,,,Fremantle,category B rookie,True,MID/FWD,230000,21.6
-False,,,,"Lee, Cody",,,,,,,,,,West Coast,category B rookie,True,DEF,230000,21.6
+False,,,,"Yeo, Finlay",,2008-04-01,,,,,,,,Fremantle,category B rookie,True,MID/FWD,230000,21.6
+False,,,,"Lee, Cody",,2008-08-31,,,,,,,,West Coast,category B rookie,True,DEF,230000,21.6
 False,,,,"Mirkov, Alex",,1999-11-17,,,,,,,,Greater Western Sydney,pre-season SSP,True,RUC,230000,21.6
 False,,,,"Bourke, Cillian",,2006-06-07,,,,,,,,Essendon,"category B rookie (international, signed Dec 2025)",True,DEF,230000,21.6
-False,,,,"Craig-Peters, Cooper",,,,,,,,,,Western Bulldogs,listed,True,MID,230000,21.6
-False,,,,"Leach, Jai",,,,,,,,,,Carlton,listed,True,RUC,230000,21.6
+False,,,,"Craig-Peters, Cooper",,2001-11-10,,,,,,,,Western Bulldogs,listed,True,MID,230000,21.6
+False,,,,"Leach, Jai",,2007-11-24,,,,,,,,Carlton,listed,True,RUC,230000,21.6
 False,,,,"Maynard, Cameron",,2008-08-14,,,,,,,,Richmond,listed,True,FWD,230000,21.6
-False,,,,"Miles-Wrency, Jake",,,,,,,,,,West Coast,listed,True,DEF,230000,21.6
-False,,,,"Brewer, Lachy",,,,,,,,,,North Melbourne,listed,True,DEF,230000,21.6
+False,,,,"Miles-Wrency, Jake",,2006-01-11,,,,,,,,West Coast,listed,True,DEF,230000,21.6
+False,,,,"Brewer, Lachy",,2005-04-27,,,,,,,,North Melbourne,listed,True,DEF,230000,21.6
 False,,,,"Smiler, Sonny",,2008-10-20,,,,,,,,Collingwood,listed,True,FWD,230000,21.6
 False,,,,"Williams, Kobe",,2007-10-30,,,,,,,,Adelaide,category B rookie (First Nations),True,FWD,230000,21.6
-False,,,,"Edwards, Joshua",,,,,,,,,,Brisbane,category B rookie (First Nations),True,RUC,230000,21.6
+False,,,,"Edwards, Joshua",,2003-02-22,,,,,,,,Brisbane,category B rookie (First Nations),True,RUC,230000,21.6
 False,,,,"Boyle, Evan",,,,,,,,,,Richmond,category B rookie (international),True,DEF,230000,21.6

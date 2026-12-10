@@ -565,8 +565,9 @@ def apply_prices_2027(p):
 
 def apply_dob_2027(p):
     """Dates of birth for 2027-listed players with none (mostly Nov 2026 draftees), from FootyWire's 2027
-    club lists (data/sources/footywire_dob_2027.csv, read 11 Dec 2026). Matched on name + 2027 club."""
-    d = pd.read_csv(SRC / "footywire_dob_2027.csv")
+    club lists (data/sources/footywire_dob_2027.csv, read 11 Dec 2026) and, for players FootyWire doesn't
+    have, Matt's own lookups (data/reference/dob_2027_manual.csv). Matched on name + 2027 club."""
+    d = pd.concat([pd.read_csv(SRC / "footywire_dob_2027.csv"), pd.read_csv(REF / "dob_2027_manual.csv")])
     key = p.displayName + "|" + p.team2027.fillna("")
     dob = dict(zip(d.displayName + "|" + d.team2027, d.dob))
     unmatched = set(dob) - set(key)
@@ -574,7 +575,7 @@ def apply_dob_2027(p):
     fill = p.dob.isna() & key.isin(dob)
     p.loc[fill, "dob"] = key[fill].map(dob)
     left = p[p.active2027.fillna(False).astype(bool) & p.dob.isna()].displayName.tolist()
-    print(f"dates of birth: {fill.sum()} added from FootyWire; {len(left)} 2027-listed players still without: {left}")
+    print(f"dates of birth: {fill.sum()} added (FootyWire + manual); {len(left)} 2027-listed players still without: {left}")
     return p
 
 

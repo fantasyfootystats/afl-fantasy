@@ -23,6 +23,9 @@ Columns
              Replacement = the next player after every WAFL team (10) fills 5 DEF / 6 MID / 1 RUC /
              5 FWD + 1 FLX by projected total. Dual-position players count at the position where
              they're worth most.
+  vbd (injury depth)  the same, but each team fills its lines / AVAILABILITY (0.85): players play
+             about 85% of games, so over a season a team uses ~6 DEF / 7 MID / 1.2 RUC / 6 FWD + 1.2 FLX
+             (59 / 71 / 12 / 59 + 12 across the league). The page switches between the two.
 
 Run:  python3 models/wafl_draft_2027.py   ->  models/output/wafl_draft_2027.html (+ .csv)
 """
@@ -44,6 +47,7 @@ ROUNDS = 23
 TEAMS = 10
 SLOTS = {"DEF": 5, "MID": 6, "RUC": 1, "FWD": 5}
 FLX = 1
+AVAILABILITY = 0.85               # injury-depth VBD: starters needed over a season = slots / 0.85
 PROJ_ERR = {"established": 10.0, "young": 15.0}
 SD_LINE = (0.106, 11.5)          # league game-score sd = a x avg + b (2024-25 fit)
 SD_SHRINK = 15
@@ -110,8 +114,12 @@ def best23():
     return set(b.displayName)
 
 
-def vbd(df):
-    """Replacement level per position: fill 10 teams' starting lines + FLX by projected total."""
+def vbd(df, depth=1.0):
+    """Replacement level per position: fill 10 teams' starting lines + FLX (x depth) by projected total.
+    Returns (vbd, position counted at, replacement averages)."""
+    df = df.copy()
+    n = {p: round(k * TEAMS * depth) for p, k in SLOTS.items()}
+    n_flx = round(FLX * TEAMS * depth)
     elig = df.position.fillna("").str.split("/")
     repl = {p: 60.0 for p in SLOTS}
     for _ in range(15):
@@ -120,9 +128,9 @@ def vbd(df):
         taken = set()
         for p, k in SLOTS.items():
             pool = df[df.vbd_pos == p].sort_values("total", ascending=False)
-            taken |= set(pool.index[:k * TEAMS])
+            taken |= set(pool.index[:n[p]])
         rest = df[~df.index.isin(taken) & df.vbd_pos.notna()].sort_values("total", ascending=False)
-        taken |= set(rest.index[:FLX * TEAMS])
+        taken |= set(rest.index[:n_flx])
         new = {}
         for p in SLOTS:
             left = df[~df.index.isin(taken) & elig.map(lambda ps: p in ps)].sort_values("total", ascending=False)
@@ -130,8 +138,8 @@ def vbd(df):
         if all(abs(new[p] - repl[p]) < 0.05 for p in SLOTS):
             break
         repl = new
-    df["vbd"] = [(r.avg - repl[r.vbd_pos]) * r.games if isinstance(r.vbd_pos, str) else np.nan for r in df.itertuples()]
-    return df, repl
+    v = [(r.avg - repl[r.vbd_pos]) * r.games if isinstance(r.vbd_pos, str) else np.nan for r in df.itertuples()]
+    return pd.Series(v, index=df.index), df.vbd_pos, repl
 
 
 def build():
@@ -165,18 +173,22 @@ def build():
     df["cba"] = df.playerId.map(dfs.prev_cbaPct) * 100
     df["prev"] = df.prev1_avg
     df["best23"] = df.name.isin(b23)
-    df, repl = vbd(df)
+    df["vbd"], df["vbd_pos"], repl = vbd(df)
+    df["vbdInj"], df["vbd_posInj"], repl_inj = vbd(df, 1 / AVAILABILITY)
+    df["rankInj"] = df.vbdInj.rank(ascending=False, method="first")
+    df["posRankInj"] = df.groupby("vbd_posInj").vbdInj.rank(ascending=False, method="first")
     df = df.sort_values("vbd", ascending=False).reset_index(drop=True)
     df["rank"] = np.arange(1, len(df) + 1)
     df["posRank"] = df.groupby("vbd_pos").vbd.rank(ascending=False, method="first")
     df["club"] = df.team.map(TEAM_ABBR)
 
     cols = ["playerId", "name", "club", "position", "vbd_pos", "age", "best23", "bye", "total", "avg", "ceil", "floor",
-            "p100", "p120", "tog", "cba", "miss", "games", "vbd", "rank", "posRank", "prev", "group", "note"]
+            "p100", "p120", "tog", "cba", "miss", "games", "vbd", "rank", "posRank",
+            "vbdInj", "vbd_posInj", "rankInj", "posRankInj", "prev", "group", "note"]
     out = df[cols].copy()
     out["playerId"] = out.playerId.astype("Int64").astype(str).replace("<NA>", "")
     out = out.round({"total": 0, "avg": 1, "ceil": 0, "floor": 0, "p100": 3, "p120": 3, "tog": 0, "cba": 0,
-                     "games": 1, "vbd": 0, "prev": 1})
+                     "games": 1, "vbd": 0, "vbdInj": 0, "prev": 1})
     OUT.mkdir(exist_ok=True)
     out.to_csv(OUT / "wafl_draft_2027.csv", index=False)
 
@@ -184,13 +196,14 @@ def build():
     meta = {"season": SEASON, "teams": WAFL_TEAMS, "myTeam": MY_TEAM, "rounds": ROUNDS,
             "squad": {"DEF": 6, "MID": 7, "RUC": 2, "FWD": 6, "FLX": 2},
             "repl": {k: round(v, 1) for k, v in repl.items()},
+            "replInj": {k: round(v, 1) for k, v in repl_inj.items()}, "availability": AVAILABILITY,
             "firstGame": str(first.date()), "built": pd.Timestamp.now().strftime("%Y-%m-%d %H:%M")}
     html = TEMPLATE.read_text(encoding="utf-8")
     html = html.replace("/*__DATA__*/null", json.dumps(rows, separators=(",", ":")))
     html = html.replace("/*__META__*/null", json.dumps(meta))
     (OUT / "wafl_draft_2027.html").write_text(html, encoding="utf-8")
 
-    print(f"{len(out)} players; replacement averages: {meta['repl']}")
+    print(f"{len(out)} players; replacement averages: starters {meta['repl']}, injury depth {meta['replInj']}")
     print(out.head(30)[["rank", "name", "club", "position", "vbd_pos", "avg", "games", "total", "vbd",
                         "p100", "p120"]].to_string(index=False))
     unmatched = set(adj.index) - set(df.name)
