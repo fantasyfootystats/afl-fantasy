@@ -68,7 +68,7 @@ def build():
     df["mock"] = df.name.isin(mock)
     df = df[df.price.notna()].sort_values("valueGap", ascending=False).reset_index(drop=True)
 
-    cols = ["playerId", "name", "club", "position", "best23", "bye", "loop", "adjPct", "miss", "note",
+    cols = ["playerId", "name", "club", "position", "age", "best23", "bye", "loop", "adjPct", "miss", "note",
             "price", "implied", "proj", "games", "perPt", "diffPct", "valueGap", "be", "beMargin", "nextChange",
             "p100", "p120", "ceil", "tog", "cba", "prev", "tier", "mock", "group"]
     out = df[cols].copy()

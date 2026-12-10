@@ -103,7 +103,7 @@
       <table>
         <thead>
           <tr>
-            <th class="grp l" colspan="8" id="idGrp"></th>
+            <th class="grp l" colspan="9" id="idGrp"></th>
             <th class="grp" colspan="7" id="priceGrp">Price v projection</th>
             <th class="grp" colspan="3" id="beGrp">Breakeven</th>
             <th class="grp" colspan="7" id="xGrp">Upside &amp; role</th>
@@ -155,6 +155,7 @@ const COLS = [
   ["name", "Player", "", "l", null],
   ["club", "Team", "", "l", null],
   ["position", "Pos", "Official AFL Fantasy 2027 position", "l", null],
+  ["age", "Age", "Age at the first 2027 game (17 Mar 2027)", "", v => v == null ? "" : v.toFixed(2)],
   ["best23", "B23", "Best 23 (data/reference/best23_2027.csv)", "", v => v ? "Y" : ""],
   ["bye", "Bye", "2027 bye round", "", null],
   ["loop", "Loop", "Games on a Wed / Thu / Fri, before Saturday, for looping the vice-captain. Rounds 1-16 only until the rest of the fixture is dated", "", v => v || ""],
@@ -286,7 +287,7 @@ document.getElementById("hdr").innerHTML = COLS.map(([k, l, t, c]) => `<th data-
 document.getElementById("hdr").addEventListener("click", e => {
   const th = e.target.closest("th"); if (!th) return;
   const k = th.dataset.k;
-  sort = { key: k, asc: sort.key === k ? !sort.asc : ["name", "club", "position", "bye", "perPt", "be", "tier"].includes(k) };
+  sort = { key: k, asc: sort.key === k ? !sort.asc : ["name", "club", "position", "age", "bye", "perPt", "be", "tier"].includes(k) };
   document.querySelectorAll("#hdr th").forEach(h => h.classList.remove("sorted", "asc"));
   th.classList.add("sorted"); if (sort.asc) th.classList.add("asc");
   render();
