@@ -268,7 +268,7 @@ AFL Fantasy 2027: Value picks, cash cows, early tips Welcome to the official AFL
 
 **Calvin:** You're not doing that again.
 
-**Roy:** I didn't say I'm doing it. He's currently the 4th. He bounces back. He has to. Something happened. I looked at the first probably seven games this year, last year, and he was averaging like 110. Yeah, he was top five for the Brownlow and then something's happened. I don't know what it but he can't just forget the football like that. So he is there at 4. Then the veteran Touk Miller average 90 last year. He's good took so he is there and then like another a mini mini baby blankie. I've I've got Maya's Manor. Yeah, and then scraping in there, he deserves it for the way he finished. But Richards, when he was playing as a midfielder, was actually racking up numbers. But it's more of a reflection of wow. Yeah. And I just thought with Richards, too, there's no Butters. It might be that might be good for him.
+**Roy:** I didn't say I'm doing it. He's currently the 4th. He bounces back. He has to. Something happened. I looked at the first probably seven games this year, last year, and he was averaging like 110. Yeah, he was top five for the Brownlow and then something's happened. I don't know what it but he can't just forget the football like that. So he is there at 4. Then the veteran Touk Miller average 90 last year. He's good took so he is there and then like another a mini mini baby blankie. I've I've got [Shaun] Mannagh. Yeah, and then scraping in there, he deserves it for the way he finished. But Richards, when he was playing as a midfielder, was actually racking up numbers. But it's more of a reflection of wow. Yeah. And I just thought with Richards, too, there's no Butters. It might be that might be good for him.
 
 **Warnie:** There's a blanket.
 
@@ -288,7 +288,7 @@ AFL Fantasy 2027: Value picks, cash cows, early tips Welcome to the official AFL
 
 **Warnie:** Is then they drop off later the drop.
 
-**Roy:** Off is then so far from even like your mice and mana type, Yep, that God knows what you're going to end up with.
+**Roy:** Off is then so far from even like your Mannagh type, Yep, that God knows what you're going to end up with.
 
 **Warnie:** I think it's going to be hard just to predict who they are. That's going to be the worst part of this in the ranking season and then seeing what goes on, yeah.
 
@@ -486,7 +486,7 @@ AFL Fantasy 2027: Value picks, cash cows, early tips Welcome to the official AFL
 
 **Warnie:** Year he was a long keeper.
 
-**Roy:** Yeah, well, yes, well played. But when Josh Fraser took over, he went into the middle and he did some amazing things. So he got his average up to 82, but that was boosted by that back end of the season where he finished with a 92 average between round 17 and 24. So I think that's a, that's a free look.
+**Roy:** Yeah, well, yes, well played. But when Josh Fraser [Carlton coach] took over, he went into the middle and he did some amazing things. So he got his average up to 82, but that was boosted by that back end of the season where he finished with a 92 average between round 17 and 24. So I think that's a, that's a free look.
 
 **Warnie:** Mid only now, obviously.
 
@@ -914,7 +914,7 @@ AFL Fantasy 2027: Value picks, cash cows, early tips Welcome to the official AFL
 
 **Roy:** On Instagram and he has been doing the work he has. So yeah, no, he's he's a lock.
 
-**Warnie:** Don't know what we'll do in our ruck at this stage, but with the Saints and their changes, I sort of early on I just thought, oh, that Alex Dodson. Yeah, he's basement price there, so he could be the one that you have if you wanted someone that's a chance to play. Yeah, but we'll just watch like Harry Van Hattum was the draftee that's a gun. But at 322. Yeah, OK. I think Nank stood down as captain as well. Yes, that's interesting. They made a change. They brought in your mate Briggsy. Briggsy put him in there. He could have been.
+**Warnie:** Don't know what we'll do in our ruck at this stage, but with the Saints and their changes, I sort of early on I just thought, oh, that Alex Dodson. Yeah, he's basement price there, so he could be the one that you have if you wanted someone that's a chance to play. Yeah, but we'll just watch like Harry Van Hattum was the draftee that's a gun. But at 322. Yeah, OK. I think Nank [Toby Nankervis] stood down as captain as well. Yes, that's interesting. They made a change. They brought in your mate Briggsy. Briggsy put him in there. He could have been.
 
 **Calvin:** He could have. I looked at it, did ya? I looked. I was going back.
 
@@ -938,7 +938,7 @@ AFL Fantasy 2027: Value picks, cash cows, early tips Welcome to the official AFL
 
 **Calvin:** Because it would be, but he just had surgery, so it's a big watch.
 
-**Warnie:** Will McLaughlin, he's at 2:30. He was traded. Harry DeMattia, he is at 2:30 and he's probably every chance to get a game for the Pies at some point. Dom Bedendo, He was very flexible as Calvin has used that joke.
+**Warnie:** Will McLachlan, he's at 2:30. He was traded. Harry DeMattia, he is at 2:30 and he's probably every chance to get a game for the Pies at some point. Dom Bedendo, He was very flexible as Calvin has used that joke.
 
 **Roy:** I expected to see DPP to be honest. So did I. Maybe TTP?
 
