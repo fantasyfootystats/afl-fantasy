@@ -2,13 +2,13 @@ player,displayName,nameConfirmed,team,category,avgAdjPct,gamesMissed,reason,conf
 Josh Rachele,"Rachele, Josh",True,ADE,Role change,-0.05,0,Wants to specialise as a small forward rather than develop as a midfielder; caps his CBA upside,Medium,TF Positional,2026-12-10,
 Dan Curtin,"Curtin, Daniel",True,ADE,Role change,0.08,0,Tipped to spend more time in the midfield with Rachele staying forward and Draper hurt,Low,TF Positional,2026-12-10,
 Charlie Edwards,"Edwards, Charlie",True,ADE,Role change,0.05,0,"Pushing for a senior midfield spot (mostly half-back so far); hosts sceptical, upside only if he wins CBAs",Low,TF Positional,2026-12-10,
-Sid Draper,"Draper, Sid",True,ADE,Injury,-0.05,3,"Lower-leg surgery to improve blood flow; running late Jan, hopeful for R1; long injury history",Medium,TF Both,2026-12-10,
-Daniel Annable,"Annable, Daniel",True,BRL,Role change,0.15,1,Seen as the natural fit for Lachie Neale's vacated CBAs; back training after an injury-hit debut season,Medium,TF Both,2026-12-10,
+Sid Draper,"Draper, Sid",True,ADE,Injury,-0.05,3,"Lower-leg surgery to improve blood flow; running late Jan, hopeful for R1; long injury history",Medium,TF Both,2026-12-10,"Traders 17 Dec: just had surgery, a big watch"
+Daniel Annable,"Annable, Daniel",True,BRL,Role change,0.15,1,Seen as the natural fit for Lachie Neale's vacated CBAs; back training after an injury-hit debut season,Medium,TF Both,2026-12-10,Traders 17 Dec: rated a lock; has been doing the work
 Levi Ashcroft,"Ashcroft, Levi",True,BRL,Role change,0.05,0,Contender for some of Neale's CBAs,Low,TF Positional,2026-12-10,
-Hugh McCluggage,"McCluggage, Hugh",True,BRL,Role change,0.05,0,Expected to mop up part of Neale's midfield load,Low,TF Positional,2026-12-10,
+Hugh McCluggage,"McCluggage, Hugh",True,BRL,Role change,0.05,0,Expected to mop up part of Neale's midfield load,Low,TF Positional,2026-12-10,"Traders 17 Dec: Roy's Brisbane value pick (102 to 71 in an injury-hit 2026, 126 in the prelim); Calvin won't pick him"
 Josh Dunkley,"Dunkley, Josh",True,BRL,Role change,0.03,0,Expected to mop up part of Neale's midfield load,Low,TF Positional,2026-12-10,
 Lachie Neale,"Neale, Lachie",True,COL,Team change,-0.05,0,"Now at Collingwood, training in the midfield alongside De Goey; shares the ball with Nick Daicos",Low,TF Positional,2026-12-10,Club move inferred from the video; confirm
-Cody Walker,"Walker, Cody",True,CAR,Role change,0.15,0,First-year mid tipped for 50%+ CBAs; ~30 touches and a goal in the VFL against bigger bodies,Medium,TF Positional,2026-12-10,Rookie; check Classic price
+Cody Walker,"Walker, Cody",True,CAR,Role change,0.15,0,First-year mid tipped for 50%+ CBAs; ~30 touches and a goal in the VFL against bigger bodies,Medium,TF Positional,2026-12-10,Rookie; check Classic price; Traders 17 Dec: R1 lock
 George Hewett,"Hewett, George",True,CAR,Role change,-0.1,2,Likely biggest CBA loser to Walker and Jagga Smith; was dropped for 4 weeks in 2026; possible Tasmania move,Medium,TF Positional,2026-12-10,
 Jagga Smith,"Smith, Jagga",True,CAR,Role change,0.05,0,CBAs rose to 60-80 a game from R17 2026; set to stay in the Cripps/Walsh/Smith/Walker rotation,Medium,TF Positional,2026-12-10,
 Matt Carroll,"Carroll, Matthew",True,CAR,Injury,0.0,12,ACL (R11 2026); mid-season return,High,TF Injury,2026-12-10,
@@ -19,10 +19,10 @@ Ed Allan,"Allan, Edward",True,COL,Role change,0.05,0,Flagged for more midfield e
 Beau McCreery,"McCreery, Beau",True,COL,Role change,0.05,0,Flagged for more midfield exposure,Low,TF Positional,2026-12-10,
 Brayden Maynard,"Maynard, Brayden",True,COL,Injury,0.0,1,Shoulder reconstruction (Sept); full training in the new year,Medium,TF Injury,2026-12-10,
 Darcy Moore,"Moore, Darcy",True,COL,Injury,0.0,1,"Hamstring surgery Jul 2026; back training, building load",Medium,TF Injury,2026-12-10,
-Nic Martin,"Martin, Nic",True,ESS,Injury,-0.05,2,ACL rehab; R1 realistic but not confirmed,Medium,TF Injury,2026-12-10,
+Nic Martin,"Martin, Nic",True,ESS,Injury,-0.05,2,ACL rehab; R1 realistic but not confirmed,Medium,TF Injury,2026-12-10,Traders 17 Dec: keeps FWD status; a Jan-Feb watch
 Vigo Visentini,"Visentini, Vigo",True,ESS,Role change,0.1,0,"Hamstring surgery, training again in Jan; contender for No.1 ruck ahead of Nick Bryan",Low,TF Injury,2026-12-10,
 Sullivan Robey,"Robey, Sullivan",True,ESS,Injury,0.0,1,"Recurring niggles; running in Dec, main training after Christmas",Low,TF Injury,2026-12-10,
-Bedendo,"Bedendo, Dominic",True,FRE,Team change,0.1,0,"Recruit from the Western Bulldogs, slotted onto a wing to replace O'Driscoll",Low,TF Positional,2026-12-10,First name to confirm on AFL.com.au
+Dom Bedendo,"Bedendo, Dominic",True,FRE,Team change,0.1,0,"Recruit from the Western Bulldogs, slotted onto a wing to replace O'Driscoll",Low,TF Positional,2026-12-10,Traders 17 Dec: Dom; tipped for a Fremantle wing
 Alex Pearce,"Pearce, Alex",True,FRE,Injury,0.0,1,"Partial Achilles tear in the Grand Final; avoided surgery, tracking for R1",Medium,TF Injury,2026-12-10,
 Jhye Clark,"Clark, Jhye",True,GEE,Role change,0.05,0,Doing more work at half-back as well as inside mid,Low,TF Positional,2026-12-10,
 Bailey Smith,"Smith, Bailey",True,GEE,Injury,0.0,0,Shoulder surgery (Sept); back on the track from 23 Nov,Medium,TF Injury,2026-12-10,
@@ -31,7 +31,7 @@ Jordan Ridley,"Ridley, Jordan",True,GEE,Team change,0.0,8,"Joined from Essendon;
 Ned Moyle,"Moyle, Ned",True,GCS,Role change,0.15,0,Seen as first-choice ruck,Medium,TF Positional,2026-12-10,
 Jarrod Witts,"Witts, Jarrod",True,GCS,Role change,-0.15,4,Pushed out of the No.1 ruck job after struggling under the ruck rules,Low,TF Positional,2026-12-10,
 Josh Kelly,"Kelly, Josh",True,GWS,Injury,0.0,23,"Hip; no return date, career in doubt",Medium,TF Injury,2026-12-10,Treat as out until news
-Tom Green,"Green, Tom",True,GWS,Injury,-0.05,2,ACL last preseason; full training in Jan,Medium,TF Injury,2026-12-10,
+Tom Green,"Green, Tom",True,GWS,Injury,-0.05,2,ACL last preseason; full training in Jan,Medium,TF Injury,2026-12-10,Traders 17 Dec: Green calls R1 'realistic'; watch January
 Finn Callaghan,"Callaghan, Finn",True,GWS,Injury,0.0,1,Ankle surgery; full training in Jan,Medium,TF Injury,2026-12-10,
 Brent Daniels,"Daniels, Brent",True,GWS,Injury,0.0,5,Soft-tissue injury; 16 games across the last two seasons,Medium,TF Injury,2026-12-10,Games figure is a durability haircut
 Jack Buckley,"Buckley, Jack",True,GWS,Injury,0.0,1,Soft-tissue injury; targeting full training before Christmas,Low,TF Injury,2026-12-10,
@@ -42,13 +42,13 @@ Xavier Taylor,"Taylor, Xavier",True,MEL,Role change,0.0,0,Added a lot of size; p
 Jai Culley,"Culley, Jai",True,MEL,Injury,0.0,12,ACL; targeting a mid-season return,High,TF Injury,2026-12-10,
 Brodie Mihocek,"Mihocek, Brody",True,MEL,Injury,0.0,2,Neck fracture; contact training unlikely before Jan,Low,TF Injury,2026-12-10,Name mis-captioned; confirm player
 Caleb Daniel,"Daniel, Caleb",True,NTH,Role change,-0.15,2,"Moved out of the backline, training with the forwards; says he's still finding his place under Jaymie Graham",Medium,TF Positional,2026-12-10,
-Colby McKercher,"McKercher, Colby",True,NTH,Role change,-0.05,0,Main quarterback at training while Blakey on light duties; tipped to move higher (wing) once Blakey is back,Low,TF Positional,2026-12-10,
-Nick Blakey,"Blakey, Nick",True,NTH,Team change,0.05,0,"Joined from Sydney; tipped to play half-back; AC joint, shoulder strapped, light duties",Medium,TF Both,2026-12-10,
+Colby McKercher,"McKercher, Colby",True,NTH,Role change,-0.05,0,Main quarterback at training while Blakey on light duties; tipped to move higher (wing) once Blakey is back,Low,TF Positional,2026-12-10,Traders 17 Dec: training down back under the new coach; Roy would rate him a top forward if he plays defence
+Nick Blakey,"Blakey, Nick",True,NTH,Team change,0.05,0,"Joined from Sydney; tipped to play half-back; AC joint, shoulder strapped, light duties",Medium,TF Both,2026-12-10,Traders 17 Dec: Roy has him D5 and punts on ~15 points more at half-back
 Hugo Mikunda,"Mikunda, Hugo",True,NTH,Injury,0.0,23,ACL; ruled out for 2027,High,TF Injury,2026-12-10,
 George Wardlaw,"Wardlaw, George",True,NTH,Injury,0.0,4,In the working-back group; ongoing body concerns,Low,TF Injury,2026-12-10,
 Jackson Archer,"Archer, Jackson",True,NTH,Injury,0.0,2,Coming off an ACL last preseason; working back,Low,TF Injury,2026-12-10,
 Tristan Xerri,"Xerri, Tristan",True,NTH,Injury,0.0,0,On the bike for most of training (reason not given),Low,TF Injury,2026-12-10,
-Connor Rozee,"Rozee, Connor",True,PTA,Injury,-0.05,3,Back in full contact at ~80% fitness; to return through midfield/half-back; picked for State of Origin,Medium,TF Both,2026-12-10,
+Connor Rozee,"Rozee, Connor",True,PTA,Injury,-0.05,3,Back in full contact at ~80% fitness; to return through midfield/half-back; picked for State of Origin,Medium,TF Both,2026-12-10,"Traders 17 Dec: now MID only (lost DEF status); moving well, Calvin tips 100+"
 Jase Burgoyne,"Burgoyne, Jase",True,PTA,Role change,0.05,0,Suggested as part of the R1 centre-bounce mix,Low,TF Positional,2026-12-10,
 Willem Drew,"Drew, Willem",True,PTA,Injury,0.0,0,Off-season foot surgery; normal preseason expected,Medium,TF Injury,2026-12-10,
 Mitch Georgiades,"Georgiades, Mitch",True,PTA,Injury,0.0,1,"Off-season shoulder surgery, then jarred his back at training",Low,TF Injury,2026-12-10,
@@ -56,10 +56,10 @@ Esava Ratugolea,"Ratugolea, Esava",True,PTA,Injury,0.0,8,Ruptured patella tendon
 Jack Lukosius,"Lukosius, Jack",True,PTA,Injury,0.0,2,Baker's cyst; no timeline,Low,TF Injury,2026-12-10,
 Steely Green,"Green, Steely",True,RIC,Role change,0.05,0,Training with the defenders after playing as a small forward,Low,TF Positional,2026-12-10,
 Nathan O'Driscoll,"O'Driscoll, Nathan",True,RIC,Team change,0.1,0,Joined from Fremantle; may play off a half-back flank,Low,TF Positional,2026-12-10,
-Sam Lalor,"Lalor, Sam",True,RIC,Role change,0.1,2,"Tipped for inside midfield; shoulder history, managing load",Low,TF Both,2026-12-10,
+Sam Lalor,"Lalor, Sam",True,RIC,Role change,0.1,2,"Tipped for inside midfield; shoulder history, managing load",Low,TF Both,2026-12-10,Traders 17 Dec: 58% CBAs and 77% TOG in R22 2026
 Kane McAuliffe,"McAuliffe, Kane",True,RIC,Role change,0.05,0,Playing inside midfield,Low,TF Positional,2026-12-10,
-Harry Van Hadam,"Van Hattum, Harry",True,RIC,Role change,0.0,0,Draftee expected to take the ruck,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
-Josh Smillie,"Smillie, Josh",True,RIC,Team change,0.0,0,Back training consistently after a run of injuries,Low,TF Injury,2026-12-10,Club per video; confirm
+Harry Van Hattum,"Van Hattum, Harry",True,RIC,Role change,0.0,0,Draftee expected to take the ruck,Low,TF Positional,2026-12-10,Rookie; Traders 17 Dec: Richmond also signed ruck Kieren Briggs (free agency)
+Josh Smillie,"Smillie, Josh",True,RIC,Team change,0.0,0,Back training consistently after a run of injuries,Low,TF Injury,2026-12-10,"Club per video; confirm; Traders 17 Dec: body OK, ticking all the boxes, could nearly play on field"
 Josh Gibcus,"Gibcus, Josh",True,RIC,Injury,0.0,15,Left ACL sprain (no surgery); 4 games since 2022,Low,TF Injury,2026-12-10,
 Jake Stringer,"Stringer, Jake",True,STK,Role change,0.1,0,Called into the midfield by Wanganeen-Milera in match sim (4 Dec) after lining up deep forward,Low,TF Positional,2026-12-10,
 Sam Flanders,"Flanders, Sam",True,STK,Injury,-0.05,10,Achilles rehab; further assessment in Jan,Medium,TF Injury,2026-12-10,
@@ -67,7 +67,7 @@ Darcy Wilson,"Wilson, Darcy",True,STK,Injury,0.0,2,Fresh calf injury; severity u
 Max King,"King, Max",True,STK,Injury,0.0,4,On an individual program,Low,TF Injury,2026-12-10,
 Tom De Koning,"De Koning, Tom",True,STK,Injury,0.0,1,Working back; also missed full preseason last year,Low,TF Injury,2026-12-10,
 Tobie Travaglia,"Travaglia, Tobie",True,STK,Injury,0.0,1,Foot; full training in Jan the goal,Low,TF Injury,2026-12-10,
-Kalin Murray,"Murray, Caylen",True,SYD,Role change,0.0,0,Draftee training with the defenders to cover Blakey's exit,Low,TF Positional,2026-12-10,Name mis-captioned; confirm spelling. Rookie
+Caylen Murray,"Murray, Caylen",True,SYD,Role change,0.0,0,Draftee training with the defenders to cover Blakey's exit,Low,TF Positional,2026-12-10,Rookie; Traders 17 Dec: could slot into the Swans backline
 Callum Mills,"Mills, Callum",True,SYD,Injury,0.0,14,ACL in the qualifying final; second-half return at best,High,TF Injury,2026-12-10,
 Tom Papley,"Papley, Tom",True,SYD,Injury,0.0,3,Bilateral knee surgery; managed program,Medium,TF Injury,2026-12-10,
 Will Edwards,"Edwards, William",True,SYD,Injury,0.0,6,Bad leg break; building load after surgery,Low,TF Injury,2026-12-10,
@@ -87,3 +87,13 @@ Sam Darcy,"Darcy, Sam",True,WBD,Injury,0.0,8,ACL; resumed light running,Low,TF I
 Jordon Butts,"Butts, Jordon",True,WBD,Team change,0.0,0,"Key-back recruit to pair with James O'Donnell; lower-leg soreness, modified",Low,TF Both,2026-12-10,
 Rory Lobb,"Lobb, Rory",True,WBD,Role change,0.0,10,Squeezed out of key defence by O'Donnell and Butts; maybe back-up ruck,Low,TF Positional,2026-12-10,
 Finn Maginness,"Maginness, Finn",True,WBD,Injury,0.0,2,"New recruit; hamstring, no ETA",Low,TF Injury,2026-12-10,
+Izak Rankine,"Rankine, Izak",True,ADE,Role change,0.1,0,Now a pure midfielder: 111 avg over his last 13 games of 2026 and 138 over the last 4 (116 in finals); hosts tip 110,Medium,Traders Podcast,2026-12-18,Model 89 before adjustment
+Lachie Whitfield,"Whitfield, Lachie",True,CAR,Team change,0.05,0,Joined from GWS; Roy expects all of Carlton's transition to go through him (his D1),Low,Traders Podcast,2026-12-18,
+Lachie Ash,"Ash, Lachie",True,GWS,Role change,0.03,0,Whitfield's exit could see him do everything off half-back,Low,Traders Podcast,2026-12-18,
+Jagga Smith,"Smith, Jagga",True,CAR,Role change,0.03,0,"Mid only now; 92 avg R17-24 2026 once moved into the middle, which Roy sees as his floor",Low,Traders Podcast,2026-12-18,Adds to the TF row (+0.05)
+Darcy Cameron,"Cameron, Darcy",True,COL,Role change,0.05,0,107 avg over his last 8 in 2026 as the solo ruck once Steene was dropped; still a premium if Collingwood stick with one ruck,Low,Traders Podcast,2026-12-18,
+Hayden Young,"Young, Hayden",True,FRE,Injury,0.08,0,"Bounce-back: 8 games in 2025, then 68% TOG in 2026 (73 avg); averaged 88-93 in 2022-24 and finished 2026 strongly",Low,Traders Podcast,2026-12-18,
+Rowan Marshall,"Marshall, Rowan",True,GEE,Team change,0.15,0,Traded from St Kilda; likely Geelong's No.1 ruck ahead of Mitch Edwards; 106-117 as St Kilda's main ruck 2023-25 (83 sharing with De Koning in 2026),Medium,Traders Podcast,2026-12-18,
+Mitch Edwards,"Edwards, Mitchell",True,GEE,Role change,-0.15,0,Likely loses the No.1 ruck job to Marshall,Low,Traders Podcast,2026-12-18,
+Tom De Koning,"De Koning, Tom",True,STK,Role change,0.15,0,"Marshall gone, so likely St Kilda's solo ruck; 85-88 as Carlton's main ruck 2024-25 (64 sharing in 2026)",Medium,Traders Podcast,2026-12-18,Adds to the TF injury row
+Jake Lloyd,"Lloyd, Jake",True,SYD,Role change,0.12,0,"Back to half-back with Blakey traded, Mills (ACL) out and Rampe gone; most kick-ins in the finals (84, 94); 69 as a forward in 2026, 84-91 in defence before",Medium,Traders Podcast,2026-12-18,Keeps FWD status in Classic
